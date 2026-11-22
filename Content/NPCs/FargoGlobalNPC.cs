@@ -164,7 +164,7 @@ public class FargoGlobalNPC : GlobalNPC
         if (target.dontTakeDamage && target.type == NPCType<Squirrel>())
             return false;
 
-        if (target.friendly && FargoServerConfig.Instance.SaferBoundNPCs && (target.type == NPCID.BoundGoblin || target.type == NPCID.BoundMechanic || target.type == NPCID.BoundWizard || target.type == NPCID.BartenderUnconscious || target.type == NPCID.GolferRescue))
+        if (target.friendly && FargoServerConfig.Instance.SaferBoundNPCs && (target.type == NPCID.BoundGoblin || target.type == NPCID.BoundMechanic || target.type == NPCID.WebbedStylist || target.type == NPCID.BoundWizard || target.type == NPCID.BartenderUnconscious || target.type == NPCID.GolferRescue))
             return false;
         return base.CanHitNPC(npc, target);
     }

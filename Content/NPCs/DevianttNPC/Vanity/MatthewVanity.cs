@@ -46,7 +46,7 @@ public class MatthewVanity : ModItem
     {
         CreateRecipe()
             .AddIngredient(ItemID.RuneHat)
-            .AddIngredient(ItemID.MetalDetector)
+            .AddIngredient(ItemID.WormTooth, 20)
             .AddTile(TileID.TinkerersWorkbench)
             .Register();
     }

@@ -635,8 +635,8 @@ internal class LumberJackPurchaseButton : UIElement
             SoundEngine.PlaySound(SoundID.Coins);
             player.BuyItem(biome.GetBuyPrice());
             biome.RollTreasures(ref player);
-            player.SetTalkNPC(-1);
-            Main.playerInventory = true;
+            //player.SetTalkNPC(-1);
+            //Main.playerInventory = true;
         }
         else
         {

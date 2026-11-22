@@ -23,7 +23,7 @@ using Terraria.Localization;
 using Terraria.ModLoader;
 using static Terraria.ModLoader.ModContent;
 
-namespace Fargowiltas.Content.NPCs;
+namespace Fargowiltas.Content.NPCs.MutantNPC;
 
 [AutoloadHead]
 public class Mutant : ModNPC
@@ -564,43 +564,24 @@ public class Mutant : ModNPC
         }
     }
 
-    private const int SquirrelFrameCount = 6;
-    private int SquirrelFrame = 0;
-    public override bool PreDraw(SpriteBatch spriteBatch, Vector2 screenPos, Color drawColor)
+    public override void ModifyHoverBoundingBox(ref Rectangle boundingBox)
     {
-        Texture2D texture = (Texture2D)TownNPCProfile().GetTextureNPCShouldUse(NPC);
-        Rectangle rectangle = NPC.frame;
-        if (NPC.IsShimmerVariant)
-        {
-            NPC.spriteDirection = NPC.direction;
-            int height = 56; //we unfortunately have to explicitly set this value due to Restrictions
-            if (NPC.velocity.X == 0)
-            {
-                SquirrelFrame = 0;
-            }
-            else
-            {
-                NPC.frameCounter++;
-                if (NPC.frameCounter >= 5)
-                {
-                    NPC.frameCounter = 0;
-                    SquirrelFrame++;
-                    if (SquirrelFrame >= SquirrelFrameCount)
-                    {
-                        SquirrelFrame = 1;
-                    }
-                }
-            }
-            rectangle.X = 0;
-            rectangle.Y = height * SquirrelFrame;
-            rectangle.Width = texture.Width;
-            rectangle.Height = height;
-        }
+        boundingBox = new((int)NPC.position.X, (int)NPC.position.Y, NPC.width, NPC.height);
+    }
+
+    //private const int SquirrelFrameCount = 6;
+    //private int SquirrelFrame = 0;
+    public override bool PreDraw(SpriteBatch sb, Vector2 screenPos, Color drawColor)
+    {
+        Texture2D texture = TownNPCProfile().GetTextureNPCShouldUse(NPC).Value;
+
+        int xFrameToUse = NPC.spriteDirection == 1? 1 : 0;
+        Rectangle rectangle = new(76 * xFrameToUse, NPC.frame.Y, 76, 58);
+        Vector2 origin = rectangle.Size() / 2f;
         SpriteEffects effects = SpriteEffects.None;
-        Vector2 origin2 = NPC.frame.Size() / 2f;
-        if (NPC.IsShimmerVariant)
-            effects = NPC.spriteDirection < 0 ? SpriteEffects.None : SpriteEffects.FlipHorizontally;
-        spriteBatch.Draw(texture, NPC.Center - screenPos + new Vector2(0f, NPC.gfxOffY - 4), new Microsoft.Xna.Framework.Rectangle?(rectangle), NPC.GetAlpha(drawColor), NPC.rotation, origin2, NPC.scale, effects, 0f);
+
+        Vector2 position = NPC.Center - screenPos + new Vector2(-4 * NPC.direction, NPC.gfxOffY - 6);
+        sb.Draw(texture, position, new Microsoft.Xna.Framework.Rectangle?(rectangle), NPC.GetAlpha(drawColor), NPC.rotation, origin, NPC.scale, effects, 0);
         return false;
     }
 
@@ -614,9 +595,9 @@ public class MutantProfile : ITownNPCProfile
 
     public Asset<Texture2D> GetTextureNPCShouldUse(NPC npc)
     {
-        if (npc.IsABestiaryIconDummy)
-            return Request<Texture2D>("Fargowiltas/Content/NPCs/Mutant");
+        return Request<Texture2D>("Fargowiltas/Content/NPCs/MutantNPC/Mutant");
 
+        /*
         if (npc.IsShimmerVariant)
         {
             if (npc.altTexture == 1)
@@ -632,7 +613,8 @@ public class MutantProfile : ITownNPCProfile
             return ModContent.Request<Texture2D>("Fargowiltas/Content/NPCs/Mutant");
         else
             return ModContent.Request<Texture2D>("Fargowiltas/Content/NPCs/MutantRight");
+        */
     }
 
-    public int GetHeadTextureIndex(NPC npc) => GetModHeadSlot("Fargowiltas/Content/NPCs/Mutant_Head");
+    public int GetHeadTextureIndex(NPC npc) => GetModHeadSlot("Fargowiltas/Content/NPCs/MutantNPC/Mutant_Head");
 }

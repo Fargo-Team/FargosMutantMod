@@ -2,6 +2,7 @@
 using Fargowiltas.Content.NPCs;
 using Fargowiltas.Content.NPCs.AbominationnNPC;
 using Fargowiltas.Content.NPCs.DevianttNPC;
+using Fargowiltas.Content.NPCs.MutantNPC;
 using Fargowiltas.Content.NPCs.SquirrelNPC;
 using System.Collections.Generic;
 using System.Linq;
@@ -66,6 +67,8 @@ public class CaughtNPCItem : ModItem
         else // modded
         {
             texture = NPCLoader.GetNPC(AssociatedNpcId).Texture;
+            if (AssociatedNpcId == ModContent.NPCType<Mutant>())
+                texture = "Fargowiltas/Content/NPCs/MutantNPC/CaughtMutantItem";
             if (AssociatedNpcId == ModContent.NPCType<Deviantt>())
                 texture = "Fargowiltas/Content/NPCs/DevianttNPC/CaughtDevianttItem";
             if (AssociatedNpcId == ModContent.NPCType<Squirrel>())

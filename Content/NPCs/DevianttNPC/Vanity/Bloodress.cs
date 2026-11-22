@@ -18,8 +18,8 @@ public class Bloodress : ModItem
     public override void AddRecipes()
     {
         CreateRecipe()
-            .AddIngredient(ItemID.Silk, 7)
-            .AddIngredient(ItemID.ChumBucket, 3)
+            .AddIngredient(ItemID.RuneRobe)
+            .AddIngredient(ItemID.ChumBucket, 10)
             .AddTile(TileID.Loom)
             .Register();
     }

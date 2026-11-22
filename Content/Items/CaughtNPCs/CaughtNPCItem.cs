@@ -1,11 +1,8 @@
 ﻿using Fargowiltas.Common.Configs;
-using Fargowiltas.Content.Items.Vanity;
 using Fargowiltas.Content.NPCs;
 using Fargowiltas.Content.NPCs.AbominationnNPC;
 using Fargowiltas.Content.NPCs.DevianttNPC;
 using Fargowiltas.Content.NPCs.SquirrelNPC;
-using Microsoft.Xna.Framework;
-using System;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria;
@@ -69,6 +66,8 @@ public class CaughtNPCItem : ModItem
         else // modded
         {
             texture = NPCLoader.GetNPC(AssociatedNpcId).Texture;
+            if (AssociatedNpcId == ModContent.NPCType<Deviantt>())
+                texture = "Fargowiltas/Content/NPCs/DevianttNPC/CaughtDevianttItem";
             if (AssociatedNpcId == ModContent.NPCType<Squirrel>())
                 texture = "Fargowiltas/Content/NPCs/SquirrelNPC/CaughtSquirrelItem";
         }

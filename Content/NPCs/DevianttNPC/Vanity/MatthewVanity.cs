@@ -47,7 +47,7 @@ public class MatthewVanity : ModItem
         CreateRecipe()
             .AddIngredient(ItemID.RuneHat)
             .AddIngredient(ItemID.WormTooth, 20)
-            .AddTile(TileID.TinkerersWorkbench)
+            .AddTile(TileID.Loom)
             .Register();
     }
 }

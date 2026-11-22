@@ -53,7 +53,7 @@ FargoServerConfig: {
 	}
 
 	AnglerQuestInstantReset: {
-		Label: "[i:2374] Мгновенный ресет заданий рыбака"
+		Label: "[i:2374] Мгновенное обновление заданий рыбака"
 		Tooltip: Сразу после выполнения задания рыбака вам будет доступно новое.
 	}
 
@@ -112,27 +112,27 @@ FargoServerConfig: {
 	}
 
 	Mutant: {
-		Label: "[i:Fargowiltas/MutantMask] [c/ffffff:{$Mods.Fargowiltas.NPCs.Mutant.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+		Label: "[h:Fargowiltas/Mutant] [c/ffffff:{$Mods.Fargowiltas.NPCs.Mutant.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
 		Tooltip: ""
 	}
 
 	Abom: {
-		Label: "[i:Fargowiltas/AbominationnMask] [c/ffffff:{$Mods.Fargowiltas.NPCs.Abominationn.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+		Label: "[h:Fargowiltas/Abominationn] [c/ffffff:{$Mods.Fargowiltas.NPCs.Abominationn.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
 		Tooltip: ""
 	}
 
 	Devi: {
-		Label: "[i:Fargowiltas/DevianttMask] [c/ffffff:{$Mods.Fargowiltas.NPCs.Deviantt.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+		Label: "[s:Fargowiltas/Deviantt_Head_Hatless] [c/ffffff:{$Mods.Fargowiltas.NPCs.Deviantt.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
 		Tooltip: ""
 	}
 
 	Lumber: {
-		Label: "[i:Fargowiltas/LumberjackMask] [c/ffffff:{$Mods.Fargowiltas.NPCs.LumberJack.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+		Label: "[h:Fargowiltas/LumberJack] [c/ffffff:{$Mods.Fargowiltas.NPCs.LumberJack.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
 		Tooltip: ""
 	}
 
 	Squirrel: {
-		Label: "[i:239] [c/ffffff:{$Mods.Fargowiltas.NPCs.Squirrel.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+		Label: "[h:Fargowiltas/Squirrel] [c/ffffff:{$Mods.Fargowiltas.NPCs.Squirrel.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
 		Tooltip: ""
 	}
 
@@ -267,7 +267,7 @@ FargoServerConfig: {
 
 	AnglerQuestPity: {
 		Label: "[i:AnglerTackleBag] Жалостливый рыбак"
-		Tooltip: Рыбак теперь выдаёт свои предметы на определённых квестах, если вы их ещё не получили.
+		Tooltip: Рыбак теперь выдаёт свои предметы на определённых заданиях, если вы их ещё не получили.
 	}
 
 	InstantItems: {

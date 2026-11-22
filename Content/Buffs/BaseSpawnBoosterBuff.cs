@@ -16,12 +16,14 @@ public abstract class BaseSpawnBoosterBuff : ModBuff
     public Func<List<int>> NPCTypes;
     public Func<bool> SpawnCondition;
     public float SpawnRate;
+    public bool InvasionSpawn;
 
-    protected BaseSpawnBoosterBuff(Func<List<int>> npcTypes, Func<bool> spawnCondition, float spawnRate)
+    protected BaseSpawnBoosterBuff(Func<List<int>> npcTypes, Func<bool> spawnCondition, float spawnRate, bool invasionSpawn = false)
     {
         NPCTypes = npcTypes;
         SpawnCondition = spawnCondition;
         SpawnRate = spawnRate;
+        InvasionSpawn = invasionSpawn;
     }
 
     public override void Update(Player player, ref int buffIndex)

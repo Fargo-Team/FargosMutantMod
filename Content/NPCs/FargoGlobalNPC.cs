@@ -547,28 +547,25 @@ public class FargoGlobalNPC : GlobalNPC
     public override void EditSpawnPool(IDictionary<int, float> pool, NPCSpawnInfo spawnInfo)
     {
         Player player = Main.LocalPlayer;
-        bool normalSpawn = !spawnInfo.PlayerInTown && !spawnInfo.Invasion && !spawnInfo.Player.ZoneOldOneArmy;
-
-        if (normalSpawn)
+        foreach (var spawnPlayer in Main.ActivePlayers)
         {
-            foreach (var spawnPlayer in Main.ActivePlayers)
+            foreach (var spawnBooster in spawnPlayer.FargoMutant().ActiveSpawnBoosters)
             {
-                foreach (var spawnBooster in spawnPlayer.FargoMutant().ActiveSpawnBoosters)
+                bool normalSpawn = !spawnInfo.PlayerInTown && ((!spawnInfo.Invasion && !spawnInfo.Player.ZoneOldOneArmy) || spawnBooster.InvasionSpawn);
+                if (!spawnBooster.SpawnCondition.Invoke() || !normalSpawn)
+                    continue;
+                foreach (var npcID in spawnBooster.NPCTypes.Invoke())
                 {
-                    if (!spawnBooster.SpawnCondition.Invoke())
+                    if (NPC.AnyNPCs(npcID))
                         continue;
-                    foreach (var npcID in spawnBooster.NPCTypes.Invoke())
-                    {
-                        if (NPC.AnyNPCs(npcID))
-                            continue;
-                        if (!pool.ContainsKey(npcID))
-                            pool[npcID] = spawnBooster.SpawnRate;
-                        else
-                            pool[npcID] += spawnBooster.SpawnRate;
-                    }
+                    if (!pool.ContainsKey(npcID))
+                        pool[npcID] = spawnBooster.SpawnRate;
+                    else
+                        pool[npcID] += spawnBooster.SpawnRate;
                 }
             }
         }
+    }
     }
     public override bool CheckDead(NPC npc)
     {

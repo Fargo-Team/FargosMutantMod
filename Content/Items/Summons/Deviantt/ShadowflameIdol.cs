@@ -21,7 +21,7 @@ public class ShadowflameIdol : BaseSpawnBooster
 
 public class ShadowflameIdolBuff : BaseSpawnBoosterBuff
 {
-    public ShadowflameIdolBuff() : base(() => [NPCID.GoblinSummoner], () => Main.invasionType == InvasionID.GoblinArmy && Main.hardMode && (Main.LocalPlayer.position.X > Main.invasionX * 16.0 - 3000 && Main.LocalPlayer.position.X < Main.invasionX * 16.0 + 3000), 1f)
+    public ShadowflameIdolBuff() : base(() => [NPCID.GoblinSummoner], () => Main.invasionType == InvasionID.GoblinArmy && Main.hardMode && (Main.LocalPlayer.position.X > Main.invasionX * 16.0 - 3000 && Main.LocalPlayer.position.X < Main.invasionX * 16.0 + 3000), 1f, true)
     {
     }
 }

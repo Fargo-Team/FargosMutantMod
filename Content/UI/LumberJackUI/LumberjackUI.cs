@@ -36,13 +36,13 @@ internal class LumberJackUI : FargoUI
 
     void BiomeOptionPressed(LumberJackBiome newBiome)
     {
-        if (swapCooldown > 0)
-            return;
+        //if (swapCooldown > 0)
+            //return;
 
         if (SelectedBiome != null)
             oldColor = SelectedBiome.BackgroundColor;
         SelectedBiome = newBiome;
-        swapCooldown = swapCDMax;
+        //swapCooldown = swapCDMax;
 
         RebuildInfoPanel();
     }

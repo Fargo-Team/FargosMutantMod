@@ -566,7 +566,7 @@ public class FargoGlobalNPC : GlobalNPC
             }
         }
     }
-    }
+    
     public override bool CheckDead(NPC npc)
     {
         return base.CheckDead(npc);

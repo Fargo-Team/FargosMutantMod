@@ -160,7 +160,7 @@ ReforgeCost: Стоимость перековки
 AutoStatus: "Авто: "
 ClearPrefixes: Нажмите, чтобы отключить
 PlacementRange: Дальность размещения:
-ChizardItemInsert: Поместить предеты в ближайшие сундуки
+ChizardItemInsert: Поместить предметы в ближайшие сундуки
 
 PotionCooler: {
 	EmptyInfo: Вставьте зелье!

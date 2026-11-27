@@ -6,11 +6,11 @@ Common: {
 SiblingPylonNotNearSiblings: Этот пилон нуждается в мутировавших собратьях, чтобы работать.
 NearbySiblingPylonNotNearSiblings: Ближайший пилон нуждается в мутировавших собратьях, чтобы работать.
 NewItemUnlocked: Новый предмет доступен в магазине у: {0}!
-HaveAwoken: "{0} пробудился!"
+HaveAwoken: "{0} пробуждается!"
 // Cancel Event
 CancelEvent: Нашествие прекратилось!
-CancelPumpkinMoon: Тыквенная луна скрывается...
-CancelFrostMoon: Морозная луна скрывается...
+CancelPumpkinMoon: Тыквенная луна пропадает...
+CancelFrostMoon: Морозная луна пропадает...
 CancelEclipse: Солнечное затмение не происходит!
 CancelBloodMoon: Кровавая луна уходит за горизонт...
 CancelWindyDay: Ветер прекратился!
@@ -20,7 +20,7 @@ CancelLunarEvent: Небесные существа не наступают!
 CancelRain: Дождь прекратился!
 // Summons
 StartWindyDay: Ветер начинает завывать.
-StartSandStorm: Началась песчаная буря.
+StartSandStorm: Начинается песчаная буря.
 StartLanternNight: Ночь фонарей появляется чаще!
 StopLanternNight: Ночь фонарей появляется как обычно.
 StartLunarEvent: Небесные башни пробудились!
@@ -29,12 +29,12 @@ StartRain: Тучи закрывают собой небо.
 OverloadBee: Оглушающее жужжание проходит через вас!
 OverloadBetsy: Настоящая армия Древнего наступает!
 OverloadBrain: Галактический разум спускается с небес!
-OverloadCultist: Оглущающие песнопения заполняют ваши уши!
+OverloadCultist: Оглущающие молитвы заполняют ваши уши!
 OverloadDarkMage: Чувство, будто вы разозлили библиотекаря!
 OverloadDeer: Постоянство начинает брать верх!
 OverloadDestroyer: Планета трясётся от самого ядра!
 OverloadEmpress: «Пулевой рай» спускается на землю!
-OverloadEye: Неисчисляемые уставившиеся глаза проникают чрез занавес, сливаясь воедино!
+OverloadEye: Неисчисляемые уставившиеся глаза сливаются воедино!
 OverloadFish: Океан содрогается в ужасе!
 OverloadGolem: Сейчас у вас будут неприятности!
 OverloadMoon: Ветер шепчет о приближении смерти!

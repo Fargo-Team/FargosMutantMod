@@ -40,13 +40,13 @@ FargoServerConfig: {
 	}
 
 	BossZen: {
-		Label: "[i:3117] No enemies spawn during boss fights"
-		Tooltip: ""
+		Label: "[i:3117] Disable Enemy Spawns During Boss Fights"
+		Tooltip: Enemy spawns are completely suppressed while a boss is active.
 	}
 
 	AnglerQuestInstantReset: {
 		Label: "[i:2374] Angler Quest Instant Refresh"
-		Tooltip: Angler quests instantly refresh when you complete an angler quest.
+		Tooltip: Angler quests instantly refresh when you complete an Angler quest.
 	}
 
 	ExtraLures: {
@@ -81,7 +81,7 @@ FargoServerConfig: {
 
 	ContainerRecipes: {
 		Label: "[i:WoodenCrate] Container Recipes"
-		Tooltip: Adds recipes to convert Crates, Treasure Bags, Herb Bags and other containers to various items that can drop from them.
+		Tooltip: Adds recipes to convert Crates, Treasure Bags, Herb Bags, and other containers to various items that can drop from them.
 	}
 
 	MiscRecipes: {
@@ -90,7 +90,7 @@ FargoServerConfig: {
 	}
 
 	NPCSales: {
-		Label: "[i:267] Extra Town NPC sales"
+		Label: "[i:267] Extra Town NPC Sales"
 		Tooltip: Adds extra item sales to various NPCs.
 	}
 
@@ -134,46 +134,6 @@ FargoServerConfig: {
 		Tooltip: ""
 	}
 
-	DrunkWorld: {
-		Label: "[i:353] Drunk World"
-		Tooltip: ""
-	}
-
-	BeeWorld: {
-		Label: "[i:1133] Bee World"
-		Tooltip: ""
-	}
-
-	WorthyWorld: {
-		Label: "[i:2107] For the Worthy World"
-		Tooltip: ""
-	}
-
-	CelebrationWorld: {
-		Label: "[i:3732] Celebration World"
-		Tooltip: ""
-	}
-
-	ConstantWorld: {
-		Label: "[i:5109] Constant World"
-		Tooltip: ""
-	}
-
-	NoTrapsWorld: {
-		Label: "[i:510] No Traps World"
-		Tooltip: ""
-	}
-
-	RemixWorld: {
-		Label: "[i:4711] Remix World"
-		Tooltip: ""
-	}
-
-	ZenithWorld: {
-		Label: "[i:4956] Zenith World"
-		Tooltip: ""
-	}
-
 	EnemyHealth: {
 		Label: "[i:29] Enemy Health"
 		Tooltip: Multiplies the health of all enemies.
@@ -195,18 +155,18 @@ FargoServerConfig: {
 	}
 
 	BossApplyToAllWhenAlive: {
-		Label: Boss Multipliers Apply Universally
+		Label: "[i:SuspiciousLookingEye] Boss Multipliers Apply Universally"
 		Tooltip: Boss Health and Boss Damage configs apply to all enemies while a boss is alive, rather than just bosses themselves.
 	}
 
 	PiggyBankAcc: {
-		Label: "[i:87] Informational and Construction item inventory effects work in Piggy Bank"
-		Tooltip: ""
+		Label: "[i:87] Information and Construction Item Effects Work in Piggy Bank"
+		Tooltip: Allows items such as PDA components, Paint Sprayer, and Encumbering Stone to provide their effects while in the Piggy Bank.
 	}
 
 	ModdedPiggyBankAcc: {
-		Label: "[i:87] Modded item inventory effects work in Piggy Bank"
-		Tooltip: ""
+		Label: "[i:87] Modded Item Inventory Effects Work in Piggy Bank"
+		Tooltip: Allows modded item effects provided while in the inventory to also work while in the Piggy Bank.
 	}
 
 	StalkerMoneyTrough: {
@@ -220,18 +180,18 @@ FargoServerConfig: {
 	}
 
 	SaferBoundNPCs: {
-		Label: "[i:1274] Rescuable Town NPCs take no contact damage"
-		Tooltip: ""
+		Label: "[i:1274] Rescuable Town NPCs Take No Damage"
+		Tooltip: Prevents rescuable Town NPCs from being damaged and killed by enemies.
 	}
 
 	ExtractSpeed: {
 		Label: "[i:997] Increased Extractinator Speed"
-		Tooltip: ""
+		Tooltip: Drastically increases the use speed of items on the Extractinator.
 	}
 
 	PylonsIgnoreEvents: {
 		Label: "[i:4876] Pylons Ignore Events"
-		Tooltip: You can use Pylons even if an Event is active.
+		Tooltip: Allows using Pylons even if an Event is active.
 	}
 
 	SafeTerraformers: {
@@ -255,12 +215,12 @@ FargoServerConfig: {
 
 	AnglerQuestPity: {
 		Label: "[i:AnglerTackleBag] Angler Quest Pity"
-		Tooltip: Makes Angler give his important items at certain quests if he hasn't dropped them yet.
+		Tooltip: Makes the Angler give his important items at certain quests if he hasn't rewarded them yet.
 	}
 
 	InstantItems: {
 		Label: "[i:Dynamite] Instant Items"
-		Tooltip: Enables/disables Instant items, such as the Instahouse, Instabridge and Instavator.
+		Tooltip: Enables/disables Instant items, such as the Instahouse, Instabridge, and Instavator.
 	}
 
 	FasterBedSpeed: {
@@ -274,52 +234,59 @@ FargoClientConfig: {
 
 	AutoReforge: {
 		Label: "[s:Fargowiltas/Reforge] Automatic Reforge"
-		Tooltip: Modifies goblin tinkerer's reforge menu.
+		Tooltip: Modifies the Goblin Tinkerer's reforge menu to include the ability to automatically reforge until a desired prefix is rolled.
 	}
 
 	ExpandedTooltips: {
-		Label: "[i:171] More tooltips indicate Mutant Mod changes"
-		Tooltip: ""
+		Label: "[i:171] Tooltips Indicating Mutant Mod Changes"
+		Tooltip:
+			'''
+			Adds tooltip lines to items which gain new or modified effects from Fargo's Mutant.
+			Also adds tooltip lines to items which are sold by a Town NPC.
+			'''
 	}
 
 	ExactTooltips: {
-		Label: "[i:171] Tooltips display exact item speed and knockback"
-		Tooltip: Item speed is listed in use time, meaning bigger number = slower.
-	}
-
-	ColoredDamageTypes: {
-		Label: "[i:171] Damage tooltips are colored by damage type"
-		Tooltip: ""
+		Label: "[i:171] Tooltips Display Exact Item Speed and Knockback"
+		Tooltip:
+			'''
+			Weapon tooltips will display their exact item speed and knockback in parentheses.
+			Note that item speed is listed in use time, meaning bigger number = slower.
+			'''
 	}
 
 	DoubleTapDashDisabled: {
-		Label: "[i:3097] Disable double-tap for dashes"
+		Label: "[i:3097] Disable Double-Tap for Dashes"
 		Tooltip: Prevent dashes from using the normal double-tap keybind. The Dash key is available regardless of this config.
 	}
 
 	DoubleTapSetBonusDisabled: {
-		Label: "[i:3776] Disable double-tap for Set Bonuses"
+		Label: "[i:3776] Disable Double-Tap for Set Bonuses"
 		Tooltip: Prevent set bonuses from using the normal double-tap keybind. The Set Bonus key is available regardless of this config.
 	}
 
 	DebuffOpacity: {
 		Label: "[i:1612] Debuff Display Max Opacity"
-		Tooltip: ""
+		Tooltip: Controls the opacity of the Debuff Display.
 	}
 
 	DebuffFaderRatio: {
 		Label: "[i:1612] Debuff Duration Fader Strength"
-		Tooltip: ""
+		Tooltip:
+			'''
+			Controls the opacity of the Debuff Display's fade as a debuff expires.
+			Set to 0 to disable fading entirely.
+			'''
 	}
 
 	HideTogglerWhenInventoryIsClosed: {
-		Label: "[i:Fargowiltas/TogglerIconItem] Only show toggler menu when inventory is open"
-		Tooltip: If true, the toggle menu is automatically hidden when your inventory is closed.
+		Label: "[i:Fargowiltas/TogglerIconItem] Only Show Toggler Menu When Inventory is Open"
+		Tooltip: Automatically hides the toggle menu when the inventory is closed.
 	}
 
 	ToggleSearchReset: {
-		Label: "[i:Fargowiltas/TogglerIconItem] Toggle menu resets search bar when closed"
-		Tooltip: ""
+		Label: "[i:Fargowiltas/TogglerIconItem] Toggle Menu Resets Search Bar When Closed"
+		Tooltip: Toggle whether the toggle menu's search bar persists or is reset when closed.
 	}
 
 	TransparentFriendlyProjectiles: {
@@ -329,7 +296,11 @@ FargoClientConfig: {
 
 	MultiplayerDeathSpectate: {
 		Label: "[i:3230] Multiplayer Death Spectate"
-		Tooltip: ""
+		Tooltip:
+			'''
+			Allows for dead players to spectate other players in multiplayer.
+			Using left-click and right-click will cycle between active players to spectate.
+			'''
 	}
 
 	DisableAllScopeView: {
@@ -348,8 +319,8 @@ FargoClientConfig: {
 	}
 
 	HideUnlimitedBuffs: {
-		Label: "[i:292] Hide unlimited buffs in tray"
-		Tooltip: ""
+		Label: "[i:292] Hide Unlimited Buffs in Tray"
+		Tooltip: Buff effects which are granted infinitely are not displayed in the buff tray below the hotbar.
 	}
 
 	NoTransparentPets: {

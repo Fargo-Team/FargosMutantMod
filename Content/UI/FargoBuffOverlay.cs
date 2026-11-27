@@ -81,7 +81,7 @@ public class FargoBuffOverlay
 
                 Vector2 drawPos = player.Top;
                 drawPos.Y -= (position * Main.UIScale + yOffset);
-                drawPos.X += (36f * Main.UIScale) * (i - midpoint);
+                drawPos.X += (36f) * (i - midpoint);
 
                 drawPos -= player.MountedCenter; //turn it into just the offset from player center
                 drawPos += player.MountedCenter;

@@ -68,8 +68,8 @@ public class CombinedUI : FargoUI
     {
         if (!Main.playerInventory)
         {
-            RemoveAllChildren();
-            OnInitialize();
+            //RemoveAllChildren();
+            //OnInitialize();
             FargoUIManager.Close<CombinedUI>();
             Closing = false; // skip closing animation
         }

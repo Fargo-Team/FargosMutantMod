@@ -57,9 +57,7 @@ public class Mutant : ModNPC
         NPCID.Sets.AttackAverageChance[NPC.type] = 30;
         NPCID.Sets.FaceEmote[NPC.type] = ModContent.EmoteBubbleType<MutantEmote>();
 
-        NPCID.Sets.ShimmerTownTransform[NPC.type] = true; // This set says that the Town NPC has a Shimmered form. Otherwise, the Town NPC will become transparent when touching Shimmer like other enemies.
-
-        NPCID.Sets.ShimmerTownTransform[Type] = true; // Allows for this NPC to have a different texture after touching the Shimmer liquid.
+        //NPCID.Sets.ShimmerTownTransform[NPC.type] = true; // This set says that the Town NPC has a Shimmered form. Otherwise, the Town NPC will become transparent when touching Shimmer like other enemies.
 
         NPCID.Sets.NPCBestiaryDrawModifiers drawModifiers = new()
         {

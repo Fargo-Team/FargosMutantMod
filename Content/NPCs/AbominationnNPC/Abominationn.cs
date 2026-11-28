@@ -60,8 +60,7 @@ public class Abominationn : ModNPC
         NPCID.Sets.HatOffsetY[NPC.type] = 2;
         NPCID.Sets.FaceEmote[NPC.type] = ModContent.EmoteBubbleType<AbominationnEmote>();
 
-        NPCID.Sets.ShimmerTownTransform[Type] = true;
-        NPCID.Sets.ShimmerTownTransform[Type] = true;
+        //NPCID.Sets.ShimmerTownTransform[Type] = true;
 
         NPCID.Sets.NPCBestiaryDrawModifiers drawModifiers = new()
         {

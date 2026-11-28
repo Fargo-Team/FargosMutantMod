@@ -1,4 +1,5 @@
-﻿using Fargowiltas.Common.Configs;
+﻿global using MutantTextures = Fargowiltas.Core.AssetReferences.Assets.Textures;
+using Fargowiltas.Common.Configs;
 using Fargowiltas.Common.Systems;
 using Fargowiltas.Common.Systems.Collections;
 using Fargowiltas.Content.Buffs;

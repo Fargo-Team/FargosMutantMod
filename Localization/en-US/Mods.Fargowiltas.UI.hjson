@@ -1,13 +1,13 @@
 Close: Close
 Clear: Clear Search
 CombinedUIButton: Open Utilities
-PotionToggler: "[s:Fargowiltas/PotionToggler] Potion Toggles"
+PotionToggler: Potion Toggler
 On: On
 Off: Off
 
 StatSheet: {
 	// misc
-	CombinedUI: "[s:Fargowiltas/StatSheet] Stat Sheet"
+	CombinedUI: Stat Sheet
 	InternalName: Stat Sheet
 	PermaUpgrade: Permanent Upgrades
 	// combat

@@ -146,46 +146,6 @@ FargoServerConfig: {
 		Tooltip: ""
 	}
 
-	DrunkWorld: {
-		Label: "[i:353] «Пьяный» мир"
-		Tooltip: ""
-	}
-
-	BeeWorld: {
-		Label: "[i:1133] Мир «Только не пчёлы»"
-		Tooltip: ""
-	}
-
-	WorthyWorld: {
-		Label: "[i:2107] Мир «Для достойных»"
-		Tooltip: ""
-	}
-
-	CelebrationWorld: {
-		Label: "[i:3732] Мир «Празднование»"
-		Tooltip: ""
-	}
-
-	ConstantWorld: {
-		Label: "[i:5109] Мир «Постоянство»"
-		Tooltip: ""
-	}
-
-	NoTrapsWorld: {
-		Label: "[i:510] Мир «Без ловушек»"
-		Tooltip: ""
-	}
-
-	RemixWorld: {
-		Label: "[i:4711] Мир «Ремикс»"
-		Tooltip: ""
-	}
-
-	ZenithWorld: {
-		Label: "[i:4956] Мир «Зенит»"
-		Tooltip: ""
-	}
-
 	EnemyHealth: {
 		Label: "[i:29] Здоровье врагов"
 		Tooltip: Умножает здоровье всех врагов.
@@ -297,11 +257,6 @@ FargoClientConfig: {
 	ExactTooltips: {
 		Label: "[i:171] Описания показывают точные скорость предмета и отбрасывание"
 		Tooltip: Скорость предмета измеряется во времени использования, т.е. чем больше число, тем медленнее скорость.
-	}
-
-	ColoredDamageTypes: {
-		Label: "[i:171] Строки описания с уроном окрашиваются в цвет урона"
-		Tooltip: ""
 	}
 
 	DoubleTapDashDisabled: {

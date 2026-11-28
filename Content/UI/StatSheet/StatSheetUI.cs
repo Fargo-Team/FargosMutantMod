@@ -76,7 +76,7 @@ public class StatSheetUI : FargoUI
 
     public override void OnLoad()
     {
-        CombinedUI.AddUI<StatSheetUI>(Language.GetText("Mods.Fargowiltas.UI.StatSheet.CombinedUI"), 1); // TODO: localize this
+        CombinedUI.AddUI<StatSheetUI>(MutantTextures.UI.StatSheet.KEY, Language.GetText("Mods.Fargowiltas.UI.StatSheet.CombinedUI"), 1);
     }
 
     public override void OnInitialize()

@@ -48,7 +48,7 @@ public class PotionToggler : FargoUI
 
     public override void OnLoad()
     {
-        CombinedUI.AddUI<PotionToggler>(Language.GetText("Mods.Fargowiltas.UI.PotionToggler"), 2);
+        CombinedUI.AddUI<PotionToggler>(MutantTextures.UI.PotionToggler.KEY, Language.GetText("Mods.Fargowiltas.UI.PotionToggler"), 2);
     }
     public override void UpdateUI()
     {

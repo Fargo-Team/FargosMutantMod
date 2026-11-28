@@ -1,12 +1,18 @@
 ﻿using Fargowiltas.Assets.Textures;
+using Fargowiltas.Core;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using ReLogic.Content;
 using System.Collections.Generic;
 using System.Linq;
 using Terraria;
+using Terraria.Audio;
+using Terraria.DataStructures;
 using Terraria.GameContent.UI.Elements;
+using Terraria.ID;
 using Terraria.Localization;
+using Terraria.ModLoader;
+using Terraria.ModLoader.Config;
 using Terraria.UI;
 
 namespace Fargowiltas.Content.UI;
@@ -18,16 +24,22 @@ public class CombinedUI : FargoUI
 
     public override bool MenuToggleSound => true;
 
-    // note: lower priority -> further up in list
-    public static void AddUI<T>(LocalizedText text, float priority) where T : FargoUI
+    /// <summary>
+    /// Adds a UI element to the Combined UI Menu.
+    /// </summary>
+    /// <typeparam name="T"></typeparam>
+    /// <param name="icon">The asset key</param>
+    /// <param name="text">The text value to be used on hovering your UI</param>
+    /// <param name="priority">Where your UI is positioned in the list. Lower priority is further up the list</param>
+    public static void AddUI<T>(string icon, LocalizedText text, float priority) where T : FargoUI
     {
-        AddUI(FargoUIManager.Get<T>(), text, priority);
+        AddUI(FargoUIManager.Get<T>(), icon, text, priority);
     }
-    public static void AddUI(FargoUI ui, LocalizedText text, float priority)
+    public static void AddUI(FargoUI ui, string icon, LocalizedText text, float priority)
     {
         if (List.Any(e => e.UI == ui))
             return;
-        var element = new CombinedUIElement(text, ui, priority);
+        var element = new CombinedUIElement(icon, text, ui, priority);
         List.Add(element);
     }
 
@@ -44,14 +56,39 @@ public class CombinedUI : FargoUI
 
     public static List<CombinedUIElement> List = [];
     public static int ListElements => List.Count;
+
+    public static bool Closing;
     public override void OnLoad()
     {
         //FargoUIManager.Open<CombinedUI>();
     }
+
+    public static float openingInterpolant;
     public override void UpdateUI()
     {
         if (!Main.playerInventory)
+        {
+            RemoveAllChildren();
+            OnInitialize();
             FargoUIManager.Close<CombinedUI>();
+            Closing = false; // skip closing animation
+        }
+
+        if (FargoUIManager.IsOpen<CombinedUI>() && !Closing)
+            openingInterpolant = MathHelper.Clamp(openingInterpolant += 0.08f, 0, 1);
+        
+        if (Closing && FargoUIManager.IsOpen<CombinedUI>())
+        {
+            openingInterpolant = MathHelper.Clamp(openingInterpolant -= 0.08f, 0, 1);
+            if (openingInterpolant <= 0)
+            {
+                Closing = false;
+                FargoUIManager.Close<CombinedUI>();
+            }
+        }
+
+        if (!Closing && !FargoUIManager.IsOpen<CombinedUI>())
+            openingInterpolant = 0;
     }
     public override void OnInitialize()
     {
@@ -59,16 +96,16 @@ public class CombinedUI : FargoUI
         int x = CombinedUIButton.x;
         int y = CombinedUIButton.y;
 
-        int width = 180;
+        int width = 50;
         int wrenchHalfWidth = 15;
 
         int spacing = 6;
         int elementHeight = 40;
-        int elementWidth = width - 2 * spacing;
+        int elementWidth = width - 2 * 6;
 
         int height = spacing + (elementHeight + spacing) * ListElements;
 
-        Vector2 offset = new(x - width + wrenchHalfWidth * 2, y + 40);
+        Vector2 offset = new(x - 40 + wrenchHalfWidth * 2f, y + 30);
 
         // back panel
 
@@ -78,7 +115,8 @@ public class CombinedUI : FargoUI
         BackPanel.Width.Set(width, 0);
         BackPanel.Height.Set(height, 0);
         BackPanel.PaddingLeft = BackPanel.PaddingRight = BackPanel.PaddingTop = BackPanel.PaddingBottom = 0;
-        BackPanel.BackgroundColor = new Color(29, 33, 70) * 0.3f;
+        BackPanel.BackgroundColor *= 0;
+        BackPanel.BorderColor *= 0;
 
         Append(BackPanel);
         // append elements
@@ -149,62 +187,62 @@ public class CombinedUI : FargoUI
 public class CombinedUIElement : UIElement
 {
     public UIPanel Panel;
-    public UIText Text;
+    public string Text;
     public FargoUI UI;
+    public string Icon;
     public float Priority;
 
     public bool Selected;
 
-    public CombinedUIElement(LocalizedText text, FargoUI ui, float priority)
+    public CombinedUIElement(string icon, LocalizedText text, FargoUI ui, float priority)
     {
-        //Panel = new UIPanel();
-        //Panel.Width.Set(0, 1);
-        //Panel.Height.Set(0, 1);
-        //Append(Panel);
-        Text = new UIText(text);
-        Text.Top.Set(0, 0);
-        Text.Left.Set(6, 0);
-        Text.Width.Set(-6, 1);
-        Text.Height.Set(0, 1);
-        Text.TextOriginX = 0;
-        Text.TextOriginY = 0.5f;
-        Append(Text);
-
+        Text = text.Value;
         UI = ui;
         Priority = priority;
+        Icon = icon;
     }
 
-    public int Frame;
-
+    public float panelSize;
     protected override void DrawSelf(SpriteBatch spriteBatch)
     {
         base.DrawSelf(spriteBatch);
 
         CalculatedStyle dimensions = GetDimensions();
+        Asset<Texture2D> Texture = AssetReferences.Assets.Textures.UI.FargoPanelBackground.Asset;
+        Asset<Texture2D> outline = AssetReferences.Assets.Textures.UI.FargoPanelBorder.Asset;
 
-        bool isSelected = FargoUIManager.IsOpen(UI);
-        bool isHovered = IsMouseHovering;
-        Asset<Texture2D> Texture = FargoMutantAssets.UI.CombinedUITab;
-        Rectangle rect = new(0, Texture.Height() / 4 * Frame, Texture.Width(), Texture.Height() / 4);
-        rect.Height -= 2;
-        spriteBatch.Draw(Texture.Value, new((int)dimensions.X, (int)dimensions.Y), rect, Color.White, 0f, Vector2.Zero, 1f, SpriteEffects.None, 0);
-        //Utils.DrawSplicedPanel(spriteBatch, baseTexture.Value, (int)dimensions.X, (int)dimensions.Y, (int)dimensions.Width, (int)dimensions.Height, 10, 10, 10, 10, color * num);
-        if (isSelected)
-        {
-            Frame = 2;
-            if (isHovered)
-                Frame = 3;
+        Vector2 combinedUIPosition = new(CombinedUIButton.x - 4, CombinedUIButton.y);
 
+        Color color = Color.White * CombinedUI.openingInterpolant;
+        Vector2 iconPosition = Vector2.Lerp(combinedUIPosition + new Vector2(19, 15), dimensions.Center(), CombinedUI.openingInterpolant);
+        Rectangle panelFrame = Texture.Value.Frame();
+        float scale = MathHelper.Lerp(1.15f, 1.3f, panelSize);
+
+        spriteBatch.Draw(Texture.Value, iconPosition, panelFrame, color, 0, panelFrame.Size() / 2f, scale * CombinedUI.openingInterpolant, SpriteEffects.None, 0);
+        spriteBatch.Draw(outline.Value, iconPosition, panelFrame, color, 0, panelFrame.Size() / 2f, scale * CombinedUI.openingInterpolant, SpriteEffects.None, 0);
+
+        Texture2D icon = ModContent.Request<Texture2D>(Icon, AssetRequestMode.ImmediateLoad).Value;
+        Texture2D iconGlow = ModContent.Request<Texture2D>(Icon + "_Glow", AssetRequestMode.ImmediateLoad).Value;
+        Rectangle frame = icon.Frame();
+
+        spriteBatch.Draw(icon, iconPosition, frame, color, 0, frame.Size() / 2f, 1 * CombinedUI.openingInterpolant, SpriteEffects.None, 0);
+
+        if (ContainsPoint(Main.MouseScreen))
+        {   
+            if (!Selected)
+            {
+                SoundEngine.PlaySound(SoundID.MenuTick);
+                Selected = true;
+            }
+            panelSize = MathHelper.Clamp(panelSize += 0.08f, 0, 1);
+            Main.instance.MouseTextHackZoom(Language.GetTextValue(Text));
+            spriteBatch.Draw(iconGlow, iconPosition, frame, color, 0, frame.Size() / 2f, 1 * CombinedUI.openingInterpolant, SpriteEffects.None, 0);
         }
-        if (isHovered)
+        else
         {
-            Main.LocalPlayer.mouseInterface = true;
-            if (!isSelected)
-                Frame = 1;
+            Selected = false;
+            panelSize = MathHelper.Clamp(panelSize -= 0.08f, 0, 1);
         }
-
-        if (!isHovered && !isSelected)
-            Frame = 0;
     }
 
     public override void LeftClick(UIMouseEvent evt)

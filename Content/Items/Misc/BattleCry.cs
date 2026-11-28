@@ -60,6 +60,7 @@ public class BattleCry : ModItem
 
         if(Main.netMode != NetmodeID.Server)
             SoundEngine.PlaySound(new SoundStyle("Fargowiltas/Assets/Sounds/Horn"), player.Center);
+
     }
 
     public static void GenerateText(bool isBattle, Player player, bool cry)

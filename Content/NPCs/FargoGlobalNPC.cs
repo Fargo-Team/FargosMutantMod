@@ -526,6 +526,11 @@ public class FargoGlobalNPC : GlobalNPC
             spawnRate = (int)(spawnRate * 0.2f);
             maxSpawns = (int)(maxSpawns * 5f);
         }
+        else if (fargoPlayer.BattleCry && !IsEventOccurring)
+        {
+            spawnRate = (int)(spawnRate * 0.8f);
+            maxSpawns = (int)(maxSpawns * 1.25f);
+        }
 
         if (fargoPlayer.PeaceCry)
         {
@@ -541,6 +546,11 @@ public class FargoGlobalNPC : GlobalNPC
             }
             spawnRate = (int)(spawnRate * 2.5f);
             maxSpawns = (int)(maxSpawns / 2.5f);
+        }
+        else if (fargoPlayer.CalmingCry && !IsEventOccurring)
+        {
+            spawnRate = (int)(spawnRate * 1.25f);
+            maxSpawns = (int)(maxSpawns / 1.25f);
         }
     }
 

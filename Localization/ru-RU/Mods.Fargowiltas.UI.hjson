@@ -1,13 +1,13 @@
 Close: Закрыть
 Clear: Очистить поиск
 CombinedUIButton: Открыть полезные меню
-PotionToggler: "[s:Fargowiltas/PotionToggler] Переключатель зелий"
+PotionToggler: Переключатель зелий
 On: Вкл.
 Off: Выкл.
 
 StatSheet: {
 	// misc
-	CombinedUI: "[s:Fargowiltas/StatSheet] Характеристики"
+	CombinedUI: Характеристики
 	InternalName: Характеристики
 	PermaUpgrade: Улучшения
 	// combat

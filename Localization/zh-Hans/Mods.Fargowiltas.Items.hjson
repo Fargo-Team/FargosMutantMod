@@ -34,18 +34,6 @@ CityBuster: {
 		'''
 }
 
-DoubleObsidianInstabridge: {
-	DisplayName: 双重黑曜石速建平台
-	Tooltip:
-		'''
-		建造2条横跨整个世界的黑曜石平台
-		同时清除平台之间和平台上方的区域
-		下方的平台出现在鼠标位置
-		不会破坏重要区域
-		风险自担
-		'''
-}
-
 GraveBuster: {
 	DisplayName: 墓碑克星
 	Tooltip: 大面积破坏墓碑

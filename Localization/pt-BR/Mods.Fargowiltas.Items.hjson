@@ -34,18 +34,6 @@ CityBuster: {
 		'''
 }
 
-DoubleObsidianInstabridge: {
-	DisplayName: Instaponte de Obsidiana Dupla
-	Tooltip:
-		'''
-		Cria 2 pontes de plataformas de obsidiana por todo o mundo
-		Também limpa a área acima e entre as plataformas
-		A ponte de baixo aparece no seu cursor
-		Evita quebrar áreas importantes
-		Use por sua conta e risco
-		'''
-}
-
 GraveBuster: {
 	DisplayName: Destruidor de Túmulos
 	Tooltip: Destrói Túmulos em uma grande área

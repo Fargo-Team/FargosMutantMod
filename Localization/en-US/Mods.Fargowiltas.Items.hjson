@@ -34,18 +34,6 @@ CityBuster: {
 		'''
 }
 
-DoubleObsidianInstabridge: {
-	DisplayName: Double Obsidian Instabridge
-	Tooltip:
-		'''
-		Creates 2 bridges of obsidian platforms across the whole world
-		Also clears the area between and above the platforms
-		The bottom bridge appears at your cursor
-		Uses your best pickaxe's mining power
-		Use at your own risk
-		'''
-}
-
 GraveBuster: {
 	DisplayName: Grave Buster
 	Tooltip: Destroys tombstones in a 360x360 area
@@ -144,6 +132,7 @@ BattleCry: {
 		'''
 		Left click to toggle increased spawn rates
 		Right click to toggle decreased spawn rates
+		Increased effect outside of events
 		Does not stack with [i:BattlePotion][i:CalmingPotion][i:WaterCandle][i:PeaceCandle][i:Fargowiltas/WarHorn]
 		May also be toggled between modes by right clicking the item in the inventory
 		'''

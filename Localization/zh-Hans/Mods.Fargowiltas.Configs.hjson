@@ -81,7 +81,7 @@ FargoServerConfig: {
 
 	ContainerRecipes: {
 		// Label: "[i:WoodenCrate] Container Recipes"
-		// Tooltip: Adds recipes to convert Crates, Treasure Bags, Herb Bags and other containers to various items that can drop from them.
+		// Tooltip: Adds recipes to convert Crates, Treasure Bags, Herb Bags, and other containers to various items that can drop from them.
 	}
 
 	MiscRecipes: {
@@ -132,46 +132,6 @@ FargoServerConfig: {
 	Christmas: {
 		Label: "[i:1869] 圣诞节"
 		Tooltip: ""
-	}
-
-	DrunkWorld: {
-		Label: "[i:353] 醉酒世界（05162020）"
-		Tooltip: ""
-	}
-
-	BeeWorld: {
-		Label: "[i:1133] 蜜蜂世界（Not the bees）"
-		Tooltip: ""
-	}
-
-	WorthyWorld: {
-		Label: "[i:2107] For the worthy"
-		Tooltip: ""
-	}
-
-	CelebrationWorld: {
-		Label: "[i:3732] 庆典世界（Celebrationmk10/05162021/05162011）"
-		Tooltip: ""
-	}
-
-	ConstantWorld: {
-		Label: "[i:5109] 永恒领域（The constant）"
-		Tooltip: ""
-	}
-
-	NoTrapsWorld: {
-		// Label: "[i:510] No Traps World"
-		// Tooltip: ""
-	}
-
-	RemixWorld: {
-		// Label: "[i:4711] Remix World"
-		// Tooltip: ""
-	}
-
-	ZenithWorld: {
-		// Label: "[i:4956] Zenith World"
-		// Tooltip: ""
 	}
 
 	EnemyHealth: {
@@ -263,12 +223,12 @@ FargoServerConfig: {
 
 	AnglerQuestPity: {
 		// Label: "[i:AnglerTackleBag] Angler Quest Pity"
-		// Tooltip: Makes Angler give his important items at certain quests if he hasn't dropped them yet.
+		// Tooltip: Makes the Angler give his important items at certain quests if he hasn't rewarded them yet.
 	}
 
 	InstantItems: {
 		// Label: "[i:Dynamite] Instant Items"
-		// Tooltip: Enables/disables Instant items, such as the Instahouse, Instabridge and Instavator.
+		// Tooltip: Enables/disables Instant items, such as the Instahouse, Instabridge, and Instavator.
 	}
 
 	FasterBedSpeed: {
@@ -282,7 +242,7 @@ FargoClientConfig: {
 
 	AutoReforge: {
 		// Label: "[s:Fargowiltas/Reforge] Automatic Reforge"
-		// Tooltip: Modifies goblin tinkerer's reforge menu.
+		// Tooltip: Modifies the Goblin Tinkerer's reforge menu to include the ability to automatically reforge until a desired prefix is rolled.
 	}
 
 	ExpandedTooltips: {
@@ -293,11 +253,6 @@ FargoClientConfig: {
 	ExactTooltips: {
 		Label: "[i:171] 工具提示显示精确物品使用速度和击退"
 		Tooltip: 物品使用速度以使用时间表示，数字越大，使用速度越慢
-	}
-
-	ColoredDamageTypes: {
-		// Label: "[i:171] Damage tooltips are colored by damage type"
-		// Tooltip: ""
 	}
 
 	DoubleTapDashDisabled: {

@@ -81,7 +81,7 @@ FargoServerConfig: {
 
 	ContainerRecipes: {
 		// Label: "[i:WoodenCrate] Container Recipes"
-		// Tooltip: Adds recipes to convert Crates, Treasure Bags, Herb Bags and other containers to various items that can drop from them.
+		// Tooltip: Adds recipes to convert Crates, Treasure Bags, Herb Bags, and other containers to various items that can drop from them.
 	}
 
 	MiscRecipes: {
@@ -131,46 +131,6 @@ FargoServerConfig: {
 
 	Christmas: {
 		Label: "[i:1869] Tempo Natalino"
-		Tooltip: ""
-	}
-
-	DrunkWorld: {
-		Label: "[i:353] Mundo Bêbado"
-		Tooltip: ""
-	}
-
-	BeeWorld: {
-		Label: "[i:1133] Mundo de Abelha"
-		Tooltip: ""
-	}
-
-	WorthyWorld: {
-		Label: "[i:2107] Mundo For The Worthy"
-		Tooltip: ""
-	}
-
-	CelebrationWorld: {
-		Label: "[i:3732] Mundo de Celebração"
-		Tooltip: ""
-	}
-
-	ConstantWorld: {
-		Label: "[i:5109] Mundo Constante"
-		Tooltip: ""
-	}
-
-	NoTrapsWorld: {
-		Label: "[i:510] Mundo Sem Armadilhas"
-		Tooltip: ""
-	}
-
-	RemixWorld: {
-		Label: "[i:4711] Mundo Remix"
-		Tooltip: ""
-	}
-
-	ZenithWorld: {
-		Label: "[i:4956] Mundo Zênite"
 		Tooltip: ""
 	}
 
@@ -255,12 +215,12 @@ FargoServerConfig: {
 
 	AnglerQuestPity: {
 		// Label: "[i:AnglerTackleBag] Angler Quest Pity"
-		// Tooltip: Makes Angler give his important items at certain quests if he hasn't dropped them yet.
+		// Tooltip: Makes the Angler give his important items at certain quests if he hasn't rewarded them yet.
 	}
 
 	InstantItems: {
 		// Label: "[i:Dynamite] Instant Items"
-		// Tooltip: Enables/disables Instant items, such as the Instahouse, Instabridge and Instavator.
+		// Tooltip: Enables/disables Instant items, such as the Instahouse, Instabridge, and Instavator.
 	}
 
 	FasterBedSpeed: {
@@ -274,7 +234,7 @@ FargoClientConfig: {
 
 	AutoReforge: {
 		// Label: "[s:Fargowiltas/Reforge] Automatic Reforge"
-		// Tooltip: Modifies goblin tinkerer's reforge menu.
+		// Tooltip: Modifies the Goblin Tinkerer's reforge menu to include the ability to automatically reforge until a desired prefix is rolled.
 	}
 
 	ExpandedTooltips: {
@@ -285,11 +245,6 @@ FargoClientConfig: {
 	ExactTooltips: {
 		Label: "[i:171] Descrições de itens mostram a velocidade e recuo exatos dos itens"
 		Tooltip: Velocidade do item está lista no tempo de uso, então números maiores = mais devagar.
-	}
-
-	ColoredDamageTypes: {
-		// Label: "[i:171] Damage tooltips are colored by damage type"
-		// Tooltip: ""
 	}
 
 	DoubleTapDashDisabled: {
@@ -313,13 +268,13 @@ FargoClientConfig: {
 	}
 
 	HideTogglerWhenInventoryIsClosed: {
-		// Label: "[i:Fargowiltas/TogglerIconItem] Only show toggler menu when inventory is open"
-		// Tooltip: If true, the toggle menu is automatically hidden when your inventory is closed.
+		// Label: "[i:Fargowiltas/TogglerIconItem] Only Show Toggler Menu When Inventory is Open"
+		// Tooltip: Automatically hides the toggle menu when the inventory is closed.
 	}
 
 	ToggleSearchReset: {
-		// Label: "[i:Fargowiltas/TogglerIconItem] Toggle menu resets search bar when closed"
-		// Tooltip: ""
+		// Label: "[i:Fargowiltas/TogglerIconItem] Toggle Menu Resets Search Bar When Closed"
+		// Tooltip: Toggle whether the toggle menu's search bar persists or is reset when closed.
 	}
 
 	TransparentFriendlyProjectiles: {

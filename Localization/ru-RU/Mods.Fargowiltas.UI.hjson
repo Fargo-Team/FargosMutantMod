@@ -130,7 +130,7 @@ LumberJack: {
 
 	Cost: Цена:
 	Empty: Здесь ничего нет!
-	Biome: Биом
+	Biome: ""
 	WoodTitle: Древесина:
 	FruitTitle: Доступные фрукты
 	CritterTitle: Доступные существа

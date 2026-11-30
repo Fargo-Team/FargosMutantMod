@@ -1126,13 +1126,14 @@ Semistation: {
 		'''
 }
 
-SiblingPylon: {
-	DisplayName: 血亲晶塔
-	Tooltip:
+SpacePylon: {
+	// DisplayName: Space Pylon
+	/* Tooltip:
 		'''
-		当附近有突变体，憎恶和戴薇安时可以传送至另一个晶塔
-		只能放置一个
-		'''
+		Teleport to another pylon when Mutant, Abominationn, and Deviantt are nearby
+		Can be placed in the air
+		You can only place one per type
+		''' */
 }
 
 UnsafeGraniteWall: {

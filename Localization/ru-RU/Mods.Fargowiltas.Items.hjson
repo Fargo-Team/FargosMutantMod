@@ -1065,13 +1065,14 @@ Semistation: {
 		'''
 }
 
-SiblingPylon: {
-	DisplayName: Пилон собратьев
-	Tooltip:
+SpacePylon: {
+	// DisplayName: Space Pylon
+	/* Tooltip:
 		'''
-		Телепортируйтесь к другому пилону, когда Мутант, Отвратт и Девиантт находятся поблизости
-		В мире можно поставить только один пилон
-		'''
+		Teleport to another pylon when Mutant, Abominationn, and Deviantt are nearby
+		Can be placed in the air
+		You can only place one per type
+		''' */
 }
 
 UnsafeGraniteWall: {

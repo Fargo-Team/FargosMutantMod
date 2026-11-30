@@ -412,9 +412,9 @@ public class Mutant : ModNPC
         }
 
         Condition siblingPylonCondition = new("Mods.Fargowiltas.Conditions.SiblingPylon", () => Condition.NpcIsPresent(NPCType<Abominationn>()).Predicate.Invoke() && Condition.NpcIsPresent(NPCType<Deviantt>()).Predicate.Invoke());
-        npcShop1.Add(new Item(ItemType<SiblingPylon>()), Condition.HappyEnoughToSellPylons, siblingPylonCondition);
-        npcShop2.Add(new Item(ItemType<SiblingPylon>()), Condition.HappyEnoughToSellPylons, siblingPylonCondition);
-        npcShop3.Add(new Item(ItemType<SiblingPylon>()), Condition.HappyEnoughToSellPylons, siblingPylonCondition);
+        npcShop1.Add(new Item(ItemType<SpacePylon>()), Condition.HappyEnoughToSellPylons, siblingPylonCondition);
+        npcShop2.Add(new Item(ItemType<SpacePylon>()), Condition.HappyEnoughToSellPylons, siblingPylonCondition);
+        npcShop3.Add(new Item(ItemType<SpacePylon>()), Condition.HappyEnoughToSellPylons, siblingPylonCondition);
 
         npcShop1.Register();
         npcShop2.Register();

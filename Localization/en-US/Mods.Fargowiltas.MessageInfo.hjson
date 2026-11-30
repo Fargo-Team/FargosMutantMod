@@ -3,8 +3,8 @@ Common: {
 	Period: .
 }
 
-SiblingPylonNotNearSiblings: That pylon needs the mutated siblings to function.
-NearbySiblingPylonNotNearSiblings: The nearby pylon needs the mutated siblings to function.
+SpacePylonNotNearSiblings: That pylon needs the mutated siblings to function.
+NearbySpacePylonNotNearSiblings: The nearby pylon needs the mutated siblings to function.
 NewItemUnlocked: A new item has been unlocked in {0}'s shop!
 HaveAwoken: "{0} have awoken!"
 // Cancel Event

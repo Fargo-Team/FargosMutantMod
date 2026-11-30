@@ -8,7 +8,7 @@ OmnistationSheet.MapEntry: Omnistation
 OmnistationSheet2.MapEntry: Omnistation
 RegalStatueSheet.MapEntry: Regal Statue
 SemistationSheet.MapEntry: Semistation
-SiblingPylonTile.MapEntry: Sibling Pylon
+SpacePylonTile.MapEntry: Space Pylon
 PurityTotemSheet.MapEntry: Purity Totem
 EnchantedTreeSheet.MapEntry: Enchanted Tree
 ChestWizardSheet.MapEntry: Chest Wizard

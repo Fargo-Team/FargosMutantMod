@@ -365,7 +365,7 @@ public class Deviantt : ModNPC
             .Add(new Item(ItemType<GrandCross>()) { shopCustomPrice = Item.buyPrice(copper: 150000) }, new Condition("Mods.Fargowiltas.Conditions.PaladinDown", () => FargoWorld.DownedBools["paladin"]))
             .Add(new Item(ItemType<AmalgamatedSkull>()) { shopCustomPrice = Item.buyPrice(copper: 300000) }, new Condition("Mods.Fargowiltas.Conditions.SkeleGunDown", () => FargoWorld.DownedBools["skeletonGun"]))
             .Add(new Item(ItemType<AmalgamatedSpirit>()) { shopCustomPrice = Item.buyPrice(copper: 300000) }, new Condition("Mods.Fargowiltas.Conditions.SkeleMagesDown", () => FargoWorld.DownedBools["skeletonMage"]))
-            .Add(new Item(ItemType<SiblingPylon>()), Condition.HappyEnoughToSellPylons, siblingPylonCondition)
+            .Add(new Item(ItemType<SpacePylon>()), Condition.HappyEnoughToSellPylons, siblingPylonCondition)
         ;
 
         npcShop.Register();

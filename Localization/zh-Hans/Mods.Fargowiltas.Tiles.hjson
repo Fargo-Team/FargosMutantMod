@@ -8,7 +8,7 @@ OmnistationSheet.MapEntry: 万能增益站
 OmnistationSheet2.MapEntry: 万能增益站
 RegalStatueSheet.MapEntry: 帝王雕像
 SemistationSheet.MapEntry: 多功能增益站
-SiblingPylonTile.MapEntry: 血亲晶塔
+// SpacePylonTile.MapEntry: Space Pylon
 PurityTotemSheet.MapEntry: 纯净图腾
 // EnchantedTreeSheet.MapEntry: Enchanted Tree
 // ChestWizardSheet.MapEntry: Chest Wizard

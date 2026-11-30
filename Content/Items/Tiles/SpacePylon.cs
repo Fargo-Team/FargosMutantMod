@@ -1,13 +1,13 @@
-﻿using Fargowiltas.Content.NPCs.AbominationnNPC;
+using Fargowiltas.Content.NPCs.AbominationnNPC;
 using Fargowiltas.Content.NPCs.DevianttNPC;
 using Fargowiltas.Content.NPCs.MutantNPC;
-using Fargowiltas.TileEntities;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using ReLogic.Content;
 using System.Linq;
 using Terraria;
 using Terraria.DataStructures;
+using Terraria.Enums;
 using Terraria.GameContent;
 using Terraria.GameContent.ObjectInteractions;
 using Terraria.ID;
@@ -19,7 +19,18 @@ using Terraria.ObjectData;
 
 namespace Fargowiltas.Content.Items.Tiles;
 
-public class SiblingPylonTile : ModPylon
+[LegacyName("SiblingPylon")]
+public class SpacePylon : ModItem
+{
+    public override void SetDefaults()
+    {
+        Item.DefaultToPlaceableTile(ModContent.TileType<SpacePylonTile>());
+        Item.SetShopValues(ItemRarityColor.Blue1, Item.buyPrice(gold: 10));
+    }
+}
+
+[LegacyName("SiblingPylonTile")]
+public class SpacePylonTile : ModPylon
 {
     public const int CrystalVerticalFrameCount = 8;
 
@@ -38,13 +49,15 @@ public class SiblingPylonTile : ModPylon
     public override void SetStaticDefaults()
     {
         Main.tileLighted[Type] = true;
-        Main.tileFrameImportant[Type] = true;
+        Main.tileFrameImportant[Type] = true; 
 
         TileObjectData.newTile.CopyFrom(TileObjectData.Style3x4);
         TileObjectData.newTile.LavaDeath = false;
         TileObjectData.newTile.DrawYOffset = 2;
         TileObjectData.newTile.StyleHorizontal = true;
-        TEModdedPylon moddedPylon = ModContent.GetInstance<SiblingPylonTileEntity>();
+        // todo: make it so you can place it midair without it breaking.
+        //TileObjectData.newTile.AnchorBottom = new AnchorData(AnchorType.PlanterBox | AnchorType.PlatformNonHammered | AnchorType.EmptyTile | AnchorType.SolidTile, TileObjectData.newTile.Width, 0); // place in air :)
+        TEModdedPylon moddedPylon = ModContent.GetInstance<SpacePylonTileEntity>();
         TileObjectData.newTile.HookCheckIfCanPlace = new PlacementHook(moddedPylon.PlacementPreviewHook_CheckIfCanPlace, 1, 0, true);
         TileObjectData.newTile.HookPostPlaceMyPlayer = new PlacementHook(moddedPylon.Hook_AfterPlacement, -1, 0, false);
 
@@ -90,12 +103,12 @@ public class SiblingPylonTile : ModPylon
     public override void MouseOver(int i, int j)
     {
         Main.LocalPlayer.cursorItemIconEnabled = true;
-        Main.LocalPlayer.cursorItemIconID = ModContent.ItemType<SiblingPylon>();
+        Main.LocalPlayer.cursorItemIconID = ModContent.ItemType<SpacePylon>();
     }
 
     public override void KillMultiTile(int i, int j, int frameX, int frameY)
     {
-        ModContent.GetInstance<SiblingPylonTileEntity>().Kill(i, j);
+        ModContent.GetInstance<SpacePylonTileEntity>().Kill(i, j);
 
         //Item.NewItem(new EntitySource_TileBreak(i, j), i * 16, j * 16, 3, 4, ModContent.ItemType<SiblingPylon>());
     }
@@ -121,7 +134,7 @@ public class SiblingPylonTile : ModPylon
         if (!NearEnoughSiblings(tilePos))
         {
             destinationPylonValid = false;
-            errorKey = "Mods.Fargowiltas.MessageInfo.SiblingPylonNotNearSiblings";
+            errorKey = "Mods.Fargowiltas.MessageInfo.SpacePylonNotNearSiblings";
         }
     }
 
@@ -131,7 +144,7 @@ public class SiblingPylonTile : ModPylon
         if (!NearEnoughSiblings(tilePos))
         {
             destinationPylonValid = false;
-            errorKey = "Mods.Fargowiltas.MessageInfo.NearbySiblingPylonNotNearSiblings";
+            errorKey = "Mods.Fargowiltas.MessageInfo.NearbySpacePylonNotNearSiblings";
         }
     }
 
@@ -153,6 +166,9 @@ public class SiblingPylonTile : ModPylon
     public override void DrawMapIcon(ref MapOverlayDrawContext context, ref string mouseOverText, TeleportPylonInfo pylonInfo, bool isNearPylon, Color drawColor, float deselectedScale, float selectedScale)
     {
         bool mouseOver = DefaultDrawMapIcon(ref context, mapIcon, pylonInfo.PositionInTiles.ToVector2() + new Vector2(1.5f, 2f), drawColor, deselectedScale, selectedScale);
-        DefaultMapClickHandle(mouseOver, pylonInfo, "Mods.Fargowiltas.Items.SiblingPylon.DisplayName", ref mouseOverText);
+        DefaultMapClickHandle(mouseOver, pylonInfo, "Mods.Fargowiltas.Items.SpacePylon.DisplayName", ref mouseOverText);
     }
 }
+
+[LegacyName("SiblingPylonTileEntity")]
+internal class SpacePylonTileEntity : TEModdedPylon { }

@@ -3,8 +3,8 @@ Common: {
 	Period: .
 }
 
-SiblingPylonNotNearSiblings: Aquele Pilar precisa dos Irmãos Mutados por perto para funcionar.
-NearbySiblingPylonNotNearSiblings: Aquele Pilar precisa dos Irmãos Mutados por perto para funcionar.
+// SpacePylonNotNearSiblings: That pylon needs the mutated siblings to function.
+// NearbySpacePylonNotNearSiblings: The nearby pylon needs the mutated siblings to function.
 NewItemUnlocked: Um novo item foi desbloqueado na loja da {0}!
 HaveAwoken: "{0} Acordou"
 // Cancel Event

@@ -8,7 +8,7 @@ OmnistationSheet.MapEntry: Omnistação
 OmnistationSheet2.MapEntry: Omnistação
 RegalStatueSheet.MapEntry: Estátua Régia
 SemistationSheet.MapEntry: Semistação
-SiblingPylonTile.MapEntry: Pilar dos Irmãos
+// SpacePylonTile.MapEntry: Space Pylon
 PurityTotemSheet.MapEntry: Totem da Pureza
 // EnchantedTreeSheet.MapEntry: Enchanted Tree
 // ChestWizardSheet.MapEntry: Chest Wizard

@@ -3,8 +3,8 @@ Common: {
 	Period: 。
 }
 
-SiblingPylonNotNearSiblings: 目标晶塔需要三兄妹在附近才能使用
-NearbySiblingPylonNotNearSiblings: 当前晶塔需要三兄妹在附近才能使用
+// SpacePylonNotNearSiblings: That pylon needs the mutated siblings to function.
+// NearbySpacePylonNotNearSiblings: The nearby pylon needs the mutated siblings to function.
 NewItemUnlocked: "{0}解锁了新商品！"
 HaveAwoken: "{0}已苏醒！"
 // Cancel Event

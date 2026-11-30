@@ -1,4 +1,4 @@
-﻿CrimsonAltarSheet.MapEntry: Багряный алтарь
+CrimsonAltarSheet.MapEntry: Багряный алтарь
 CrucibleCosmosSheet.MapEntry: Горнило Космоса
 DemonAltarSheet.MapEntry: Демонический алтарь
 ElementalAssemblerSheet.MapEntry: Элементальный ассемблер
@@ -8,7 +8,7 @@ OmnistationSheet.MapEntry: Омнистанция
 OmnistationSheet2.MapEntry: Омнистанция
 RegalStatueSheet.MapEntry: Королевская статуя
 SemistationSheet.MapEntry: Полустанция
-SiblingPylonTile.MapEntry: Пилон собратьев
+// SpacePylonTile.MapEntry: Space Pylon
 PurityTotemSheet.MapEntry: Тотем чистоты
 EnchantedTreeSheet.MapEntry: Зачарованное дерево
 ChestWizardSheet.MapEntry: Сундучный волшебник

@@ -8,7 +8,7 @@ OmnistationSheet.MapEntry: Омнистанция
 OmnistationSheet2.MapEntry: Омнистанция
 RegalStatueSheet.MapEntry: Королевская статуя
 SemistationSheet.MapEntry: Полустанция
-// SpacePylonTile.MapEntry: Space Pylon
+SpacePylonTile.MapEntry: Пилон космоса
 PurityTotemSheet.MapEntry: Тотем чистоты
 EnchantedTreeSheet.MapEntry: Зачарованное дерево
 ChestWizardSheet.MapEntry: Сундучный волшебник

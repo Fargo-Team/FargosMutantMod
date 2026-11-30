@@ -3,8 +3,8 @@ Common: {
 	Period: .
 }
 
-// SpacePylonNotNearSiblings: That pylon needs the mutated siblings to function.
-// NearbySpacePylonNotNearSiblings: The nearby pylon needs the mutated siblings to function.
+SpacePylonNotNearSiblings: Этому пилон нужны мутировавшие собратья, чтобы работать.
+NearbySpacePylonNotNearSiblings: Пилон поблизости нужны мутировавшие собратья, чтобы работать.
 NewItemUnlocked: Новый предмет доступен в магазине у: {0}!
 HaveAwoken: "{0} пробуждается!"
 // Cancel Event

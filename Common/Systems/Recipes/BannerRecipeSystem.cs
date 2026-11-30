@@ -1,4 +1,4 @@
-﻿using Fargowiltas.Common.Configs;
+using Fargowiltas.Common.Configs;
 using Fargowiltas.Utilities;
 using System.Collections.Generic;
 using Terraria;
@@ -595,7 +595,7 @@ public class BannerRecipeSystem : ModSystem
 
     private static void AddBannerToMiscItemRecipes()
     {
-        AddBannerToItemRecipe(AnySlimesBanner, ItemID.SlimeStaff, bannerAmount: 50);
+        AddBannerGroupToItemRecipe(AnySlimesBanner, ItemID.SlimeStaff, groupAmount: 50);
         AddBannerToItemRecipe(ItemID.PinkyBanner, ItemID.SlimeStaff, bannerAmount: 2);
         AddBannerToItemRecipe(ItemID.DripplerBanner, ItemID.MoneyTrough);
         AddBannerToItemRecipe(ItemID.FlyingFishBanner, ItemID.CarbonGuitar);

@@ -455,7 +455,7 @@ Squirrel: {
 	NPCName5: Truffle
 	NPCName6: Furgo
 	NPCName7: Squeaks
-	Bestiary: This dapper critter sells duplicates of valuable items that it notices in inventories. Won't divulge how it gets them, mostly because it can't speak.
+	Bestiary: This dapper critter sells strange gadgets and artifacts. Won't divulge how it gets them, mostly because it can't speak.
 
 	TownNPCMood: {
 		Content: *content squeak*

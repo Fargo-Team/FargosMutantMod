@@ -1,6 +1,7 @@
 ﻿using Microsoft.Xna.Framework;
 using System.Collections.Generic;
 using System.Linq;
+using System.Xml.Linq;
 using Terraria;
 using Terraria.GameContent.UI.Elements;
 using Terraria.UI;
@@ -47,9 +48,10 @@ public class UIDragablePanel : UIPanel
         {
             Main.LocalPlayer.mouseInterface = true;
         }
-
+        
         if (!dragging && ContainsPoint(Main.MouseScreen) && Main.mouseLeft && !UIScrollbarClamped.IsDragging)
         {
+            
             bool upperMost = true;
             if (ExtraChildren != null)
             {
@@ -57,8 +59,10 @@ public class UIDragablePanel : UIPanel
 
                 foreach (UIElement element in children)
                 {
+
                     if (element.ContainsPoint(Main.MouseScreen) && element as UIPanel == null)
                     {
+                        
                         upperMost = false;
                         break;
                     }
@@ -70,6 +74,7 @@ public class UIDragablePanel : UIPanel
         }
         else if (dragging && !Main.mouseLeft)
         {
+            
             DragEnd(Main.MouseScreen);
         }
 

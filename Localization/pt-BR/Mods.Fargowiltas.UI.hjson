@@ -172,6 +172,8 @@ PotionCooler: {
 	// FlaskWarn: "[c/FFFF99:Warning:] Only one flask can be active at a time! (Active Flask: {0})"
 	// Store: Store
 	// Completion: "{0} more until completion"
+	// EnableAll: Enable All
+	// DisableAll: Disable All
 }
 
 EnchantedTree: {

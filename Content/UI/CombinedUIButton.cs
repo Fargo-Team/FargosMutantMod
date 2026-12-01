@@ -32,7 +32,9 @@ public class CombinedUIButton : FargoUI
         }
         else
             FargoUIManager.Open<CombinedUIButton>();
+        
     }
+    
     public const int x = 570;
     public const int y = 278;
     public override void OnActivate()
@@ -61,6 +63,7 @@ public class CombinedUIButton : FargoUI
     }
     private void IconHighlight_MouseOver(UIMouseEvent evt, UIElement listeningElement)
     {
+        
     }
     private void IconHighlight_OnClick(UIMouseEvent evt, UIElement listeningElement)
     {

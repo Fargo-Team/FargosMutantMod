@@ -244,7 +244,13 @@ public class CombinedUIElement : UIElement
             panelSize = MathHelper.Clamp(panelSize -= 0.08f, 0, 1);
         }
     }
-
+    public override void Update(GameTime gameTime)
+    {
+        if (ContainsPoint(Main.MouseScreen))
+        {
+            Main.LocalPlayer.mouseInterface = true;
+        }
+    }
     public override void LeftClick(UIMouseEvent evt)
     {
         base.LeftClick(evt);

@@ -38,13 +38,18 @@ public class PotionBagUI : FargoUI
     PotionAddButton AddButton;
     PotionAddSlot AddSlot;
     UISearchBar SearchBar;
+    PotionAllButton EnableButton;
+    PotionAllButton DisableButton;
 
     public static string GetCoolerText(string suffix, object[] args = null)
     {
         args ??= [];
         return Language.GetTextValue($"Mods.Fargowiltas.UI.PotionCooler.{suffix}", args);
     }
-
+    public override void OnLoad()
+    {
+        CombinedUI.AddUI<PotionBagUI>(MutantTextures.UI.PotionToggler.KEY, Language.GetText("Mods.Fargowiltas.UI.PotionToggler"), 2);
+    }
     public override void OnInitialize()
     {
         RemoveAllChildren();
@@ -91,8 +96,8 @@ public class PotionBagUI : FargoUI
             Main.LocalPlayer.FargoMutant().NeedRefreshCooler = false;
         }
 
-        BackPanel.Left.Set((Main.ScreenSize.X - BackWidth) / 2f, 0f);
-        BackPanel.Top.Set((Main.ScreenSize.Y - BackHeight) / 2f, 0f);
+        //BackPanel.Left.Set((Main.ScreenSize.X - BackWidth) / 2f, 0f);
+        //BackPanel.Top.Set((Main.ScreenSize.Y - BackHeight) / 2f, 0f);
     }
 
     public override void OnOpen()
@@ -211,6 +216,20 @@ public class PotionBagUI : FargoUI
         CloseButton.Top.Set(2, 0);
         CloseButton.OnLeftClick += CloseButton_OnLeftClick;
         BackPanel.Append(CloseButton);
+
+        EnableButton = new PotionAllButton(true);
+        EnableButton.Left.Set(2, 0);
+        EnableButton.Top.Set(-27, 1);
+        EnableButton.Width.Set(110, 0);
+        EnableButton.Height.Set(24, 0);
+        BackPanel.Append(EnableButton);
+
+        DisableButton = new PotionAllButton(false);
+        DisableButton.Left.Set(114, 0);
+        DisableButton.Top.Set(-27, 1);
+        DisableButton.Width.Set(110, 0);
+        DisableButton.Height.Set(24, 0);
+        BackPanel.Append(DisableButton);
     }
 
     public static void ForceRebuildList()
@@ -379,6 +398,23 @@ public class PotionBagUI : FargoUI
                 spriteBatch.Draw(line.Value, GetDimensions().Position() + new Vector2(GetDimensions().Width / 2f, GetDimensions().Height - 2), lineFrame, color, 3 * MathHelper.PiOver2, lineOrigin, horizScale, SpriteEffects.None, 0f);
             }
         }
+        public override void LeftClick(UIMouseEvent evt)
+        {
+            float percent = MathF.Min(MathF.Round((float)Count / PotionBagSystem.MaxPotions * 100, 2), 100);
+            if (percent >= 100)
+            {
+                SoundEngine.PlaySound(SoundID.MenuTick);
+
+                FargoPlayer modPlayer = Main.LocalPlayer.FargoMutant();
+
+                KeyValuePair<int, PotionToggle> pair = modPlayer.PotionToggler.Toggles.First(t => t.Value.BuffID == buffType);
+                pair.Value.ToggleBool = !pair.Value.ToggleBool;
+
+                if (Main.netMode == NetmodeID.MultiplayerClient)
+                    modPlayer.SyncPotionToggle(pair.Value.ItemID);
+            }
+            base.LeftClick(evt);
+        }
 
         private class InnerDisplaySlot(int count) : FargoItemSlot
         {
@@ -433,6 +469,7 @@ public class PotionBagUI : FargoUI
                     UICommon.TooltipMouseText(GetHoverText(id, count));
                 }
             }
+            
         }
 
         private class PotionCheckBox : UIElement
@@ -472,21 +509,6 @@ public class PotionBagUI : FargoUI
                 {
                     UICommon.TooltipMouseText(GetHoverText(itemID, count));
                 }
-            }
-
-            public override void LeftClick(UIMouseEvent evt)
-            {
-                SoundEngine.PlaySound(SoundID.MenuTick);
-
-                FargoPlayer modPlayer = Main.LocalPlayer.FargoMutant();
-
-                KeyValuePair<int, PotionToggle> pair = modPlayer.PotionToggler.Toggles.First(t => t.Value.BuffID == buffID);
-                pair.Value.ToggleBool = !pair.Value.ToggleBool;
-
-                if (Main.netMode == NetmodeID.MultiplayerClient)
-                    modPlayer.SyncPotionToggle(pair.Value.ItemID);
-
-                base.LeftClick(evt);
             }
         }
     }
@@ -648,7 +670,46 @@ public class PotionBagUI : FargoUI
             Consume.Invoke();
         }
     }
+    private class PotionAllButton : UIPanel
+    {
+        public bool Enabler;
+        public PotionAllButton(bool enabler)
+        {
+            SetPadding(0f);
+            UIText text = new(GetCoolerText(enabler ? "EnableAll" : "DisableAll"));
+            text.Width.Set(0, 1f);
+            text.Height.Set(0, 1f);
+            text.TextOriginX = 0.5f;
+            text.TextOriginY = 0.5f;
+            Append(text);
+            Enabler = enabler;
 
+        }
+        public override void Draw(SpriteBatch spriteBatch)
+        {
+            base.Draw(spriteBatch);
+        }
+        public override void LeftClick(UIMouseEvent evt)
+        {
+            SoundEngine.PlaySound(SoundID.MenuTick);
+
+            FargoPlayer modPlayer = Main.LocalPlayer.FargoMutant();
+
+            foreach (KeyValuePair<int, PotionToggle> toggle in modPlayer.PotionToggler.Toggles)
+            {
+                if (!toggle.Value.ToggleBool && Enabler)
+                {
+                    toggle.Value.ToggleBool = true;
+                    modPlayer.SyncPotionToggle(toggle.Value.ItemID);
+                }
+                else if (toggle.Value.ToggleBool && !Enabler)
+                {
+                    toggle.Value.ToggleBool = false;
+                    modPlayer.SyncPotionToggle(toggle.Value.ItemID);
+                }
+            }
+        }
+    }
     private class PotionAddInfo : UIPanel
     {
         public Item item;

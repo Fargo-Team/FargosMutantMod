@@ -7,6 +7,7 @@ using Fargowiltas.Content.Items;
 using Fargowiltas.Content.Items.Misc;
 using Fargowiltas.Content.Items.Vanity;
 using Fargowiltas.Content.UI;
+using Fargowiltas.Content.UI.PotionBag;
 using Fargowiltas.Content.UI.StatSheet;
 using Fargowiltas.Utilities.Extensions;
 using Microsoft.Xna.Framework;
@@ -430,7 +431,7 @@ public class FargoPlayer : ModPlayer
             CombinedUI.ToggleUI<StatSheetUI>();
 
         if (Fargowiltas.PotionTogglerKey.JustPressed)
-            CombinedUI.ToggleUI<PotionToggler>();
+            CombinedUI.ToggleUI<PotionBagUI>();
     }
     public override bool ShiftClickSlot(Item[] inventory, int context, int slot)
     {

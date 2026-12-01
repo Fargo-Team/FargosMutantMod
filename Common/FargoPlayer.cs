@@ -442,6 +442,19 @@ public class FargoPlayer : ModPlayer
             inventory[slot].TurnToAir();
             SoundEngine.PlaySound(SoundID.Grab);
         }
+        if (Player.chest == -1 && FargoUIManager.IsOpen<PotionBagUI>())
+        {
+            PotionBagUI potions = FargoUIManager.Get<PotionBagUI>();
+            if (!potions.AddSlot.HasItem)
+            {
+                
+                potions.AddSlot.CreateItem(inventory[slot].Clone());
+                potions.AddSlot.SwapItem?.Invoke(inventory[slot]);
+                inventory[slot].TurnToAir();
+                
+                SoundEngine.PlaySound(SoundID.Grab);
+            }
+        }
         return base.ShiftClickSlot(inventory, context, slot);
     }
     public override void PreUpdate()

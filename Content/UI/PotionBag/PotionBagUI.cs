@@ -36,7 +36,7 @@ public class PotionBagUI : FargoUI
     UIPanel PotionList;
     PotionAddInfo AddInfoPanel;
     PotionAddButton AddButton;
-    PotionAddSlot AddSlot;
+    public PotionAddSlot AddSlot;
     UISearchBar SearchBar;
     PotionAllButton EnableButton;
     PotionAllButton DisableButton;
@@ -620,7 +620,7 @@ public class PotionBagUI : FargoUI
         }
     }
 
-    private class PotionAddSlot : FargoItemSlot
+    public class PotionAddSlot : FargoItemSlot
     {
         public Action<Item> SwapItem;
 

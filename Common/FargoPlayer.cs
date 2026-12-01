@@ -394,6 +394,11 @@ public class FargoPlayer : ModPlayer
         PotionToggler.LoadPlayerToggles(Player);
         DisabledPotionToggles.Clear();
         NeedRefreshCooler = true;
+
+        if (Main.netMode == NetmodeID.MultiplayerClient)
+        {
+            FargoNet.RequestEnchantedTreeStuff(Player.whoAmI);
+        }
     }
 
     public override void ResetEffects()

@@ -96,7 +96,16 @@ public class EnchantedTreeTileEntity : ModTileEntity
     {
         ItemType = tag.Get<ItemDefinition>("ItemDefinition").Type;
         Prefix = tag.GetAsInt("Prefix");
+        if (ItemType != -1)
+        {
+            Fruits.Add(new(ItemType, Position.ToWorldCoordinates() + new Vector2(16, -12), Position.ToWorldCoordinates() + new Vector2(16, -80), Vector2.Zero));
+            //if (Main.netMode == NetmodeID.Server)
+            //{
+            //    FargoNet.SendEnchantedTreeFruitPacket(EnchantedTreeSheet.EnchantedTrees.IndexOf(FargoUtils.GetTopLeftTileInMultitile(Position.X, Position.Y)));
+            //}
+        }
     }
+    
     //same concept as save and load
     public override void NetSend(BinaryWriter writer)
     {
@@ -175,7 +184,7 @@ public class EnchantedTreeTileEntity : ModTileEntity
                 Rectangle ejectTreeHitbox = new((int)ejectTreeTopLeft.X, (int)ejectTreeTopLeft.Y, 3 * 16, 4 * 16);
                 bool hoveringTree = ejectTreeHitbox.Contains(Main.MouseWorld.ToPoint()) && Main.LocalPlayer.DistanceSQ(ejectTreeTopLeft) < 400f * 400f;
 
-                if (hoveringTree)
+                if (hoveringTree && !Main.mapFullscreen)
                 {
                     string text = "";
                     if (tree.Fruits.Count == 0)
@@ -226,7 +235,7 @@ public class EnchantedTreeTileEntity : ModTileEntity
                     {
                         fruit.grabbed = false;
                     }
-                    if (Main.MouseWorld.DistanceSQ(fruit.center) <= size)
+                    if (!Main.mapFullscreen && Main.MouseWorld.DistanceSQ(fruit.center) <= size)
                     {
                         string text = Lang.GetItemNameValue(fruit.type);
                         bool expand2 = FargoItemSets.DuplicatableRecipes.TryGetValue(fruit.type, out List<int> value) && value.Count > 0;

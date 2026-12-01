@@ -193,7 +193,6 @@ public class Fargowiltas : Mod
 
         Instance = null;
     }
-
     public override void PostSetupContent()
     {
         FargoUIManager.InitializeUI();
@@ -248,6 +247,7 @@ public class Fargowiltas : Mod
         //                    ModRareEnemies.Add(soulsMod.NPCType("BabyGuardian"), "babyGuardian");
         //            }*/
     }
+    
 
     public override object Call(params object[] args)
     {
@@ -514,6 +514,8 @@ public class Fargowiltas : Mod
         SyncForbiddenScarab,
         SyncMatsuriLantern,
         SyncPartyInvite,
+        RequestEnchantedTreeStuff,
+
     }
 
     public override void HandlePacket(BinaryReader reader, int whoAmI)
@@ -636,13 +638,14 @@ public class Fargowiltas : Mod
                         for (int i = 0; i < fruitlength; i++)
                         {
                             Fruit fruit = new(reader.ReadInt32(), reader.ReadVector2(), reader.ReadVector2(), reader.ReadVector2(), reader.ReadInt32(), reader.ReadInt32());
-                            fruit.grabCooldown = reader.ReadInt32();
-                            fruit.despawnTimer = reader.ReadSingle();
+                            fruit.grabCooldown = reader.ReadByte();
+                            fruit.despawnTimer = reader.ReadByte();
                             tree.Fruits.Add(fruit);
                         }
                         if (Main.netMode == NetmodeID.Server)
                         {
                             NetMessage.SendData(MessageID.TileEntitySharing, -1, -1, null, tree.ID, tree.Position.X, tree.Position.Y);
+                            FargoNet.SendEnchantedTreeFruitPacket(treeindex);
                         }
                     }
                     break;
@@ -658,6 +661,14 @@ public class Fargowiltas : Mod
                         {
                             FargoNet.SendEnchantedTreesListPacket();
                         }
+                    }
+                    break;
+                case PacketID.RequestEnchantedTreeStuff:
+                    if (Main.netMode == NetmodeID.Server)
+                    {
+                        int plr = reader.ReadByte();
+                        FargoNet.SendEnchantedTreesListPacket(plr);
+                        FargoNet.SendEnchantedTreeFruitPacket(plr);
                     }
                     break;
                 case PacketID.SyncPotionToggles: // Sync potion toggles

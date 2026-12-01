@@ -14,7 +14,14 @@ public static class FargoNet
     {
         NetMessage.SendData(dataType, dataA, dataB, NetworkText.FromLiteral(text), playerID, dataC, dataD, dataE, clientType);
     }
-    public static void SendEnchantedTreeFruitPacket(int treeIndex)
+    public static void RequestEnchantedTreeStuff(int player)
+    {
+        ModPacket packet = Instance.GetPacket();
+        packet.Write((byte)PacketID.RequestEnchantedTreeStuff);
+        packet.Write((byte)player);
+        packet.Send();
+    }
+    public static void SendEnchantedTreeFruitPacket(int treeIndex, int toPlayer = -1)
     {
         FargoUtils.TryGetTileEntityAs(EnchantedTreeSheet.EnchantedTrees[treeIndex].X, EnchantedTreeSheet.EnchantedTrees[treeIndex].Y, out EnchantedTreeTileEntity tree);
         ModPacket packet = Instance.GetPacket();
@@ -35,10 +42,10 @@ public static class FargoNet
             packet.Write((byte)fruit.grabCooldown);
             packet.Write((byte)fruit.despawnTimer);
         }
-        packet.Send();
+        packet.Send(toPlayer);
 
     }
-    public static void SendEnchantedTreesListPacket()
+    public static void SendEnchantedTreesListPacket(int toPlayer = -1)
     {
         ModPacket packet = Instance.GetPacket();
         packet.Write((byte)PacketID.SyncTreeEntities);
@@ -49,7 +56,7 @@ public static class FargoNet
             packet.Write((int)vec.X);
             packet.Write((int)vec.Y);
         }
-        packet.Send();
+        packet.Send(toPlayer);
     }
     public static void SendChizardRequestChestContents(int chestX, int chestY)
     {

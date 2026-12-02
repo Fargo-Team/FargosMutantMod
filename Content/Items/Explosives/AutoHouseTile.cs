@@ -2,6 +2,7 @@
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Terraria;
+using Terraria.Audio;
 using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
@@ -16,8 +17,9 @@ public class AutoHouseTile : ModTile
         Main.tileMergeDirt[Type] = true;
         Main.tileBlockLight[Type] = true;
         Main.tileLighted[Type] = true;
+        
     }
-
+    
     public override void KillTile(int i, int j, ref bool fail, ref bool effectOnly, ref bool noItem)
     {
         if (Main.netMode != NetmodeID.MultiplayerClient)
@@ -26,7 +28,10 @@ public class AutoHouseTile : ModTile
             if (p != -1)
                 Projectile.NewProjectile(new EntitySource_TileBreak(i, j), i * 16 + 8, (j + 2) * 16, 0f, 0f, ModContent.ProjectileType<AutoHouseProj>(), 0, 0, p);
         }
-
+        if (Main.netMode == NetmodeID.MultiplayerClient)
+        {
+            SoundEngine.PlaySound(SoundID.Research, new Point(i,j).ToWorldCoordinates());
+        }
         noItem = true;
     }
 

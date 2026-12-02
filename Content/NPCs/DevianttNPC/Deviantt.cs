@@ -226,7 +226,7 @@ public class Deviantt : ModNPC
             return Main.npcChatText = DeviChat("GiveGifts");
         }
 
-        if (Main.notTheBeesWorld)
+        if (Main.notTheBeesWorld && !Main.zenithWorld)
         {
             string text = DeviChat("NTB");
             int max = Main.rand.Next(10, 50);

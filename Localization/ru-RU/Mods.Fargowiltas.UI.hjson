@@ -172,8 +172,8 @@ PotionCooler: {
 	FlaskWarn: "[c/FFFF99:Предупреждение:] Активен может быть только один флакон! (Активен: {0})"
 	Store: Хранить
 	Completion: Ещё {0} до заполнения
-	// EnableAll: Enable All
-	// DisableAll: Disable All
+	EnableAll: Включить всё
+	DisableAll: Выключить всё
 }
 
 EnchantedTree: {

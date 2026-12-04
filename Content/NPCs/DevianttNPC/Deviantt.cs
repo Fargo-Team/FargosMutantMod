@@ -295,10 +295,10 @@ public class Deviantt : ModNPC
     public override void SetChatButtons(ref string button, ref string button2)
     {
         button = Language.GetTextValue("LegacyInterface.28");
-        if (FargoWorld.EternityMode)
-        {
-            button2 = Language.GetTextValue("Mods.Fargowiltas.NPCs.Deviantt.HelpButton"); //(bool)ModLoader.GetMod("FargowiltasSouls").Call("GiftsReceived") ? "Help" : "Receive Gift";
-        }
+        //if (FargoWorld.EternityMode)
+        //{
+        //    button2 = Language.GetTextValue("Mods.Fargowiltas.NPCs.Deviantt.HelpButton"); //(bool)ModLoader.GetMod("FargowiltasSouls").Call("GiftsReceived") ? "Help" : "Receive Gift";
+        //}
     }
 
     public const string ShopName = "Shop";

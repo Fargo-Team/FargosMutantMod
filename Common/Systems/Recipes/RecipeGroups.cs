@@ -245,6 +245,7 @@ public class RecipeGroups : ModSystem
             ItemID.Spaghetti,
             ItemID.Steak,
             ItemID.Hotdog,
+            ItemID.Burger,
             ItemID.ApplePie,
             ItemID.Bacon,
             ItemID.GingerbreadCookie,

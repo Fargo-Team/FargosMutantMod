@@ -4,7 +4,9 @@ using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.IO;
+using System.Security.Cryptography.Xml;
 using Terraria;
 using Terraria.Audio;
 using Terraria.DataStructures;
@@ -65,6 +67,7 @@ public class ObsidianWreckingBallProj : ModProjectile
     private int currentDestructionRowIndex;
     public ref float Depth => ref Projectile.localAI[0];
     public ref float SpinVariance => ref Projectile.localAI[1];
+    public bool destroyedAnything = false;
 
     private static readonly HashSet<ushort> HouseWallTypes =
     [
@@ -77,12 +80,47 @@ public class ObsidianWreckingBallProj : ModProjectile
     {
         writer.Write(SpinVariance);
         writer.Write(fallSpinVariance);
+        //writer.Write7BitEncodedInt(house_rows.Count);
+        //foreach(int i in house_rows)
+        //{
+        //    writer.Write7BitEncodedInt(house_rows[i]);
+        //}
+        //writer.Write7BitEncodedInt(houseTilesByRow.Count);
+        //foreach(KeyValuePair<int, List<(int x, int y)>> pair in houseTilesByRow)
+        //{
+        //    writer.Write7BitEncodedInt(pair.Key);
+        //    writer.Write7BitEncodedInt(pair.Value.Count);
+        //    foreach((int x, int y) k in pair.Value)
+        //    {
+        //        writer.Write7BitEncodedInt(k.x);
+        //        writer.Write7BitEncodedInt(k.y);
+        //    }
+        //}
     }
 
     public override void ReceiveExtraAI(BinaryReader reader)
     {
         SpinVariance = reader.ReadSingle();
         fallSpinVariance = reader.ReadSingle();
+        //int rowCount = reader.Read7BitEncodedInt();
+        //house_rows.Clear();
+        //for (int i = 0; i < rowCount; i++)
+        //{
+        //    house_rows.Add(reader.Read7BitEncodedInt());
+        //}
+        //int pairCount = reader.Read7BitEncodedInt();
+        //houseTilesByRow.Clear();
+        //for(int i = 0; i < pairCount; i++)
+        //{
+        //    int key = reader.Read7BitEncodedInt();
+        //    int valueCount = reader.Read7BitEncodedInt();
+        //    List<(int x, int y)> value = new List<(int x, int y)>();
+        //    for(int j = 0; j < valueCount; j++)
+        //    {
+        //        value.Add((reader.Read7BitEncodedInt(), reader.Read7BitEncodedInt()));
+        //    }
+        //    houseTilesByRow.Add(key, value);
+        //}
     }
 
     private static bool IsValidHouseTile(Tile t) => t.HasTile && (t.TileType == TileID.ObsidianBrick || t.TileType == TileID.HellstoneBrick || t.TileType == TileID.ClosedDoor || t.TileType == TileID.OpenDoor || t.TileType == TileID.Platforms);
@@ -94,6 +132,9 @@ public class ObsidianWreckingBallProj : ModProjectile
         int idx = Chest.FindChest(top_left.X, top_left.Y);
         if (idx == -1 || Main.chest[idx] == null) return false;
 
+        //chests dont have items in them in multiplayer until the player opens them and it request the contents from server.
+        //dont even bother
+        if (Main.netMode == NetmodeID.MultiplayerClient) return true;
         for (var i = 0; i < Main.chest[idx].item.Length; i++)
         {
             var itm = Main.chest[idx].item[i];
@@ -118,6 +159,7 @@ public class ObsidianWreckingBallProj : ModProjectile
                 _landingDust.RemoveAt(i);
             }
         }
+        
         if (State == 0f)
         {
             AI_StateSwing(player);
@@ -186,11 +228,26 @@ public class ObsidianWreckingBallProj : ModProjectile
         Projectile.tileCollide = true;
         Projectile.velocity.Y += 0.4f;
         if (Projectile.velocity.Y > 14f) Projectile.velocity.Y = 14f;
-
+       
         if (house_rows.Count == 0 || currentDestructionRowIndex >= house_rows.Count)
         {
             if (Projectile.ai[1] == 0f)
             {
+                if (destroyedAnything && Main.netMode == NetmodeID.MultiplayerClient && Main.myPlayer == Projectile.owner && house_rows.Count > 0)
+                {
+                    int minX = 0, minY = 0, maxX = 0, maxY = 0;
+                    foreach (List<(int x, int y)> row in houseTilesByRow.Values)
+                    {
+                        foreach((int x, int y) in row)
+                        {
+                            if (minX == 0 || minX > x) minX = x;
+                            if (maxX == 0 || maxX < x) maxX = x;
+                            if (minY == 0 || minY > y) minY = y;
+                            if (maxY == 0 || maxY < y) maxY = y;
+                        }
+                    }
+                    NetMessage.SendTileSquare(-1, minX, minY, maxX - minX+1, maxY - minY+1);
+                }
                 Projectile.ai[1] = 210f;
             }
 
@@ -199,6 +256,7 @@ public class ObsidianWreckingBallProj : ModProjectile
 
             if (Projectile.ai[1] <= 0f)
             {
+                
                 Projectile.Kill();
             }
             return;
@@ -225,13 +283,12 @@ public class ObsidianWreckingBallProj : ModProjectile
                 tile_ref.WallType = WallID.None;
                 WorldGen.SquareWallFrame(x, y);
                 destroyedAnything = true;
-
+                this.destroyedAnything = true;
                 int materialDustType = (originalWallType == WallID.HellstoneBrickUnsafe) ? DustID.Lava : DustID.Obsidian;
                 Vector2 worldPos = new Point16(x, y).ToWorldCoordinates();
                 int materialDust = Dust.NewDust(worldPos, 16, 16, materialDustType, Main.rand.NextFloat(-1.5f, 1.5f), Main.rand.NextFloat(-1f, 1f));
                 Main.dust[materialDust].scale = Main.rand.NextFloat(0.8f, 1.3f);
             }
-            if (destroyedAnything && Main.netMode == NetmodeID.Server) NetMessage.SendTileSquare(-1, x, y, 1);
         }
     }
 
@@ -270,8 +327,9 @@ public class ObsidianWreckingBallProj : ModProjectile
             Main.dust[dust_idx].fadeIn = 0.5f;
             _landingDust.Add(dust_idx);
         }
-        if (Main.netMode != NetmodeID.MultiplayerClient && Main.player[Projectile.owner].ZoneUnderworldHeight)
+        if ( Main.player[Projectile.owner].ZoneUnderworldHeight)
         {
+            
             ScanAndSetupHouseDestruction();
         }
 
@@ -329,7 +387,7 @@ public class ObsidianWreckingBallProj : ModProjectile
                 queue.Enqueue(next);
             }
         }
-
+        Fargowiltas.Instance.Logger.Debug(visited.Count);
         if (visited.Count < 50) return;
         int width = max_x - min_x + 1;
         int margin = Math.Max(5, width);
@@ -394,9 +452,10 @@ public class ObsidianWreckingBallProj : ModProjectile
                 break;
             }
         }
-
+        
         visited.RemoveWhere(p => p.y >= floorRow);
         if (visited.Count == 0) return;
+        Fargowiltas.Instance.Logger.Debug("bro?");
         min_x = int.MaxValue;
         max_x = int.MinValue;
         minY = int.MaxValue;

@@ -96,6 +96,10 @@ public class PotionBagUI : FargoUI
             Main.LocalPlayer.FargoMutant().NeedRefreshCooler = false;
         }
 
+        if (BackPanel != null && PotionPanel._scrollbar._isDragging)
+        {
+            BackPanel.dragging = false;
+        }
         //BackPanel.Left.Set((Main.ScreenSize.X - BackWidth) / 2f, 0f);
         //BackPanel.Top.Set((Main.ScreenSize.Y - BackHeight) / 2f, 0f);
     }
@@ -519,7 +523,7 @@ public class PotionBagUI : FargoUI
         int _offset;
         int rowCount;
         List<UIElement> _items;
-        UIScrollbar _scrollbar;
+        public UIScrollbar _scrollbar;
 
         public PotionListPanel()
         {

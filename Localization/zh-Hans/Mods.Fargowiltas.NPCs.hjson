@@ -350,8 +350,10 @@ Mutant: {
 		HateNPC: "{NPCName}最好在我用我的洞察者之前离开。"
 		// unused
 		DislikeNPC: 为什么{NPCName}在这儿？那好吧，不要直视他的眼睛，他不会吓到你的……
-		LikeNPC: 我忘了{NPCName}是什么时候加入这个家庭的，但她已经赢得了她的位置。
+		LikeNPC: "我忘了{NPCName}是什么时候加入这个家庭的，但她已经赢得了她的位置。"
+		// Despite being a newer member of the family, our bond has already become something special. I have high hopes that she’ll be able to match me in combat one day.
 		LoveNPC: "{NPCName}和我打了很多次仗，可惜没有机会再打了。"
+		// Don’t let the ragabash scare you, he’s pretty caring when you get to know him!
 		// LoveNPC_Fargowiltas/Deviantt: My sister Devi might seem weak, but you’d be surprised what she’s capable of! Despite being a newer member of the family, our bond has already become something special. I have high hopes that she’ll be able to match me in combat one day.
 		// LoveNPC_Fargowiltas/Abominationn: My brother Abom is important to me, we’ve bested many challengers together across the years, and he’s the only one that can keep up with me in battle these days. Don’t let the ragabash scare you, he’s pretty caring when you get to know him!
 		LikeNPC_Princess: "{NPCName}看起来很友好。"

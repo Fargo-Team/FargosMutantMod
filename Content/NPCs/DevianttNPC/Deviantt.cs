@@ -499,7 +499,7 @@ public class Deviantt : ModNPC
         Vector2 origin2 = rectangle.Size() / 2f;
         SpriteEffects effects = SpriteEffects.None;
 
-        Vector2 position = NPC.Center - screenPos + new Vector2(-4 * NPC.direction, NPC.gfxOffY - 6);
+        Vector2 position = NPC.Center - screenPos + new Vector2(-4 * NPC.direction, NPC.gfxOffY - 5);
         if ((bool?)Fargowiltas.SoulsMod?.Call("GiftsReceived") == false && !NPC.IsABestiaryIconDummy)
         {
             Color color26 = Main.DiscoColor;

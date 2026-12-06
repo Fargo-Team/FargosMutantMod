@@ -350,8 +350,10 @@ Mutant: {
 		HateNPC: "{NPCName} должен уйти, пока я не заставил его своим Проникателем."
 		// unused
 		DislikeNPC: Почему {NPCName} здесь? Всё хорошо, я, просто не смотри ему в глаз, и он тебя не напугает...
-		LikeNPC: Я не помню, когда {NPCName} присоединилась к семье, но она заслужила своё место.
+		LikeNPC: "Я не помню, когда {NPCName} присоединилась к семье, но она заслужила своё место."
+		// Despite being a newer member of the family, our bond has already become something special. I have high hopes that she’ll be able to match me in combat one day.
 		LoveNPC: "{NPCName} и я прошли через множество сражений. Жаль, что ещё одной такой возможности уже не выпадет."
+		// Don’t let the ragabash scare you, he’s pretty caring when you get to know him!
 		// LoveNPC_Fargowiltas/Deviantt: My sister Devi might seem weak, but you’d be surprised what she’s capable of! Despite being a newer member of the family, our bond has already become something special. I have high hopes that she’ll be able to match me in combat one day.
 		// LoveNPC_Fargowiltas/Abominationn: My brother Abom is important to me, we’ve bested many challengers together across the years, and he’s the only one that can keep up with me in battle these days. Don’t let the ragabash scare you, he’s pretty caring when you get to know him!
 		LikeNPC_Princess: "{NPCName} выглядит дружелюбной."

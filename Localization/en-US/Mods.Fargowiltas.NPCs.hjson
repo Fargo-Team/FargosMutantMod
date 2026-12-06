@@ -350,8 +350,10 @@ Mutant: {
 		HateNPC: Something else... ?
 		// unused
 		DislikeNPC: I thought I’d get along better with {NPCName}, but she just keeps trying to powder me. Very rude.
-		LikeNPC: "My sister Devi might seem weak, but you’d be surprised what she’s capable of!" // Despite being a newer member of the family, our bond has already become something special. I have high hopes that she’ll be able to match me in combat one day.
-		LoveNPC: "My brother Abom is important to me, we’ve bested many challengers together across the years, and he’s the only one that can keep up with me in battle these days." // Don’t let the ragabash scare you, he’s pretty caring when you get to know him!
+		LikeNPC: "My sister Devi might seem weak, but you’d be surprised what she’s capable of!"
+		// Despite being a newer member of the family, our bond has already become something special. I have high hopes that she’ll be able to match me in combat one day.
+		LoveNPC: "My brother Abom is important to me, we’ve bested many challengers together across the years, and he’s the only one that can keep up with me in battle these days."
+		// Don’t let the ragabash scare you, he’s pretty caring when you get to know him!
 		LoveNPC_Fargowiltas/Deviantt: My sister Devi might seem weak, but you’d be surprised what she’s capable of! Despite being a newer member of the family, our bond has already become something special. I have high hopes that she’ll be able to match me in combat one day.
 		LoveNPC_Fargowiltas/Abominationn: My brother Abom is important to me, we’ve bested many challengers together across the years, and he’s the only one that can keep up with me in battle these days. Don’t let the ragabash scare you, he’s pretty caring when you get to know him!
 		LikeNPC_Princess: "{NPCName} is so kind! Just a moment ago, she offered to smooth out the wrinkles of my brain!"
@@ -373,7 +375,8 @@ Mutant: {
 		DefeatNohit: Good work! You dodged very well. I’d be very interested to see what you are actually capable of...
 		EternityDefeat: Congratulations, you truly embraced eternity! So what happens next? Move on to some other world? Destroy this one? All the power's in your hands now.
 		// bro i dont know how to grab the player steam name im just going to use PlayerName for now
-		EternityNohit: "Congratulations! Be proud of how you handled yourself. Not everyone can do what you just did, and I’m sure you’ve gone on an incredible journey to get here. So, hold your head up high." // , {PlayerName}.
+		EternityNohit: "Congratulations! Be proud of how you handled yourself. Not everyone can do what you just did, and I’m sure you’ve gone on an incredible journey to get here. So, hold your head up high."
+		// , {PlayerName}.
 		MasochistDefeat: CONGRATULATIONS! I didn’t even hold back, that was the most fun I’ve ever had! You’ve come a long way, I’m proud of you. I must thank you for giving me the opportunity for so much fun, I will not forget your victory. Know that all beings will forever acknowledge your eternity.
 		MasochistNohit: ...Truly, I have not felt this shaken since… I don’t know when. What incredible power! You must have worked a thousand lives to get here. Incredible...
 		DownedDevi: How’d my sister do? Did she do well?... Thank you.

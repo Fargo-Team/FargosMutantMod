@@ -350,7 +350,7 @@ Mutant: {
 		HateNPC: "{NPCName} precisa ir embora antes que o meu Penetrador forçe ele a ir."
 		// unused
 		DislikeNPC: Por que o {NPCName} está aqui? Está bem, eu, é só não olhar ele no olho e ele não pode te assustar...
-		LikeNPC: "Eu esqueci quando a {NPCName} se juntou a família, mas ela merece o seu lugar."
+		LikeNPC: Eu esqueci quando a {NPCName} se juntou a família, mas ela merece o seu lugar.
 		// Despite being a newer member of the family, our bond has already become something special. I have high hopes that she’ll be able to match me in combat one day.
 		LoveNPC: "{NPCName} e eu lutamos em muitas batalhas, pena que não existam mais oportunidades de lutar de novo."
 		// Don’t let the ragabash scare you, he’s pretty caring when you get to know him!
@@ -375,7 +375,7 @@ Mutant: {
 		// DefeatNohit: Good work! You dodged very well. I’d be very interested to see what you are actually capable of...
 		EternityDefeat: Parabéns. Você realmente abraçou a Eternidade... pelo menos, eu acho que você conseguiu? E agora? Ascender desse plano da existência? Lutar contra uma entidade transcendente que se parece com um gato? Destruir o mundo? Todo o poder está em suas mãos agora.
 		// bro i dont know how to grab the player steam name im just going to use PlayerName for now
-		// EternityNohit: "Congratulations! Be proud of how you handled yourself. Not everyone can do what you just did, and I’m sure you’ve gone on an incredible journey to get here. So, hold your head up high."
+		// EternityNohit: Congratulations! Be proud of how you handled yourself. Not everyone can do what you just did, and I’m sure you’ve gone on an incredible journey to get here. So, hold your head up high.
 		// , {PlayerName}.
 		// MasochistDefeat: CONGRATULATIONS! I didn’t even hold back, that was the most fun I’ve ever had! You’ve come a long way, I’m proud of you. I must thank you for giving me the opportunity for so much fun, I will not forget your victory. Know that all beings will forever acknowledge your eternity.
 		// MasochistNohit: ...Truly, I have not felt this shaken since… I don’t know when. What incredible power! You must have worked a thousand lives to get here. Incredible...

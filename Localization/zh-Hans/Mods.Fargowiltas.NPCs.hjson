@@ -350,7 +350,7 @@ Mutant: {
 		HateNPC: "{NPCName}最好在我用我的洞察者之前离开。"
 		// unused
 		DislikeNPC: 为什么{NPCName}在这儿？那好吧，不要直视他的眼睛，他不会吓到你的……
-		LikeNPC: "我忘了{NPCName}是什么时候加入这个家庭的，但她已经赢得了她的位置。"
+		LikeNPC: 我忘了{NPCName}是什么时候加入这个家庭的，但她已经赢得了她的位置。
 		// Despite being a newer member of the family, our bond has already become something special. I have high hopes that she’ll be able to match me in combat one day.
 		LoveNPC: "{NPCName}和我打了很多次仗，可惜没有机会再打了。"
 		// Don’t let the ragabash scare you, he’s pretty caring when you get to know him!
@@ -375,7 +375,7 @@ Mutant: {
 		// DefeatNohit: Good work! You dodged very well. I’d be very interested to see what you are actually capable of...
 		EternityDefeat: 恭喜。你真正地拥抱了永恒……至少，我认为你做到过？那么之后会发生什么？从这种无聊的境界飞升？与一只超凡的猫形生物战斗？毁灭世界？所有力量现在都掌握在你的手里。
 		// bro i dont know how to grab the player steam name im just going to use PlayerName for now
-		// EternityNohit: "Congratulations! Be proud of how you handled yourself. Not everyone can do what you just did, and I’m sure you’ve gone on an incredible journey to get here. So, hold your head up high."
+		// EternityNohit: Congratulations! Be proud of how you handled yourself. Not everyone can do what you just did, and I’m sure you’ve gone on an incredible journey to get here. So, hold your head up high.
 		// , {PlayerName}.
 		// MasochistDefeat: CONGRATULATIONS! I didn’t even hold back, that was the most fun I’ve ever had! You’ve come a long way, I’m proud of you. I must thank you for giving me the opportunity for so much fun, I will not forget your victory. Know that all beings will forever acknowledge your eternity.
 		// MasochistNohit: ...Truly, I have not felt this shaken since… I don’t know when. What incredible power! You must have worked a thousand lives to get here. Incredible...

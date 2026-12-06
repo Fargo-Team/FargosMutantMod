@@ -643,7 +643,7 @@ public class Mutant : ModNPC
         Vector2 origin = rectangle.Size() / 2f;
         SpriteEffects effects = SpriteEffects.None;
 
-        Vector2 position = NPC.Center - screenPos + new Vector2(-4 * NPC.direction, NPC.gfxOffY - 6);
+        Vector2 position = NPC.Center - screenPos + new Vector2(-4 * NPC.direction, NPC.gfxOffY - 5);
         sb.Draw(texture, position, new Microsoft.Xna.Framework.Rectangle?(rectangle), NPC.GetAlpha(drawColor), NPC.rotation, origin, NPC.scale, effects, 0);
         return false;
     }

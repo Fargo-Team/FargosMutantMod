@@ -350,7 +350,7 @@ Mutant: {
 		HateNPC: "{NPCName} должен уйти, пока я не заставил его своим Проникателем."
 		// unused
 		DislikeNPC: Почему {NPCName} здесь? Всё хорошо, я, просто не смотри ему в глаз, и он тебя не напугает...
-		LikeNPC: "Я не помню, когда {NPCName} присоединилась к семье, но она заслужила своё место."
+		LikeNPC: Я не помню, когда {NPCName} присоединилась к семье, но она заслужила своё место.
 		// Despite being a newer member of the family, our bond has already become something special. I have high hopes that she’ll be able to match me in combat one day.
 		LoveNPC: "{NPCName} и я прошли через множество сражений. Жаль, что ещё одной такой возможности уже не выпадет."
 		// Don’t let the ragabash scare you, he’s pretty caring when you get to know him!
@@ -375,7 +375,7 @@ Mutant: {
 		// DefeatNohit: Good work! You dodged very well. I’d be very interested to see what you are actually capable of...
 		EternityDefeat: Поздравляю. Ты поистине принял вечность... по крайней мере, я так думаю. Что дальше? Вознесёшься из этой реальности? Сразишься с превосходящей котоподобной сущностью? Уничтожишь
 		// bro i dont know how to grab the player steam name im just going to use PlayerName for now
-		// EternityNohit: "Congratulations! Be proud of how you handled yourself. Not everyone can do what you just did, and I’m sure you’ve gone on an incredible journey to get here. So, hold your head up high."
+		// EternityNohit: Congratulations! Be proud of how you handled yourself. Not everyone can do what you just did, and I’m sure you’ve gone on an incredible journey to get here. So, hold your head up high.
 		// , {PlayerName}.
 		// MasochistDefeat: CONGRATULATIONS! I didn’t even hold back, that was the most fun I’ve ever had! You’ve come a long way, I’m proud of you. I must thank you for giving me the opportunity for so much fun, I will not forget your victory. Know that all beings will forever acknowledge your eternity.
 		// MasochistNohit: ...Truly, I have not felt this shaken since… I don’t know when. What incredible power! You must have worked a thousand lives to get here. Incredible...

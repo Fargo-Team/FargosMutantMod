@@ -46,43 +46,7 @@ public class NPCRecipeSystem : ModSystem
 
     private static void AddNPCRecipes()
     {
-        var recipe = Recipe.Create(ItemID.FleshBlock, 25);
-        recipe.AddRecipeGroup(AnyCaughtNPC);
-        recipe.AddTile(TileID.MeatGrinder);
-        recipe.DisableDecraft();
-        recipe.Register();
-
-        recipe = Recipe.Create(ItemID.DeepRedPaint, 20);
-        recipe.AddRecipeGroup(AnyCaughtNPC);
-        recipe.AddTile(TileID.DyeVat);
-        recipe.DisableDecraft();
-        recipe.Register();
-
-        recipe = Recipe.Create(ItemID.BloodbathDye, 2);
-        recipe.AddRecipeGroup(AnyCaughtNPC);
-        recipe.AddTile(TileID.DyeVat);
-        recipe.DisableDecraft();
-        recipe.Register();
-
-        recipe = Recipe.Create(ItemID.WallSkeleton);
-        recipe.AddRecipeGroup(AnyCaughtNPC);
-        recipe.AddTile(TileID.BoneWelder);
-        recipe.DisableDecraft();
-        recipe.Register();
-
-        recipe = Recipe.Create(ItemID.HangingSkeleton);
-        recipe.AddRecipeGroup(AnyCaughtNPC);
-        recipe.AddTile(TileID.BoneWelder);
-        recipe.DisableDecraft();
-        recipe.Register();
-
-        recipe = Recipe.Create(ItemID.Catacomb);
-        recipe.AddRecipeGroup(AnyCaughtNPC);
-        recipe.AddTile(TileID.BoneWelder);
-        recipe.DisableDecraft();
-        recipe.Register();
-
-        recipe = Recipe.Create(ItemID.BluePaint, 20);
+        var recipe = Recipe.Create(ItemID.BluePaint, 20);
         recipe.AddIngredient(CaughtNPCItem.CaughtTownies[NPCID.Truffle]);
         recipe.AddTile(TileID.DyeVat);
         recipe.DisableDecraft();

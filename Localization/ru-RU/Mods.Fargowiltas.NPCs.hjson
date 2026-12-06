@@ -331,6 +331,7 @@ Mutant: {
 	NPCName13: Polly
 	*/
 	Bestiary: Собратья называют его братом, но называть свой пол он не желает. Больше заинтересован в наблюдении за сражениями и маленькими питомцами, нежели в разговорах о своём прошлом. Будто бы в поисках кого-то сильного...
+	// BestiarySoulsEnabled: The eldest and strongest of the three siblings. After having achieved Eternity, they’ve started to take it slow and appreciate the small things in life. Not interested in fighting anymore, unless someone strong enough showed up…
 
 	TownNPCMood: {
 		Content: Спасибо за дом, наверное.
@@ -338,28 +339,58 @@ Mutant: {
 		LoveSpace: Перерывы между сражениями с боссами — это хорошо. Не всегда удаётся отдохнуть в толпе.
 		FarFromHome: Я могу есть слизь и зомбятину, но я был бы не против поесть и Человеческой еды.
 		DislikeCrowded: Здесь слишком много людей. И им начинает не нравится то, что я обыгрываю их в гляделки.
+		// replace buddy here with {PlayerName} in 1.4.5 when that substitution actually exists
 		HateCrowded: Если ещё хоть один Человек в этом забитом городе заденет мой мозг... ай, неважно.
 		LikeBiome: "{BiomeName}, здесь начинают все, это хорошее место."
 		LoveBiome: Живётся здесь, конечно, замечательно, но когда ты найдёшь мой храм?
+		// LoveBiomeSoulsEnabled: This is nice. If I look carefully, I can see my temple from here. Can’t wait to get back to doing absolutely nothing.
 		DislikeBiome: Должно ли {BiomeName} впечатлить меня? Огромные феи меня не впечатляет, это уж точно.
 		HateBiome: Хочешь предметы призыва подороже? Что ж, я хочу жить у себя в храме, а это {BiomeName}, а значит, я повышаю свои цены.
+		//... temp until 1.4.5
+		HateNPC: "{NPCName} должен уйти, пока я не заставил его своим Проникателем."
+		// unused
+		DislikeNPC: Почему {NPCName} здесь? Всё хорошо, я, просто не смотри ему в глаз, и он тебя не напугает...
 		LikeNPC: Я не помню, когда {NPCName} присоединилась к семье, но она заслужила своё место.
 		LoveNPC: "{NPCName} и я прошли через множество сражений. Жаль, что ещё одной такой возможности уже не выпадет."
-		DislikeNPC: Почему {NPCName} здесь? Всё хорошо, я, просто не смотри ему в глаз, и он тебя не напугает...
-		HateNPC: "{NPCName} должен уйти, пока я не заставил его своим Проникателем."
+		// LoveNPC_Fargowiltas/Deviantt: My sister Devi might seem weak, but you’d be surprised what she’s capable of! Despite being a newer member of the family, our bond has already become something special. I have high hopes that she’ll be able to match me in combat one day.
+		// LoveNPC_Fargowiltas/Abominationn: My brother Abom is important to me, we’ve bested many challengers together across the years, and he’s the only one that can keep up with me in battle these days. Don’t let the ragabash scare you, he’s pretty caring when you get to know him!
 		LikeNPC_Princess: "{NPCName} выглядит дружелюбной."
+		// LikeNPC_Cyborg: "{NPCName} understands two things most people don’t. One is the struggles of upkeeping mechanical parts. The second is that it’s cool to be blue."
+		// LikeNPC_Clothier: "{NPCName} handled powers akin to mine, it’s impressive. And he gave me a chocolate orange!"
 		Princess_LovesNPC: "{NPCName} держит в карманах много предметов, которые очень помогают заводить новых друзей!"
+		// DislikeNPC_Fargowiltas/LumberJack: W-why is {NPCName} here!? It's okay, Mutant, just don't look him in the eyes and he can't scare you…
+		// DislikeNPC_Dryad: I thought I’d get along better with {NPCName}, but she just keeps trying to powder me. Very rude.
 	}
 
 	Chat: {
-		// Special
-		EternityDefeat: Поздравляю. Ты поистине принял вечность... по крайней мере, я так думаю. Что дальше? Вознесёшься из этой реальности? Сразишься с превосходящей котоподобной сущностью? Уничтожишь
+		// Armors
+		// NekomiArmor: That armor is cute, almost obnoxiously so. You got it from my sister, didn’t you?
+		// EridanusArmor: Have I seen that armor somewhere before?
+		// StyxArmor: Almost mistook you for my brother.
+		// EternalArmor: That armor, it suits you better than it suits me.
+		// Defeats or progression events
 		Defeat: Ну ладно, я проиграл, хорошая работа. Всё ещё хочется расправить свои крылья... Почему бы нам не сразиться по-настоящему в следующий раз?
-		MutantArmor: Хорошая у тебя броня, довольно реалистичная кожа. Раз уж речь пошла, могу ли я повзаимствовать её? Я имею в виду твою кожу.
-		SoulsPostML: Раз уж тот огромный парень пал от твоих рук, я считаю, самое время собирать всякие материалы!
-		DefeatCommon: Что такое? Хочешь сразиться со мной? ...ладно, давай.
-		DefeatAbom: Что такое? Хочешь сразиться со мной? ...может, если бы у меня была причина.
+		// DefeatNohit: Good work! You dodged very well. I’d be very interested to see what you are actually capable of...
+		EternityDefeat: Поздравляю. Ты поистине принял вечность... по крайней мере, я так думаю. Что дальше? Вознесёшься из этой реальности? Сразишься с превосходящей котоподобной сущностью? Уничтожишь
+		// bro i dont know how to grab the player steam name im just going to use PlayerName for now
+		// EternityNohit: "Congratulations! Be proud of how you handled yourself. Not everyone can do what you just did, and I’m sure you’ve gone on an incredible journey to get here. So, hold your head up high."
+		// , {PlayerName}.
+		// MasochistDefeat: CONGRATULATIONS! I didn’t even hold back, that was the most fun I’ve ever had! You’ve come a long way, I’m proud of you. I must thank you for giving me the opportunity for so much fun, I will not forget your victory. Know that all beings will forever acknowledge your eternity.
+		// MasochistNohit: ...Truly, I have not felt this shaken since… I don’t know when. What incredible power! You must have worked a thousand lives to get here. Incredible...
+		// DownedDevi: How’d my sister do? Did she do well?... Thank you.
+		// DownedWOF: After you killed that flesh thing, I saw a bunch of funny little spirits take shape. Unfortunately, they’re all still pretty weak.
+		// DownedMLSoulsEnabled: Hey, you’re pretty close to the finish line. If you get some forces and souls then you’ll probably be able to beat…what was his name? Erinodas?
+		// DownedEridanus: Thank you for beating Ero… Erd… the Champion of the Cosmos. He may not be strong, but a smile on Devi’s face is worth a thousand victories.
+		// DownedAbom: What's that? You want to fight me? ...well, you might actually be strong enough now.
+		// DownedMutant: What's that? You want to fight again? Sure, it was fun. Don’t tell my brother though, he’ll get jealous.
+		// random
 		SoulsModDisabled: Что такое? Хочешь сразиться со мной? ...ты не достоин, мелкий хорёк.
+		// EternityMode: Embracing eternity, huh? That’s a good start, keep it up.
+		// MasochistMode: You really want to experience unimaginable torment? That’s cool, me too.
+		// SellingSummon: Selling a summon for myself? If I fight you, then there’ll be no one to buy my things.
+		// SellingSummonSoulsPreMutant: Selling a summon for myself? That’d be weird.
+		// SellingSummonSoulsPostMutant: I still think it’s weird to sell a summon for myself.
+		// events
 		PumpkinMoon: Довольно жутко сегодня ночью, не так ли.
 		FrostMoon: Я б попросил пальто, но навряд ли найдётся что-то моего размера.
 		SlimeRain: Сегодня довольно странная погода, не находишь?
@@ -368,64 +399,54 @@ Mutant: {
 		NightTime: Я бы пошёл с тобой и помог, но сейчас я бы предпочёл просто посидеть тут.
 		Party: Как я здесь очутился? Подходит ко мне, значит, {0}, и просто приглашает сюда. Я сам не понял, зачем, но ладно.
 		PartyWithoutPartyGirl: Не знаю, чему все так рады, но пока меня никто не перепутал со свинроньятой, я тоже буду рад.
+		// NPC specific
 		Nurse: Пока мы наедине, {0} продолжает кидать в меня шприцы, несмотря на то, как много раз я просил её прекратить!
 		WitchDoctor: Этот {0}, передай ему, чтобы он перестал быть таким «мистическим», ну серьёзно! Я понял, ты делаешь воду с красителями или что-то такое.
-		Dryad: Почему {0} и её наряд заставляют мои крылья порхать?
 		Stylist: "{0} однажды надела на меня парик... Я выгляжу ужасающе с длинными волосами."
 		Truffle: Этот мутировавший гриб определённо мой тип.
+		// ShimmeredTruffle: I like talking to the mushroom fella, few people understand what it’s like to have one big eye!
 		TaxCollector: "{0} продолжает просить с меня деньги, но он не хочет принимать призывалки!"
 		Guide: Есть идеи, почему {0} всегда сжимается от страха, когда я подхожу к нему?
-		WitchDoctorTruffleCyborg: Если бы хоть кто-то умел играть на инструментах, в моей группе точно были бы {0}, {1} и {2}.
 		PartyGirl: Чувак, {0} кидает в меня конфетти, и оно вечно липнет к моим крыльям.
 		Demolitionist: Я удивлён, что {0} ещё не проделал дыру в полу, хотя, знаешь, это было бы забавно.
 		Tavernkeep: "{0} продолжает предлагать мне выпить пива, но что-то подсказывает, что пьяным я ему не особо понравлюсь."
 		DyeTrader: "{0} хочет знать, как бы я выглядел в синем... Я не знаю, что думать."
+		// Abominationn1: I heard you know my brother now. He can be hard to get along with, but I think you’ll manage.
+		// Abominationn2: Have you ever read “Dictionary”? I usually can’t get into Abom’s book recommendations, but this one really has me hooked.
+		// Deviantt1: You’ve met my sister, right? Do you know if she ever beat that…Eridan fellow? Whatever his name was.
+		// Deviantt2: What? Devi’s shop is too expensive? Come on, she has to fund those shows of hers somehow. And hat food is expensive.
+		// Undirect Mutant dialogue. (unused currently)
+		
+		// PrincessMutant: Mutant keeps telling me all about these really cool battles, they’re so strong!
+		// ClothierMutant: That Mutant has the markings of someone who's faced hell and came back stronger for it. They're a kindred spirit in that way.
 		// Normal
-		Normal1: Дикость, варварство, жажда крови — вот что я люблю видеть в людях.
-		Normal2: Чем сильнее ты становишься, тем больше вещей я продаю. Логично ведь?
-		Normal3: У вас всех есть кое-что, чего нет у меня... Чувство смертности, вроде бы так называется?
-		Normal4: Было бы довольно круто, если бы я продавал предмет призыва для себя...
-		Normal5: Ты сможешь стать сильнее только если будешь покупать у меня, и желательно оптом!
-		Normal6: Почему ты так смотришь на меня, я всего лишь съел яблоко.
-		Normal7: К другим можешь даже не обращаться, всё, что тебе когда-либо будет нужно — здесь.
-		Normal8: Тебе везёт, что я на твоей стороне.
-		Normal9: Да, я бы не отказался от бутерброда с ветчиной и сыром.
-		Normal10: Может, начать носить одежду? ...Не.
-		Normal11: Не то, что я правда могу использовать всё то золото, что ты тратишь, но раз уж ты настаиваешь...
-		Normal12: Жестокость ради жестокости — вот истинный закон зверя.
-		Normal13: Этим ребятам реально надо набраться воображения. Буквально у всех первый босс как-то связан с пустыней!
-		Normal14: Говоришь, хочешь знать, как Мутант и Отвратт могут быть братьями? Тебе лучше не знать.
-		Normal15: Я — всё что тебе нужно для бедствия.
-		Normal16: Всё существующее должно преклониться передо мной! ...но сперва купи что-нибудь.
-		Normal17: Я понимаю, что помогаю тебе, но ээ... а что мне с этого? Дом, говоришь? Я на завтрак ем зомби.
-		Normal18: Могу ли я прыгать? Нет, у меня штуки под названием «пробел».
-		Normal19: А где же твой носик? У меня, я свой потерял.
-		Normal20: Что такое Терри?
-		Normal21: Почему так много созданий носят при себе странно выглядящую синюю куклу? Мы никогда не узнаем.
-		Normal22: Приближается неминуемая гибель. ...И будет приближаться, пока ты не купишь что-нибудь.
-		Normal23: Я слышал о «Третьем измерении», интересно, как оно выглядит.
-		Normal24: Ну разве я не выгляжу сегодня восхитительно.
-		Normal25: У тебя меньше друзей, чем у меня глаз.
-		Normal26: Океан — опасное место, интересно, где сейчас Дайвер?
-		Normal27: Ты не знаешь, что такое Зе-имля?
-		Normal28: Я даже не могу выговорить «апофеоз», ты правда думаешь, что я знаю, что это такое?
-		Normal29: Откуда у монстров берутся деньги? ...У меня, знаешь ли, карманов нет.
-		Normal30: Собаки, конечно, крутые, но коты не пытаются укусить меня за мозг.
-		Normal31: Остерегайся зелёного дракона... Что у тебя с лицом?
-		Normal32: Слушай, если увидишь, что где-то текст выходит за экран — мы правда пытались всё уместить, но не везде получается это сделать.
-		Normal33: Я сказал тебе уже 56 раз, я занят... А, ты хочешь что-то купить, тогда ладно, найдётся минутка.
-		Normal34: Я слышал о «душе душ» которая существует только в 2015.
-		Normal35: Если добавить к чьему-либо имени в конце EX, то это что-либо станет гораздо сложнее.
-		Normal36: Я думаю, что всё современное искусство выглядит отлично, особенно кровавое.
-		Normal37: Сколько нужно гидов, чтобы заменить лампочку? ... Не знаю, спроси у него сам.
-		Normal38: Хорошо, что у меня нет кровати, я наверняка никогда бы с неё не встал.
-		Normal39: Что ты там говоришь об обновлениях? Звучит как что-то редкое.
-		Normal40: Если я тебе понадоблюсь — я буду где-нибудь пинать вола.
-		Normal41: В смысле кто такой Фарго!
-		Normal42: Ты видел кота екх?
-		Normal43: Я не понимаю нынешнюю музыка, я больше предпочитаю джаз... или крики умирающих монстров.
-		Normal44: Ктулху мне и в подмётки не годится!
-		Normal45: Я слышал слухи о бесконечных предметах призыва. Блевать хочется...
+		// Generic1: I’ve been thinking… how come I stand out on this planet when there’s creatures like “Bunnies” roaming around?
+		// Generic2: The stronger you get, the more stuff I give you. Makes sense, right?
+		// Generic3: There's something all of you have that I don't... Death perception, I think it's called?
+		// Generic4: My siblings get to wear stylish clothes, but I can’t find any that fit me...
+		// Generic5: Huh? You want to know how my siblings and I could possibly be related? Well, it’s more of a found family kind of thing.
+		// Generic6: I used to have a cute little blue doll. I lost it somewhere, though.
+		// Generic7: You ever wonder where monsters get their gold from?
+		// Generic8: What? You want my help? Nah, you’ve got it.
+		// Generic9: It feels like it’s been an eternity since I’ve had someone worthy to fight.
+		// Generic10: My favorite kind of music is the beautiful sounds of nature. Some people mute it, though.
+		// Generic11: Did you beat the moon guy yet? What was his name, cathulu?
+		// Generic12: I’d give you this stuff for free, but someone has to feed my siblings’ spending habits.
+		// Generic13: I try to understand the books Abom tells me about, but sometimes I wonder if these are even real.
+		// Generic14: Your urge to get stronger… that's what I like seeing in people.
+		// Generic15: I made up the extra letter rule to motivate my siblings. It was only afterwards that I realised you would pronounce their names the same anyway.
+		// Bed: Good thing I don’t have a bed, I’d stay in it all day.
+		// BedSoulsEnabled: I miss my bed. Why’d you have to kill it? Oh well, I’ll get another one when the weather is right.
+		// Unfamiliar1: Well, hey there, uh… you. I forgot, did you have a name?
+		// Unfamiliar2: ...oh, hi. I didn’t notice you.
+		// Unfamiliar3: Sorry, have we met?
+		// Hardmode1: You know, I may have forgotten your name, but at least be happy I remembered you!
+		// Hardmode2: I see a bit of potential in you. Completely untapped, but still.
+		// Hardmode3: Say, didn’t you kill the Wall of Flesh? Maybe I’m thinking of someone else.
+		// PostPlant1: Hello there, um… well at least I’m TRYING to remember your name.
+		// PostPlant2: I’ve got my eye on you. You aren’t very impressive now, but I can see you getting somewhere.
+		// PostPlantSouls: Remind me to ask you for a favor if you get stronger. There’s someone I’d like to see you take on.
+		// Matthew: I see you’ve met Matt. He’s a pleasant sight, we’ve been able to bond over having one big eye.
 	}
 
 	WoTGDialogue: {

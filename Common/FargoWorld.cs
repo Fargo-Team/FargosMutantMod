@@ -30,6 +30,8 @@ public class FargoWorld : ModSystem
 
     internal static bool EternityMode;
 
+    internal static bool MasochistMode;
+
     internal static bool IsAnglerQuestComplete;
 
     internal static bool[] CurrentSpawnRateTile;
@@ -123,6 +125,8 @@ public class FargoWorld : ModSystem
 
         EternityMode = (bool?)Fargowiltas.SoulsMod?.Call("EternityMode") == true;
 
+        MasochistMode = (bool?)Fargowiltas.SoulsMod?.Call("MasochistMode") == true;
+
         CurrentSpawnRateTile = new bool[Main.netMode == NetmodeID.Server ? 255 : 1];
     }
 
@@ -139,6 +143,7 @@ public class FargoWorld : ModSystem
         }
         Matsuri = false;
         EternityMode = false;
+        MasochistMode = false;
         FargoGlobalProjectile.CannotDestroyRectangle.Clear();
         EnchantedTreeSheet.EnchantedTrees = [];
     }
@@ -201,7 +206,7 @@ public class FargoWorld : ModSystem
         HardmodeSwarmActive = bits[2];
         EternityMode = bits[3];
         IsAnglerQuestComplete = bits[4];
-        _ = bits[5];
+        MasochistMode = bits[5];
         _ = bits[6];
         _ = bits[7];
 
@@ -239,7 +244,7 @@ public class FargoWorld : ModSystem
         bits[2] = HardmodeSwarmActive;
         bits[3] = EternityMode;
         bits[4] = IsAnglerQuestComplete;
-        bits[5] = false;
+        bits[5] = MasochistMode;
         bits[6] = false;
         bits[7] = false;
         writer.Write(bits);
@@ -382,5 +387,6 @@ public class FargoWorld : ModSystem
     public override void PostUpdateEverything()
     {
         EternityMode = (bool?)Fargowiltas.SoulsMod?.Call("EternityMode") == true;
+        MasochistMode = (bool?)Fargowiltas.SoulsMod?.Call("MasochistMode") == true;
     }
 }

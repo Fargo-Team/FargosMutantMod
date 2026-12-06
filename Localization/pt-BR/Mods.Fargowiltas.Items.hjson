@@ -1133,7 +1133,6 @@ SpacePylon: {
 	/* Tooltip:
 		'''
 		Teleport to another pylon when Mutant, Abominationn, and Deviantt are nearby
-		Can be placed in the air
 		You can only place one per type
 		''' */
 }

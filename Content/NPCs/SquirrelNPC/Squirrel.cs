@@ -137,7 +137,7 @@ public class Squirrel : ModNPC
     public bool doIdleAnimation;
     public override void AI()
     {
-        NPC.dontTakeDamage = Main.bloodMoon;
+        NPC.dontTakeDamageFromHostiles = Main.bloodMoon;
         DrawOffsetY = -2;
 
         if (NPC.velocity.X == 0)

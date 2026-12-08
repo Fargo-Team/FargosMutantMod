@@ -126,7 +126,7 @@ public class Abominationn : ModNPC
         NPC.HitSound = SoundID.NPCHit1;
         NPC.DeathSound = SoundID.NPCDeath1;
         NPC.knockBackResist = 0.5f;
-        NPC.dontTakeDamage = true;
+        NPC.dontTakeDamageFromHostiles = true;
         AnimationType = NPCID.Guide;
     }
 

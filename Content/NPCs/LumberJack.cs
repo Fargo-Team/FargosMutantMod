@@ -28,16 +28,6 @@ namespace Fargowiltas.Content.NPCs;
 [AutoloadHead]
 public class LumberJack : ModNPC
 {
-    //private bool dayOver;
-    //private bool nightOver;
-
-
-    //public override bool Autoload(ref string name)
-    //{
-    //    name = "LumberJack";
-    //    return mod.Properties.Autoload;
-    //}
-
     public override ITownNPCProfile TownNPCProfile()
     {
         return new LumberJackProfile();
@@ -45,8 +35,6 @@ public class LumberJack : ModNPC
 
     public override void SetStaticDefaults()
     {
-        // DisplayName.SetDefault("LumberJack");
-
         Main.npcFrameCount[NPC.type] = 25;
 
         NPCID.Sets.ExtraFramesCount[NPC.type] = 9;
@@ -54,7 +42,7 @@ public class LumberJack : ModNPC
         NPCID.Sets.DangerDetectRange[NPC.type] = 700;
         NPCID.Sets.AttackType[NPC.type] = 0;
         NPCID.Sets.AttackTime[NPC.type] = 90;
-        NPCID.Sets.AttackAverageChance[NPC.type] = 30;
+        NPCID.Sets.AttackAverageChance[NPC.type] = 3;
         NPCID.Sets.HatOffsetY[NPC.type] = 2;
         NPCID.Sets.FaceEmote[NPC.type] = ModContent.EmoteBubbleType<LumberJackEmote>();
 
@@ -149,15 +137,14 @@ public class LumberJack : ModNPC
 
     public override void AI()
     {
-        /*if (!Main.dayTime)
+        //no attacking if axe is already out
+        bool flag2 = false;
+        foreach (Projectile p in Main.projectile.Where(p => p.active && p.type == ModContent.ProjectileType<LumberJaxeProjectile>() && p.ai[2] == NPC.whoAmI))
         {
-            nightOver = true;
+            flag2 = true;
+            break;
         }
-
-        if (Main.dayTime)
-        {
-            dayOver = true;
-        }*/
+        NPC.localAI[0] = flag2.ToInt();
     }
 
 
@@ -254,71 +241,16 @@ public class LumberJack : ModNPC
 
         npcShop.Register();
     }
-    /*internal static void SetupRegionalWood()
-    {
-        WoodDictionary.Add(ItemID.BorealWood, (modPlayer) => modPlayer.ItemHasBeenOwned[ItemID.BorealWood]);
-        WoodDictionary.Add(ItemID.RichMahogany, (modPlayer) => modPlayer.ItemHasBeenOwned[ItemID.RichMahogany]);
-        WoodDictionary.Add(ItemID.PalmWood, (modPlayer) => modPlayer.ItemHasBeenOwned[ItemID.PalmWood]);
-        WoodDictionary.Add(ItemID.Ebonwood, (modPlayer) => modPlayer.ItemHasBeenOwned[ItemID.Ebonwood]);
-        WoodDictionary.Add(ItemID.Shadewood, (modPlayer) => modPlayer.ItemHasBeenOwned[ItemID.Shadewood]);
-        WoodDictionary.Add(ItemID.AshWood, (modPlayer) => modPlayer.ItemHasBeenOwned[ItemID.AshWood]);
-        WoodDictionary.Add(ItemID.Cactus, (modPlayer) => modPlayer.ItemHasBeenOwned[ItemID.Cactus]);
-        WoodDictionary.Add(ItemID.BambooBlock, (modPlayer) => modPlayer.ItemHasBeenOwned[ItemID.BambooBlock]);
-        WoodDictionary.Add(ItemID.LivingMahoganyWand, (modPlayer) => modPlayer.ItemHasBeenOwned[ItemID.RichMahogany]);
-        WoodDictionary.Add(ItemID.LivingMahoganyLeafWand, (modPlayer) => modPlayer.ItemHasBeenOwned[ItemID.RichMahogany]);
-        WoodDictionary.Add(ItemID.Pearlwood, (modPlayer) => modPlayer.ItemHasBeenOwned[ItemID.Pearlwood] && Main.hardMode);
-        WoodDictionary.Add(ItemID.SpookyWood, (modPlayer) => modPlayer.ItemHasBeenOwned[ItemID.SpookyWood] && Condition.DownedPumpking.IsMet());
-    }
-    internal static Dictionary<int, Func<FargoPlayer, bool>> WoodDictionary = [];*/
-    /*public override void ModifyActiveShop(string shopName, Item[] items)
-    {
-        void Overflow()
-        {
-            Main.NewText(Language.GetTextValue("tModLoader.ShopOverflow"), Color.Orange);
-            Fargowiltas.Instance.Logger.Warn("Unable to fit all item in the shop " + shopName);
-        }
-        List<int> emptySlots = [];
-        for (int i = 0; i < items.Length; i++)
-        {
-            if (items[i] == null)
-            {
-                emptySlots.Add(i);
-            }
-        }
-        if (emptySlots.Count == 0)
-        {
-            Overflow();
-            return;
-        }
-        foreach (KeyValuePair<int, Func<FargoPlayer, int>> pair in WoodDictionary)
-        {
-            if (pair.Value(Main.LocalPlayer.FargoMutant()) != -1)
-            {
-                if (emptySlots.Count == 0)
-                {
-                    Overflow();
-                    return;
-                }
-                int first = emptySlots.First();
-                if (emptySlots.Remove(first))
-                {
-                    items[first] = new(pair.Key) { shopCustomPrice = pair.Value(Main.LocalPlayer.FargoMutant()) };
-                }
-
-            }
-        }
-    }*/
 
     public override void TownNPCAttackStrength(ref int damage, ref float knockback)
     {
         damage = 20;
-        knockback = 4f;
+        knockback = 3f;
     }
 
     public override void TownNPCAttackCooldown(ref int cooldown, ref int randExtraCooldown)
     {
         cooldown = 30;
-        randExtraCooldown = 30;
     }
 
     public override void TownNPCAttackProj(ref int projType, ref int attackDelay)
@@ -329,8 +261,7 @@ public class LumberJack : ModNPC
 
     public override void TownNPCAttackProjSpeed(ref float multiplier, ref float gravityCorrection, ref float randomOffset)
     {
-        multiplier = 12f;
-        randomOffset = 2f;
+        multiplier = 9f;
     }
 
     public override void OnKill()

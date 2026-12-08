@@ -124,7 +124,7 @@ public class PotionBagUI : FargoUI
     void TryConsumePotion()
     {
         Item item = AddSlot.Item.Clone();
-        if (item.IsAir || item.buffType == 0 || item.buffTime < 60 * 60 * 2 || item.ModItem is BaseSpawnBooster)
+        if (PotionCooler.CannotGoInPotionCooler(item))
             return;
 
         if (PotionBagSystem.CanConsumePotion(item.type, item.stack, out int amountToConsume, out int leftOvers))

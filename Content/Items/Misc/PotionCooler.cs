@@ -64,13 +64,13 @@ public class PotionCooler : ModItem
     public override bool ConsumeItem(Player player) => false;
 
     public override bool CanRightClick() => true;
+    public static bool CannotGoInPotionCooler(Item item) => item.IsAir || item.buffType == 0 || item.buffTime < 60 * 60 * 2 || item.ModItem is BaseSpawnBooster;
     public override void RightClick(Player player)
     {
         if (Main.LocalPlayer == player)
         {
             Item item = Main.mouseItem;
-            bool cantInput = item.IsAir || item.buffType == 0 || item.buffTime < 60 * 60 * 2 || item.ModItem is BaseSpawnBooster;
-            if (!cantInput)
+            if (!CannotGoInPotionCooler(item))
             {
                 if (PotionBagSystem.CanConsumePotion(item.type, item.stack, out int consumeAmount, out int leftover))
                 {
@@ -125,10 +125,9 @@ public class PotionCooler : ModItem
     public override void PostDrawInInventory(SpriteBatch sb, Vector2 position, Rectangle frame, Color drawColor, Color itemColor, Vector2 origin, float scale)
     {
         Item item = Main.mouseItem;
-        bool cantInput = item.IsAir || item.buffType == 0 || item.buffTime < 60 * 60 * 2 || item.ModItem is BaseSpawnBooster;
 
         PotionBagSystem.TryGetCount(item.type, out int count);
-        if (!cantInput)
+        if (!CannotGoInPotionCooler(item))
         {
             bool hoveringCoolor = Main.HoverItem?.type == ModContent.ItemType<PotionCooler>();
 

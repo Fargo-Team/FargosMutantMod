@@ -589,12 +589,7 @@ public class FargoGlobalNPC : GlobalNPC
             return false;
         }
 
-        if (Fargowiltas.SwarmActive && (npc.type == NPCID.BlueSlime || npc.type == NPCID.EaterofWorldsBody || npc.type == NPCID.EaterofWorldsTail || npc.type == NPCID.Creeper || npc.type >= NPCID.PirateCorsair && npc.type <= NPCID.PirateCrossbower))
-        {
-            return false;
-        }
-
-        if (SwarmActive && Fargowiltas.SwarmActive && Main.netMode != NetmodeID.MultiplayerClient)
+        if (Fargowiltas.SwarmActive && Main.netMode != NetmodeID.MultiplayerClient)
         {
             switch (npc.type)
             {
@@ -607,7 +602,15 @@ public class FargoGlobalNPC : GlobalNPC
                     break;
 
                 case NPCID.EaterofWorldsHead:
-                    Swarm(npc, NPCID.EaterofWorldsHead, NPCID.EaterofWorldsTail, ItemID.EaterOfWorldsBossBag, ItemID.EaterofWorldsTrophy, ItemType<EnergizerWorm>());
+                    Swarm(npc, NPCID.EaterofWorldsHead, -1, ItemID.EaterOfWorldsBossBag, ItemID.EaterofWorldsTrophy, ItemType<EnergizerWorm>());
+                    break;
+
+                case NPCID.EaterofWorldsBody:
+                    Swarm(npc, NPCID.EaterofWorldsHead, -1, ItemID.EaterOfWorldsBossBag, ItemID.EaterofWorldsTrophy, ItemType<EnergizerWorm>());
+                    break;
+
+                case NPCID.EaterofWorldsTail:
+                    Swarm(npc, NPCID.EaterofWorldsHead, -1, ItemID.EaterOfWorldsBossBag, ItemID.EaterofWorldsTrophy, ItemType<EnergizerWorm>());
                     break;
 
                 case NPCID.BrainofCthulhu:
@@ -686,8 +689,6 @@ public class FargoGlobalNPC : GlobalNPC
                     Swarm(npc, NPCID.DungeonGuardian, -1, -1, ItemID.BoneKey, ItemType<EnergizerDG>());
                     break;
             }
-
-            //return false;
         }
 
         return base.PreKill(npc);
@@ -1061,8 +1062,6 @@ public class FargoGlobalNPC : GlobalNPC
         if (bossbag >= 0 && bossbag != ItemID.DefenderMedal)
         {
             int stack = Fargowiltas.SwarmItemsUsed * 5 - 1;
-            if (npc.type == NPCID.CultistBoss)
-                stack += 1;
             npc.DropItemInstanced(npc.Center, npc.Size, bossbag, itemStack: stack);
         }
         else if (bossbag >= 0 && bossbag == ItemID.DefenderMedal)

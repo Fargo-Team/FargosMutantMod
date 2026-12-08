@@ -66,8 +66,9 @@ public class Fargowiltas : Mod
 
     // Swarms (Energized bosses) 
     public static bool SwarmActive;
-    public static EnergizedGlobalNPC.Binding Binding;
     public static bool HardmodeSwarmActive;
+    public static bool LateHardmodeSwarmActive;
+    public static bool SwarmNoHyperActive;
     public static int SwarmItemsUsed;
     public static bool SwarmSetDefaults;
     public static int SwarmMinDamage

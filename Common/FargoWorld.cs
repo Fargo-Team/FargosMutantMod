@@ -204,15 +204,14 @@ public class FargoWorld : ModSystem
         Matsuri = bits[0];
         SwarmActive = bits[1];
         HardmodeSwarmActive = bits[2];
-        EternityMode = bits[3];
-        IsAnglerQuestComplete = bits[4];
-        MasochistMode = bits[5];
-        _ = bits[6];
-        _ = bits[7];
+        LateHardmodeSwarmActive = bits[3];
+        SwarmNoHyperActive = bits[4];
+        EternityMode = bits[5];
+        IsAnglerQuestComplete = bits[6];
+        MasochistMode = bits[7];
 
         AbomClearCD = reader.ReadUInt16();
         WoodChopped = reader.ReadUInt16();
-        Binding = (EnergizedGlobalNPC.Binding)reader.ReadByte();
     }
 
     public override void NetSend(BinaryWriter writer)
@@ -242,16 +241,15 @@ public class FargoWorld : ModSystem
         bits[0] = Matsuri;
         bits[1] = SwarmActive;
         bits[2] = HardmodeSwarmActive;
-        bits[3] = EternityMode;
-        bits[4] = IsAnglerQuestComplete;
-        bits[5] = MasochistMode;
-        bits[6] = false;
-        bits[7] = false;
+        bits[3] = LateHardmodeSwarmActive;
+        bits[4] = SwarmNoHyperActive;
+        bits[5] = EternityMode;
+        bits[6] = IsAnglerQuestComplete;
+        bits[7] = MasochistMode;
         writer.Write(bits);
 
         writer.Write((ushort)AbomClearCD);
         writer.Write((ushort)WoodChopped);
-        writer.Write((byte)Binding);
     }
 
 
@@ -277,7 +275,7 @@ public class FargoWorld : ModSystem
         {
             SwarmActive = false;
             HardmodeSwarmActive = false;
-            Binding = EnergizedGlobalNPC.Binding.None;
+            SwarmNoHyperActive = false;
             FargoGlobalNPC.LastWoFIndex = -1;
             FargoGlobalNPC.WoFDirection = 0;
             NetMessage.SendData(MessageID.WorldData);

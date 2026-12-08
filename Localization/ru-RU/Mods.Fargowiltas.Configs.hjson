@@ -292,12 +292,12 @@ FargoClientConfig: {
 	}
 
 	HideTogglerWhenInventoryIsClosed: {
-		Label: "[i:Fargowiltas/TogglerIconItem] Меню переключателей только при открытом инвентаре"
+		Label: "[s:Fargowiltas/SoulToggler] Меню переключателей только при открытом инвентаре"
 		Tooltip: Меню переключателей автоматически будет выключаться когда инвентарь закрыт.
 	}
 
 	ToggleSearchReset: {
-		Label: "[i:Fargowiltas/TogglerIconItem] Строка поиска меню переключателей сбрасывается при закрытии"
+		Label: "[s:Fargowiltas/SoulToggler] Строка поиска меню переключателей сбрасывается при закрытии"
 		Tooltip: Переключает, будет ли строка поиска меню переключателей будет стирать текст при закрытии.
 	}
 

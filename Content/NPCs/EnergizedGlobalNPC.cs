@@ -1,12 +1,9 @@
 using Fargowiltas.Common.Systems.Collections;
-using Fargowiltas.Content.Buffs;
 using Microsoft.Xna.Framework;
-using System.Reflection;
+using System;
 using Terraria;
-using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
-using static Fargowiltas.Content.NPCs.EnergizedGlobalNPC;
 
 namespace Fargowiltas.Content.NPCs;
 
@@ -65,7 +62,7 @@ public class EnergizedGlobalNPC : GlobalNPC
                     break;
 
                 case NPCID.EaterofWorldsHead:
-                    maxHealth /= 12;
+                    maxHealth /= 16;
                     break;
 
                 case NPCID.BrainofCthulhu:
@@ -173,10 +170,16 @@ public class EnergizedGlobalNPC : GlobalNPC
 
                 SwarmHealth = true;
 
-                float damageMult = MathHelper.Lerp(1, 1.5f, progress);
+                float damageMult = MathHelper.Lerp(1, 2f, progress);
 
                 if (!npc.townNPC && npc.lifeMax > 10 && npc.damage > 0)
                     npc.damage = (int)(npc.damage * damageMult);
+
+                if (!npc.friendly && npc.damage > 0 && npc.damage < Fargowiltas.SwarmMinDamage * 2)
+                {
+                    //doubled bc projectile dmg is doubled by default
+                    npc.damage = (int)MathF.Round(Fargowiltas.SwarmMinDamage * 2);
+                }
             }
         }
         else validBoss = false;
@@ -191,7 +194,7 @@ public class EnergizedGlobalNPC : GlobalNPC
 
                 case NPCID.EaterofWorldsBody:
                 case NPCID.EaterofWorldsTail:
-                    npc.lifeMax = maxHealth / 12;
+                    npc.lifeMax = maxHealth / 16;
                     break;
 
                 case NPCID.SkeletronHand:

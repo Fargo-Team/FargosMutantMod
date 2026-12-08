@@ -1477,11 +1477,6 @@ AutoSummoner: {
 		'''
 }
 
-TogglerIconItem: {
-	DisplayName: Полезные меню
-	Tooltip: Используйте, чтобы открыть полезные меню
-}
-
 ChestWizard: {
 	DisplayName: Сундучный волшебник
 	Tooltip: Ищет в сундуках определённые предметы и позволяет взять их

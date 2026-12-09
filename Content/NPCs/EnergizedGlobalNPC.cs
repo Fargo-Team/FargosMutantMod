@@ -87,6 +87,7 @@ public class EnergizedGlobalNPC : GlobalNPC
                     break;
 
                 case NPCID.WallofFlesh:
+                    maxHealth = (int)(maxHealth / 1.5f);
                     break;
 
                 case NPCID.QueenSlimeBoss:

@@ -435,6 +435,9 @@ public class FargoPlayer : ModPlayer
     }
     public override bool ShiftClickSlot(Item[] inventory, int context, int slot)
     {
+        if (inventory[slot].IsAir)
+            return base.ShiftClickSlot(inventory, context, slot);
+
         if (Player.chest == -1 && FargoUIManager.IsOpen<ChizardSearchBar>())
         {
             ChizardSearchBar bar = FargoUIManager.Get<ChizardSearchBar>();
@@ -442,12 +445,11 @@ public class FargoPlayer : ModPlayer
             inventory[slot].TurnToAir();
             SoundEngine.PlaySound(SoundID.Grab);
         }
-        if (Player.chest == -1 && FargoUIManager.IsOpen<PotionBagUI>())
+        if (Player.chest == -1 && FargoUIManager.IsOpen<PotionBagUI>() && !Content.Items.Misc.PotionCooler.CannotGoInPotionCooler(inventory[slot]) && PotionBagSystem.CanConsumePotion(inventory[slot].type, inventory[slot].stack, out int _, out int _))
         {
             PotionBagUI potions = FargoUIManager.Get<PotionBagUI>();
             if (!potions.AddSlot.HasItem)
             {
-                
                 potions.AddSlot.CreateItem(inventory[slot].Clone());
                 potions.AddSlot.SwapItem?.Invoke(inventory[slot]);
                 inventory[slot].TurnToAir();

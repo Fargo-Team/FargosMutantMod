@@ -330,102 +330,125 @@ Mutant: {
 	NPCName12: Weirdus
 	NPCName13: Polly
 	*/
-	Bestiary: Called brother by its siblings, but refuses to confirm its gender. More interested in watching fights and small pets than talking about its past. It seems to be looking for someone strong...
+	Bestiary: The eldest and strongest of the three siblings provides summons for powerful fights. They have done everything they could ever be interested in doing, and so these days they prefer to take it slow and look out for their siblings.
+	BestiarySoulsEnabled: The eldest and strongest of the three siblings. After having achieved Eternity, they’ve started to take it slow and appreciate the small things in life. Not interested in fighting anymore, unless someone strong enough showed up…
 
 	TownNPCMood: {
-		Content: Thanks for the house, I guess.
-		NoHome: A house wouldn't hurt, but I don't mind either way.
+		Content: I’m alright, I guess.
+		NoHome: Could you get me a home? I always wanted to try one of those.
 		LoveSpace: Downtime between boss fights is nice. I don't get that with lots of humans around.
-		FarFromHome: I'll eat slimes and zombies, but eating human food at home would be good too.
-		DislikeCrowded: There's too many people here. And they seem upset I keep winning our staring contests.
-		HateCrowded: If one more human in this cramped town bumps into my brain again... never mind.
-		LikeBiome: We all start in {BiomeName}, it's a good place.
-		LoveBiome: Living up here is comfortable, but when are you going to find my temple?
-		DislikeBiome: Is {BiomeName} supposed to impress me? The big fairy doesn't, that's for sure.
+		FarFromHome: Oh, I’m not lost. I’m enjoying this planet’s scenery.
+		DislikeCrowded: Really not enjoying the amount of looks I’m getting from all these people. And they really don’t enjoy it when I look back.
+		// replace buddy here with {PlayerName} in 1.4.5 when that substitution actually exists
+		HateCrowded: Listen buddy, if you don’t move some people out, I’m just going to start eating them. Please don’t make me do that.
+		LikeBiome: This place is pretty relaxing, I love that feeling of sun in my skin and wind blowing my hair.
+		LoveBiome: I like it up here, reminds me of home.
+		LoveBiomeSoulsEnabled: This is nice. If I look carefully, I can see my temple from here. Can’t wait to get back to doing absolutely nothing.
+		DislikeBiome: There’s too much going on at once in the Hallow, it’s giving me a brainache…
 		HateBiome: Do you want pricier summons? Making me live in {BiomeName} means pricier summons.
-		LikeNPC: I forget when {NPCName} joined the family, but she's earned her place.
-		LoveNPC: "{NPCName} and I fought through many battles, too bad there's no opportunity to do it again."
-		DislikeNPC: Why is {NPCName} here? It's okay, me, just don't look him in the eye and he can't scare you...
-		HateNPC: "{NPCName} needs to leave before my Penetrator makes it happen."
-		LikeNPC_Princess: "{NPCName} seems friendly."
+		//... temp until 1.4.5
+		HateNPC: Something else... ?
+		// unused
+		DislikeNPC: I thought I’d get along better with {NPCName}, but she just keeps trying to powder me. Very rude.
+		LikeNPC: My sister Devi might seem weak, but you’d be surprised what she’s capable of!
+		// Despite being a newer member of the family, our bond has already become something special. I have high hopes that she’ll be able to match me in combat one day.
+		LoveNPC: My brother Abom is important to me, we’ve bested many challengers together across the years, and he’s the only one that can keep up with me in battle these days.
+		// Don’t let the ragabash scare you, he’s pretty caring when you get to know him!
+		LoveNPC_Fargowiltas/Deviantt: My sister Devi might seem weak, but you’d be surprised what she’s capable of! Despite being a newer member of the family, our bond has already become something special. I have high hopes that she’ll be able to match me in combat one day.
+		LoveNPC_Fargowiltas/Abominationn: My brother Abom is important to me, we’ve bested many challengers together across the years, and he’s the only one that can keep up with me in battle these days. Don’t let the ragabash scare you, he’s pretty caring when you get to know him!
+		LikeNPC_Princess: "{NPCName} is so kind! Just a moment ago, she offered to smooth out the wrinkles of my brain!"
+		LikeNPC_Cyborg: "{NPCName} understands two things most people don’t. One is the struggles of upkeeping mechanical parts. The second is that it’s cool to be blue."
+		LikeNPC_Clothier: "{NPCName} handled powers akin to mine, it’s impressive. And he gave me a chocolate orange!"
 		Princess_LovesNPC: "{NPCName} has some amazing items, they're great for meeting new friends!"
+		DislikeNPC_Fargowiltas/LumberJack: W-why is {NPCName} here!? It's okay, Mutant, just don't look him in the eyes and he can't scare you…
+		DislikeNPC_Dryad: I thought I’d get along better with {NPCName}, but she just keeps trying to powder me. Very rude.
 	}
 
 	Chat: {
-		// Special
-		EternityDefeat: Congratulations. You truly embraced eternity... at least, I think you did? So what happens next? Ascend from this plane of existence? Fight a transcendent cat-like entity? Destroy the world? All the power's in your hands now.
-		Defeat: Good work beating me, I guess. I still feel like stretching my wings... Why don't we go at it for real next time?
-		MutantArmor: Nice armor you have, very realistic skin. As a matter of fact, mind if I borrow it? Your skin, that is.
-		SoulsPostML: Now that you've defeated the big guy, I'd say it's time to start collecting those materials!
-		DefeatCommon: What's that? You want to fight me? ...sure, I guess.
-		DefeatAbom: What's that? You want to fight me? ...maybe if I had a reason.
-		SoulsModDisabled: What's that? You want to fight me? ...you're not worthy you rat.
-		PumpkinMoon: A bit spooky tonight, isn't it.
-		FrostMoon: I'd ask for a coat, but I don't think you have any my size.
-		SlimeRain: Weather seems odd today, wouldn't you agree?
-		BloodMoon1: Lovely night, isn't it?
-		BloodMoon2: I hope the constant arguing I'm hearing isn't my fault.
-		NightTime: I'd follow and help, but I'd much rather sit around right now.
-		Party: "{0} is the one who invited me, I don't understand why though."
-		PartyWithoutPartyGirl: I don't know what everyone's so happy about, but as long as nobody mistakes me for a Pigronata, I'm happy too.
-		Nurse: Whenever we're alone, {0} keeps throwing syringes at me, no matter how many times I tell her to stop!
-		WitchDoctor: Please go tell {0} to drop the 'mystical' shtick, I mean, come on! I get it, you make tainted water or something.
-		Dryad: Why does {0}'s outfit make my wings flutter?
-		Stylist: "{0} once gave me a wig... I look hideous with long hair."
-		Truffle: That mutated mushroom seems like my type of fella.
-		TaxCollector: "{0} keeps asking me for money, but he won't accept my spawners!"
-		Guide: Any idea why {0} is always cowering in fear when I get near him?
-		WitchDoctorTruffleCyborg: If any of us could play instruments, I'd totally start a band with {0}, {1}, and {2}.
-		PartyGirl: Man, {0}'s confetti keeps getting stuck to my wings.
-		Demolitionist: I'm surprised {0} hasn't blown a hole in the floor yet, on second thought that sounds fun.
-		Tavernkeep: "{0} keeps suggesting I drink some beer, something tells me he wouldn't like me when I'm drunk though."
-		DyeTrader: "{0} wants to see what I would look like in blue... I don't know how to feel."
+		// Armors
+		NekomiArmor: That armor is cute, almost obnoxiously so. You got it from my sister, didn’t you?
+		EridanusArmor: Have I seen that armor somewhere before?
+		StyxArmor: Almost mistook you for my brother.
+		EternalArmor: That armor, it suits you better than it suits me.
+		// Defeats or progression events
+		Defeat: Good work. Let’s end the battle there, I don’t want to actually hurt you. We can try for real when you’re able to handle something tougher.
+		DefeatNohit: Good work! You dodged very well. I’d be very interested to see what you are actually capable of...
+		EternityDefeat: Congratulations, you truly embraced eternity! So what happens next? Move on to some other world? Destroy this one? All the power's in your hands now.
+		// bro i dont know how to grab the player steam name im just going to use PlayerName for now
+		EternityNohit: Congratulations! Be proud of how you handled yourself. Not everyone can do what you just did, and I’m sure you’ve gone on an incredible journey to get here. So, hold your head up high.
+		// , {PlayerName}.
+		MasochistDefeat: CONGRATULATIONS! I didn’t even hold back, that was the most fun I’ve ever had! You’ve come a long way, I’m proud of you. I must thank you for giving me the opportunity for so much fun, I will not forget your victory. Know that all beings will forever acknowledge your eternity.
+		MasochistNohit: ...Truly, I have not felt this shaken since… I don’t know when. What incredible power! You must have worked a thousand lives to get here. Incredible...
+		DownedDevi: How’d my sister do? Did she do well?... Thank you.
+		DownedWOF: After you killed that flesh thing, I saw a bunch of funny little spirits take shape. Unfortunately, they’re all still pretty weak.
+		DownedMLSoulsEnabled: Hey, you’re pretty close to the finish line. If you get some forces and souls then you’ll probably be able to beat…what was his name? Erinodas?
+		DownedEridanus: Thank you for beating Ero… Erd… the Champion of the Cosmos. He may not be strong, but a smile on Devi’s face is worth a thousand victories.
+		DownedAbom: What's that? You want to fight me? ...well, you might actually be strong enough now.
+		DownedMutant: What's that? You want to fight again? Sure, it was fun. Don’t tell my brother though, he’ll get jealous.
+		// random
+		SoulsModDisabled: What's that? You want to fight me? Nah, it wouldn’t be fair. Maybe if you had better gear.
+		EternityMode: Embracing eternity, huh? That’s a good start, keep it up.
+		MasochistMode: You really want to experience unimaginable torment? That’s cool, me too.
+		SellingSummon: Selling a summon for myself? If I fight you, then there’ll be no one to buy my things.
+		SellingSummonSoulsPreMutant: Selling a summon for myself? That’d be weird.
+		SellingSummonSoulsPostMutant: I still think it’s weird to sell a summon for myself.
+		// events
+		PumpkinMoon: A bit spooky tonight, isn't it? Reminds me of my brother…
+		FrostMoon: Ugh, brainfreeze…
+		SlimeRain: I always get so sleepy when the weather turns to this…
+		BloodMoon1: What is this “Period” hurting your people? I’d like to fight them.
+		BloodMoon2: I hope the constant arguing I'm hearing isn't my fault…
+		NightTime: It’s time for dinner! Fallen Stars are delicious.
+		Party: "{0} invited me to this party. I think she noticed that I’m the only member of my family without a hat."
+		PartyWithoutPartyGirl: You don’t need a reason to celebrate. Your life is short, make the most of it. Not my life though, I live pretty long.
+		// NPC specific
+		Nurse: I’ve heard some people hate {0}. I don’t understand why, she helps a lot of people.
+		WitchDoctor: Apparently {0} has fountains that change the environment. My summons can do the same, though.
+		Stylist: I don’t think that {0} likes me. She kept trying to test wigs on me, but they all slid off my brain.
+		Truffle: That mutated mushroom is fun to talk to. I wonder if he’ll keep mutating?
+		ShimmeredTruffle: I like talking to the mushroom fella, few people understand what it’s like to have one big eye!
+		TaxCollector: "{0} keeps telling me I have to pay my sister’s share. I tried to, but my mouth ate the coins and he ran away scared."
+		Guide: "{0} keeps looking at my stomach. Is he into me?"
+		PartyGirl: Man, {0} keeps throwing confetti and it takes forever to get it out from between my brain’s wrinkles.
+		Demolitionist: "{0} has some pretty strong bombs. Probably not strong enough to break what lies beneath hell, though."
+		Tavernkeep: "{0} gave me some beer, but he got confused when I poured it over my brain. I didn’t know drinks worked differently here, that was embarrassing."
+		DyeTrader: "{0} keeps requesting samples of my flesh for new dye colors. It’s pretty weird, he really doesn’t need to ask."
+		Abominationn1: I heard you know my brother now. He can be hard to get along with, but I think you’ll manage.
+		Abominationn2: Have you ever read “Dictionary”? I usually can’t get into Abom’s book recommendations, but this one really has me hooked.
+		Deviantt1: You’ve met my sister, right? Do you know if she ever beat that…Eridan fellow? Whatever his name was.
+		Deviantt2: What? Devi’s shop is too expensive? Come on, she has to fund those shows of hers somehow. And hat food is expensive.
+		// Undirect Mutant dialogue. (unused currently)
+		
+		PrincessMutant: Mutant keeps telling me all about these really cool battles, they’re so strong!
+		ClothierMutant: That Mutant has the markings of someone who's faced hell and came back stronger for it. They're a kindred spirit in that way.
 		// Normal
-		Normal1: Savagery, barbarism, bloodthirst, that's what I like seeing in people.
-		Normal2: The stronger you get, the more stuff I sell. Makes sense, right?
-		Normal3: There's something all of you have that I don't... Death perception, I think it's called?
-		Normal4: It would be pretty cool if I sold a summon for myself...
-		Normal5: The only way to get stronger is to keep buying from me and in bulk too!
-		Normal6: Why are you looking at me like that, all I did was eat an apple.
-		Normal7: Don't bother with anyone else, all you'll ever need is right here.
-		Normal8: You're lucky I'm on your side.
-		Normal9: Why yes I would love a ham and swiss sandwich.
-		Normal10: Should I start wearing clothes? ...Nah.
-		Normal11: It's not like I can actually use all the gold you're spending.
-		Normal12: Violence for violence is the law of the beast.
-		Normal13: Those guys really need to get more creative. All of their first bosses are desert themed!
-		Normal14: You say you want to know how a Mutant and Abominationn are brothers? You're better off not knowing.
-		Normal15: I'm all you need for a calamity.
-		Normal16: Everything shall bow before me! ...after you make this purchase.
-		Normal17: It's clear that I'm helping you out, but uh.. what's in this for me? A house you say? I eat zombies for breakfast.
-		Normal18: Can I jump? No, I don't have something called a 'spacebar'.
-		Normal19: Got your nose, I needed one to replace mine.
-		Normal20: What's a Terry?
-		Normal21: Why do so many creatures carry around a weird looking blue doll? The world may never know.
-		Normal22: Impending doom approaches. ...If you don't buy anything of course.
-		Normal23: I've heard of a '3rd dimension', I wonder what that looks like.
-		Normal24: Boy don't I look fabulous today.
-		Normal25: You have fewer friends than I do eyes.
-		Normal26: The ocean is a dangerous place, I wonder where Diver is?
-		Normal27: Do you know what an Ee-arth is?
-		Normal28: I can't even spell 'apotheosis', do you expect me to know what it is?
-		Normal29: Where do monsters get their gold from? ...I don't have pockets you know.
-		Normal30: Dogs are cool and all, but cats don't try to bite my brain.
-		Normal31: Beware the green dragon... What's that face mean?
-		Normal32: Where is this O-hi-o I keep hearing about.
-		Normal33: I've told you 56 times already, I'm busy... Oh wait you want to buy something, I suppose I have time.
-		Normal34: I've heard of a 'Soul of Souls' that only exists in 2015.
-		Normal35: Adding EX after everything makes it way more difficult.
-		Normal36: I think that all modern art looks great, especially the bloody stuff.
-		Normal37: How many guides does it take to change a lightbulb? ... I don't know, how about you ask him.
-		Normal38: Good thing I don't have a bed, I'd probably never leave it.
-		Normal39: What's this about an update? Sounds rare.
-		Normal40: If you need me I'll be slacking off somewhere.
-		Normal41: What do you mean who is Fargo!
-		Normal42: Have you seen the ech cat?
-		Normal43: I don't understand music nowadays, I prefer some smooth jazz... or the dying screams of monsters.
-		Normal44: Cthulhu's got nothing on me!
-		Normal45: I heard of a rumor of infinite use boss summons. Makes me sick...
+		Generic1: I’ve been thinking… how come I stand out on this planet when there’s creatures like “Bunnies” roaming around?
+		Generic2: The stronger you get, the more stuff I give you. Makes sense, right?
+		Generic3: There's something all of you have that I don't... Death perception, I think it's called?
+		Generic4: My siblings get to wear stylish clothes, but I can’t find any that fit me...
+		Generic5: Huh? You want to know how my siblings and I could possibly be related? Well, it’s more of a found family kind of thing.
+		Generic6: I used to have a cute little blue doll. I lost it somewhere, though.
+		Generic7: You ever wonder where monsters get their gold from?
+		Generic8: What? You want my help? Nah, you’ve got it.
+		Generic9: It feels like it’s been an eternity since I’ve had someone worthy to fight.
+		Generic10: My favorite kind of music is the beautiful sounds of nature. Some people mute it, though.
+		Generic11: Did you beat the moon guy yet? What was his name, cathulu?
+		Generic12: I’d give you this stuff for free, but someone has to feed my siblings’ spending habits.
+		Generic13: I try to understand the books Abom tells me about, but sometimes I wonder if these are even real.
+		Generic14: Your urge to get stronger… that's what I like seeing in people.
+		Generic15: I made up the extra letter rule to motivate my siblings. It was only afterwards that I realised you would pronounce their names the same anyway.
+		Bed: Good thing I don’t have a bed, I’d stay in it all day.
+		BedSoulsEnabled: I miss my bed. Why’d you have to kill it? Oh well, I’ll get another one when the weather is right.
+		Unfamiliar1: Well, hey there, uh… you. I forgot, did you have a name?
+		Unfamiliar2: ...oh, hi. I didn’t notice you.
+		Unfamiliar3: Sorry, have we met?
+		Hardmode1: You know, I may have forgotten your name, but at least be happy I remembered you!
+		Hardmode2: I see a bit of potential in you. Completely untapped, but still.
+		Hardmode3: Say, didn’t you kill the Wall of Flesh? Maybe I’m thinking of someone else.
+		PostPlant1: Hello there, um… well at least I’m TRYING to remember your name.
+		PostPlant2: I’ve got my eye on you. You aren’t very impressive now, but I can see you getting somewhere.
+		PostPlantSouls: Remind me to ask you for a favor if you get stronger. There’s someone I’d like to see you take on.
+		Matthew: I see you’ve met Matt. He’s a pleasant sight, we’ve been able to bond over having one big eye.
 	}
 
 	WoTGDialogue: {

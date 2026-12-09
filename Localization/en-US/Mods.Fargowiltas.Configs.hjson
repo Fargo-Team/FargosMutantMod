@@ -280,12 +280,12 @@ FargoClientConfig: {
 	}
 
 	HideTogglerWhenInventoryIsClosed: {
-		Label: "[i:Fargowiltas/TogglerIconItem] Only Show Toggler Menu When Inventory is Open"
+		Label: "[s:Fargowiltas/SoulToggler] Only Show Toggler Menu When Inventory is Open"
 		Tooltip: Automatically hides the toggle menu when the inventory is closed.
 	}
 
 	ToggleSearchReset: {
-		Label: "[i:Fargowiltas/TogglerIconItem] Toggle Menu Resets Search Bar When Closed"
+		Label: "[s:Fargowiltas/SoulToggler] Toggle Menu Resets Search Bar When Closed"
 		Tooltip: Toggle whether the toggle menu's search bar persists or is reset when closed.
 	}
 

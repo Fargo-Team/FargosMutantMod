@@ -1,4 +1,5 @@
 ﻿using Microsoft.Xna.Framework;
+using Microsoft.Xna.Framework.Graphics;
 using Terraria;
 using Terraria.DataStructures;
 using Terraria.ID;
@@ -23,9 +24,10 @@ public class MatthewVanity : ModItem
         Rectangle hatRect = new(0, 0, 48, 64);
         Vector2 origin = hatRect.Size() / 2f;
 
+        int flip = drawInfo.playerEffect >= SpriteEffects.FlipVertically ? -1 : 1;
         Player player = drawInfo.drawPlayer;
-        float yOffset = Main.OffsetsPlayerHeadgear[player.bodyFrame.Y / player.bodyFrame.Height].Y * player.gravDir;
-        Vector2 offset = new(4 * -player.direction, (player.gravDir == -1 ? 11 : 0) + yOffset);
+        float yOffset = Main.OffsetsPlayerHeadgear[player.bodyFrame.Y / player.bodyFrame.Height].Y * flip;
+        Vector2 offset = new(4 * -player.direction, (flip == -1 ? 11 : 0) + yOffset);
         drawInfo.DrawDataCache.Add(drawData with { position = drawData.position + offset, sourceRect = hatRect, origin = origin });
         return false;
     }

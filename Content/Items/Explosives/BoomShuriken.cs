@@ -46,8 +46,8 @@ public class BoomShuriken : ModItem
     }
     public override void AddRecipes()
     {
-        CreateRecipe(10)
-            .AddIngredient(ItemID.Shuriken, 10)
+        CreateRecipe(25)
+            .AddIngredient(ItemID.Shuriken, 25)
             .AddIngredient(ItemID.Dynamite, 1)
             .AddTile(TileID.Anvils)
             .Register();

@@ -43,7 +43,7 @@ public class Deviantt : ModNPC
         NPCID.Sets.ExtraFramesCount[NPC.type] = 9;
         NPCID.Sets.AttackFrameCount[NPC.type] = 4;
         NPCID.Sets.DangerDetectRange[NPC.type] = 700;
-        NPCID.Sets.AttackType[NPC.type] = 0;
+        NPCID.Sets.AttackType[NPC.type] = -1;
         NPCID.Sets.AttackTime[NPC.type] = 90;
         NPCID.Sets.AttackAverageChance[NPC.type] = 30;
         NPCID.Sets.FaceEmote[NPC.type] = ModContent.EmoteBubbleType<DevianttEmote>();
@@ -102,11 +102,12 @@ public class Deviantt : ModNPC
         NPC.height = 48;
         NPC.aiStyle = NPCAIStyleID.Passive;
         NPC.damage = 10;
-        NPC.defense = NPC.downedMoonlord ? 50 : 15;
-        NPC.lifeMax = NPC.downedMoonlord ? 2500 : Main.hardMode ? 1000 : 250;
+        NPC.defense = /*NPC.downedMoonlord ? 50 :*/ 15;
+        NPC.lifeMax = /*NPC.downedMoonlord ? 2500 : Main.hardMode ? 1000 :*/ 250;
         NPC.HitSound = SoundID.NPCHit1;
         NPC.DeathSound = SoundID.NPCDeath1;
         NPC.knockBackResist = 0.5f;
+        NPC.dontTakeDamageFromHostiles = true;
         AnimationType = NPCID.Guide;
     }
     public override bool CanTownNPCSpawn(int numTownNPCs)
@@ -125,6 +126,11 @@ public class Deviantt : ModNPC
     public override void AI()
     {
         NPC.breath = 200;
+        if (NPC.lifeRegen < 0)
+            NPC.lifeRegen = 0;
+        if (NPC.life < NPC.lifeMax)
+            NPC.life = NPC.lifeMax;
+
         if (defeatQuoteTimer > 0)
             defeatQuoteTimer--;
         else
@@ -415,7 +421,7 @@ public class Deviantt : ModNPC
     {
         if (NPC.life <= 0)
         {
-            for (int k = 0; k < 8; k++)
+            /*for (int k = 0; k < 8; k++)
             {
                 Dust.NewDust(NPC.position, NPC.width, NPC.height, DustID.Blood, 2.5f * hit.HitDirection, -2.5f, 0, default, 0.8f);
             }
@@ -430,7 +436,7 @@ public class Deviantt : ModNPC
 
                 pos = NPC.position + new Vector2(Main.rand.Next(NPC.width - 8), Main.rand.Next(NPC.height / 2));
                 Gore.NewGore(NPC.GetSource_Death(), pos, NPC.velocity, Find<ModGore>("Fargowiltas", "DevianttGore1").Type);
-            }
+            }*/
         }
         else
         {
@@ -499,7 +505,7 @@ public class Deviantt : ModNPC
         Vector2 origin2 = rectangle.Size() / 2f;
         SpriteEffects effects = SpriteEffects.None;
 
-        Vector2 position = NPC.Center - screenPos + new Vector2(-4 * NPC.direction, NPC.gfxOffY - 6);
+        Vector2 position = NPC.Center - screenPos + new Vector2(-4 * NPC.direction, NPC.gfxOffY - 5);
         if ((bool?)Fargowiltas.SoulsMod?.Call("GiftsReceived") == false && !NPC.IsABestiaryIconDummy)
         {
             Color color26 = Main.DiscoColor;

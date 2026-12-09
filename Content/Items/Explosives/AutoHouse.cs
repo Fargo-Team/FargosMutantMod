@@ -47,7 +47,7 @@ public class AutoHouse : ModItem
     public override void AddRecipes()
     {
         CreateRecipe()
-            .AddRecipeGroup("Wood", 50)
+            .AddRecipeGroup("Wood", 100)
             .AddIngredient(ItemID.Torch)
             .AddTile(TileID.WorkBenches)
             .Register();

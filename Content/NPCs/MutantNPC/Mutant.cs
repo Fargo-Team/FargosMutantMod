@@ -6,6 +6,7 @@ using Fargowiltas.Content.Items.Summons.SwarmSummons;
 using Fargowiltas.Content.Items.Tiles;
 using Fargowiltas.Content.NPCs.AbominationnNPC;
 using Fargowiltas.Content.NPCs.DevianttNPC;
+using Fargowiltas.Content.NPCs.DevianttNPC.Vanity;
 using Fargowiltas.Content.Projectiles;
 using Fargowiltas.Content.UI.Emotes;
 using Microsoft.Xna.Framework;
@@ -21,6 +22,7 @@ using Terraria.GameContent.Personalities;
 using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
+using Terraria.Utilities;
 using static Terraria.ModLoader.ModContent;
 
 namespace Fargowiltas.Content.NPCs.MutantNPC;
@@ -31,20 +33,21 @@ public class Mutant : ModNPC
     private static int shopNum = 1;
 
     internal bool spawned;
-    private bool canSayDefeatQuote = true;
+    public static int defeatQuoteState = 0;
+
+    public enum DefeatQuote
+    {
+        None,
+        Defeat,
+        DefeatNohit,
+        Eternity,
+        EternityNohit,
+        MasochistDefeat,
+        MasochistNohit
+    }
     private int defeatQuoteTimer = 900;
 
-
-    public override ITownNPCProfile TownNPCProfile()
-    {
-        return new MutantProfile();
-    }
-
-    //public override bool Autoload(ref string name)
-    //{
-    //    name = "Mutant";
-    //    return true;// Mod.Properties.Autoload;
-    //}
+    public override ITownNPCProfile TownNPCProfile() => new MutantProfile();
 
     public override void SetStaticDefaults()
     {
@@ -52,7 +55,7 @@ public class Mutant : ModNPC
         NPCID.Sets.ExtraFramesCount[NPC.type] = 9;
         NPCID.Sets.AttackFrameCount[NPC.type] = 4;
         NPCID.Sets.DangerDetectRange[NPC.type] = 700;
-        NPCID.Sets.AttackType[NPC.type] = 0;
+        NPCID.Sets.AttackType[NPC.type] = -1;
         NPCID.Sets.AttackTime[NPC.type] = 90;
         NPCID.Sets.AttackAverageChance[NPC.type] = 30;
         NPCID.Sets.FaceEmote[NPC.type] = ModContent.EmoteBubbleType<MutantEmote>();
@@ -71,24 +74,25 @@ public class Mutant : ModNPC
         NPC.Happiness.SetBiomeAffection<HallowBiome>(AffectionLevel.Dislike);
 
         NPC.Happiness.SetNPCAffection<Abominationn>(AffectionLevel.Love);
-        NPC.Happiness.SetNPCAffection<Deviantt>(AffectionLevel.Love);
-        NPC.Happiness.SetNPCAffection(NPCID.Clothier, AffectionLevel.Like);
-        NPC.Happiness.SetNPCAffection(NPCID.Princess, AffectionLevel.Like);
-        NPC.Happiness.SetNPCAffection(NPCID.Cyborg, AffectionLevel.Like);
+        NPC.Happiness.SetNPCAffection<Deviantt>(AffectionLevel.Like); //move to love in 1.4.5
+
+        // uncomment in 1.4.5.
+        //NPC.Happiness.SetNPCAffection(NPCID.Clothier, AffectionLevel.Like);
+        //NPC.Happiness.SetNPCAffection(NPCID.Princess, AffectionLevel.Like);
+        //NPC.Happiness.SetNPCAffection(NPCID.Cyborg, AffectionLevel.Like);
         NPC.Happiness.SetNPCAffection(NPCID.Dryad, AffectionLevel.Dislike);
 
-
-        NPC.AddDebuffImmunities(new List<int>()
+        /*NPC.AddDebuffImmunities(new List<int>()
         {
              BuffID.Suffocation
-        });
+        });*/
     }
 
     public override void SetBestiary(BestiaryDatabase database, BestiaryEntry bestiaryEntry)
     {
         bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[] {
             BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Sky,
-            new FlavorTextBestiaryInfoElement("Mods.Fargowiltas.NPCs.Mutant.Bestiary")
+            new FlavorTextBestiaryInfoElement(Fargowiltas.SoulsMod != null ? "Mods.Fargowiltas.NPCs.Mutant.BestiarySoulsEnabled" : "Mods.Fargowiltas.NPCs.Mutant.Bestiary")
         });
     }
 
@@ -100,17 +104,17 @@ public class Mutant : ModNPC
         NPC.height = 40;
         NPC.aiStyle = NPCAIStyleID.Passive;
         NPC.damage = 10;
-        NPC.defense = NPC.downedMoonlord ? 50 : 15;
-        NPC.lifeMax = NPC.downedMoonlord ? 5000 : Main.hardMode ? 1000 : 250;
+        NPC.defense = /*NPC.downedMoonlord ? 50 :*/ 15;
+        NPC.lifeMax = /*NPC.downedMoonlord ? 5000 : Main.hardMode ? 1000 :*/ 250;
         NPC.HitSound = SoundID.NPCHit1;
         NPC.DeathSound = SoundID.NPCDeath1;
         NPC.knockBackResist = 0.5f;
+        NPC.dontTakeDamageFromHostiles = true;
         AnimationType = NPCID.Guide;
 
         if (FargoServerConfig.Instance.CatchNPCs)
         {
             Main.npcCatchable[NPC.type] = true;
-            //    NPC.catchItem = (short)Mod.ItemType("Mutant");
         }
 
 
@@ -126,10 +130,15 @@ public class Mutant : ModNPC
     public override void AI()
     {
         NPC.breath = 200;
+        if (NPC.lifeRegen < 0)
+            NPC.lifeRegen = 0;
+        if (NPC.life < NPC.lifeMax)
+            NPC.life = NPC.lifeMax;
+
         if (defeatQuoteTimer > 0)
             defeatQuoteTimer--;
         else
-            canSayDefeatQuote = false;
+            defeatQuoteState = (int)DefeatQuote.None;
 
         if (!spawned)
         {
@@ -163,135 +172,191 @@ public class Mutant : ModNPC
     public override string GetChat()
     {
         Mod souls = Fargowiltas.SoulsMod;
-        if (NPC.homeless && canSayDefeatQuote && souls != null && (bool)souls.Call("DownedMutant"))
-        {
-            canSayDefeatQuote = false;
 
-            if (FargoWorld.EternityMode)
-                return MutantChat("EternityDefeat");
-            else
-                return MutantChat("Defeat");
+        WeightedRandom<string> dialogue = new WeightedRandom<string>();
+        if (NPC.homeless && defeatQuoteState != (int)DefeatQuote.None && souls != null && (bool)souls.Call("DownedMutant"))
+        {
+            switch ((DefeatQuote)defeatQuoteState)
+            {
+                case DefeatQuote.Defeat: dialogue.Add(MutantChat("Defeat"), 100000); break;
+                case DefeatQuote.DefeatNohit: dialogue.Add(MutantChat("DefeatNohit"), 100000); break;
+                case DefeatQuote.Eternity: dialogue.Add(MutantChat("EternityDefeat"), 100000); break;
+                case DefeatQuote.EternityNohit: dialogue.Add(MutantChat("EternityNohit"), 100000); break;
+                case DefeatQuote.MasochistDefeat: dialogue.Add(MutantChat("MasochistDefeat"), 100000); break;
+                case DefeatQuote.MasochistNohit: dialogue.Add(MutantChat("MasochistNohit"), 100000); break;
+            }
+            defeatQuoteState = (int)DefeatQuote.None;
         }
 
-        if (souls != null && Main.rand.NextBool(4))
-        {
-            if ((bool)souls.Call("MutantArmor"))
-                return MutantChat("MutantArmor");
-        }
+        foreach (var value in Language.FindAll(Lang.CreateDialogFilter("Mods.Fargowiltas.NPCs.Mutant.Chat.Generic")).Select(item => item.Value).ToList())
+            dialogue.Add(value);
 
-        List<string> dialogue = Language.FindAll(Lang.CreateDialogFilter("Mods.Fargowiltas.NPCs.Mutant.Chat.Normal")).Select(item => item.Value).ToList();
+        dialogue.Add(MutantChat(souls != null ? "BedSoulsEnabled" : "Bed"));
 
-        if (souls != null)
-        {
-            dialogue.AddWithCondition(MutantChat("SoulsPostML"), NPC.downedMoonlord);
-
-            if ((bool)souls.Call("DownedMutant"))
-            {
-                dialogue.Add(MutantChat("DefeatCommon"));
-            }
-            else if ((bool)souls.Call("DownedFishronEX") || (bool)souls.Call("DownedAbom"))
-            {
-                dialogue.Add(MutantChat("DefeatAbom"));
-            }
+        if (!Main.hardMode)
+        {   
+            for (int i = 1; i <= 3; i++)
+                dialogue.Add(MutantChat($"Unfamiliar{i}"));
         }
         else
         {
+            if (NPC.downedPlantBoss)
+            {
+                if (souls != null)
+                {
+                    dialogue.Add(MutantChat("PostPlantSouls"), 2.15f);
+                }
+                else
+                {
+                    dialogue.Add(MutantChat("PostPlant1"));
+                    dialogue.Add(MutantChat("PostPlant2"));
+                }
+            }
+            else
+            {
+                dialogue.Add(MutantChat("DownedWOF"));
+                for (int i = 1; i <= 3; i++)
+                    dialogue.Add(MutantChat($"Hardmode{i}"));
+            }
+        }
+
+        int matthewEquipID = EquipLoader.GetEquipSlot(Mod, "MatthewVanity", EquipType.Head);
+        if (Main.LocalPlayer.head == matthewEquipID || Main.LocalPlayer.armor[10].headSlot == matthewEquipID)
+            dialogue.Add(MutantChat("Matthew"), 3.75f);
+
+        if (souls != null)
+            SoulsModDialogues(dialogue, souls);
+        
+        if (souls == null)
+        {
+            dialogue.Add(MutantChat("SellingSummon"));
             dialogue.Add(MutantChat("SoulsModDisabled"));
         }
 
-        //dialogue.AddWithCondition("Why would you do this.", Fargowiltas.ModLoaded["CalamityMod"]);
-        //dialogue.AddWithCondition("I feel a great imbalance in this world.", Fargowiltas.ModLoaded["CalamityMod"] && Fargowiltas.ModLoaded["ThoriumMod"]);
-        //dialogue.AddWithCondition("A great choice, shame about that first desert boss thing though.", Fargowiltas.ModLoaded["ThoriumMod"]);
-        dialogue.AddWithCondition(MutantChat("PumpkinMoon"), Main.pumpkinMoon);
-        dialogue.AddWithCondition(MutantChat("FrostMoon"), Main.snowMoon);
-        dialogue.AddWithCondition(MutantChat("SlimeRain"), Main.slimeRain);
-        dialogue.AddWithCondition(MutantChat("BloodMoon1"), Main.bloodMoon);
-        dialogue.AddWithCondition(MutantChat("BloodMoon2"), Main.bloodMoon);
-        dialogue.AddWithCondition(MutantChat("NightTime"), !Main.dayTime);
+
+        if (Main.pumpkinMoon)
+            dialogue.Add(MutantChat("PumpkinMoon"), 3);
+
+        if (Main.snowMoon)
+            dialogue.Add(MutantChat("FrostMoon"), 3);
+
+        if (Main.slimeRain)
+            dialogue.Add(MutantChat("SlimeRain"), 3);
+
+        if (Main.bloodMoon)
+        {
+            dialogue.Add(MutantChat("BloodMoon1"), 3);
+            dialogue.Add(MutantChat("BloodMoon2"), 3);
+        }
+
+        if (!Main.dayTime)
+            dialogue.Add(MutantChat("NightTime"), 1.5f);
 
         int partyGirl = NPC.FindFirstNPC(NPCID.PartyGirl);
         if (BirthdayParty.PartyIsUp)
         {
             if (partyGirl >= 0)
-            {
                 dialogue.Add(MutantChat("Party", Main.npc[partyGirl].GivenName));
-            }
-
-            dialogue.Add(MutantChat("PartyWithoutPartyGirl"));
+            else
+                dialogue.Add(MutantChat("PartyWithoutPartyGirl"));
         }
 
         int nurse = NPC.FindFirstNPC(NPCID.Nurse);
         if (nurse >= 0)
-        {
-            dialogue.Add(MutantChat("Nurse", Main.npc[nurse].GivenName));
-        }
+            dialogue.Add(MutantChat("Nurse", Main.npc[nurse].GivenName)); 
 
         int witchDoctor = NPC.FindFirstNPC(NPCID.WitchDoctor);
-        if (witchDoctor >= 0)
-        {
+        if (witchDoctor >= 0 && FargoServerConfig.Instance.Fountains)
             dialogue.Add(MutantChat("WitchDoctor", Main.npc[witchDoctor].GivenName));
-        }
 
-        int dryad = NPC.FindFirstNPC(NPCID.Dryad);
-        if (dryad >= 0)
-        {
-            dialogue.Add(MutantChat("Dryad", Main.npc[dryad].GivenName));
-        }
+        //int dryad = NPC.FindFirstNPC(NPCID.Dryad);
+        //if (dryad >= 0)
+        //    dialogue.Add(MutantChat("Dryad", Main.npc[dryad].GivenName));
 
         int stylist = NPC.FindFirstNPC(NPCID.Stylist);
         if (stylist >= 0)
-        {
             dialogue.Add(MutantChat("Stylist", Main.npc[stylist].GivenName));
-        }
 
         int truffle = NPC.FindFirstNPC(NPCID.Truffle);
         if (truffle >= 0)
-        {
-            dialogue.Add(MutantChat("Truffle"));
-        }
+            dialogue.Add(MutantChat(Main.npc[truffle].IsShimmerVariant? "ShimmeredTruffle" : "Truffle"));
 
         int tax = NPC.FindFirstNPC(NPCID.TaxCollector);
         if (tax >= 0)
-        {
             dialogue.Add(MutantChat("TaxCollector", Main.npc[tax].GivenName));
-        }
 
         int guide = NPC.FindFirstNPC(NPCID.Guide);
         if (guide >= 0)
-        {
             dialogue.Add(MutantChat("Guide", Main.npc[guide].GivenName));
-        }
-
-        int cyborg = NPC.FindFirstNPC(NPCID.Cyborg);
-        if (truffle >= 0 && witchDoctor >= 0 && cyborg >= 0 && Main.rand.NextBool(52))
-        {
-            dialogue.Add(MutantChat("WitchDoctorTruffleCyborg", Main.npc[witchDoctor].GivenName, Main.npc[truffle].GivenName, Main.npc[cyborg].GivenName));
-        }
 
         if (partyGirl >= 0)
-        {
             dialogue.Add(MutantChat("PartyGirl", Main.npc[partyGirl].GivenName));
-        }
 
         int demoman = NPC.FindFirstNPC(NPCID.Demolitionist);
         if (demoman >= 0)
-        {
             dialogue.Add(MutantChat("Demolitionist", Main.npc[demoman].GivenName));
-        }
 
         int tavernkeep = NPC.FindFirstNPC(NPCID.DD2Bartender);
         if (tavernkeep >= 0)
-        {
             dialogue.Add(MutantChat("Tavernkeep", Main.npc[tavernkeep].GivenName));
-        }
 
         int dyeTrader = NPC.FindFirstNPC(NPCID.DyeTrader);
         if (dyeTrader >= 0)
-        {
             dialogue.Add(MutantChat("DyeTrader", Main.npc[dyeTrader].GivenName));
+
+        int abom = NPC.FindFirstNPC(ModContent.NPCType<Abominationn>());
+        if (abom >= 0)
+        {
+            dialogue.Add(MutantChat("Abominationn1"));
+            dialogue.Add(MutantChat("Abominationn2"));
+        }
+        int devi = NPC.FindFirstNPC(NPCType<Deviantt>());
+        if (devi >= 0)
+        {
+            dialogue.Add(MutantChat("Deviantt1"));
+            dialogue.Add(MutantChat("Deviantt2"));
         }
 
-        return Main.rand.Next(dialogue);
+        return dialogue;
+    }
+
+    public static void SoulsModDialogues(WeightedRandom<string> dialogue, Mod souls)
+    {
+        if (NPC.downedMoonlord)
+            dialogue.Add(MutantChat("DownedMLSoulsEnabled"), 2.5f);
+
+        if (FargoWorld.EternityMode && !FargoWorld.MasochistMode)
+            dialogue.Add(MutantChat("EternityMode"));
+
+        if (FargoWorld.EternityMode && FargoWorld.MasochistMode)
+            dialogue.Add(MutantChat("MasochistMode"));
+
+        if (!(bool)souls.Call("DownedMutant"))
+            dialogue.Add(MutantChat("SellingSummonSoulsPreMutant"));
+        
+        if ((bool)souls.Call("DownedMutant"))
+        {
+            dialogue.Add(MutantChat("DownedMutant"), 4f);
+            dialogue.Add(MutantChat("SellingSummonSoulsPostMutant"));
+        }
+        else if ((bool)souls.Call("DownedAbom"))
+            dialogue.Add(MutantChat("DownedAbom"), 4f);
+        else if ((bool)souls.Call("DownedEri"))
+            dialogue.Add(MutantChat("DownedEridanus"), 4f);
+        else if ((bool)souls.Call("DownedDevi"))
+            dialogue.Add(MutantChat("DownedDevi"), 4f);
+
+        if ((bool)souls.Call("NekomiArmor"))
+            dialogue.Add(MutantChat("NekomiArmor"), 2.75f);
+
+        if ((bool)souls.Call("StyxArmor"))
+            dialogue.Add(MutantChat("StyxArmor"), 2.75f);
+
+        if ((bool)souls.Call("EridanusArmor"))
+            dialogue.Add(MutantChat("EridanusArmor"), 2.75f);
+
+        if ((bool)souls.Call("MutantArmor"))
+            dialogue.Add(MutantChat("EternalArmor"), 2.75f);
     }
 
     private bool AnyHardmodeSummon => Main.hardMode || Fargowiltas.summonTracker.SortedSummons.Any(s => s.progression >= MutantSummonTracker.WallOfFlesh && s.downed.Invoke());
@@ -536,7 +601,7 @@ public class Mutant : ModNPC
     {
         if (NPC.life <= 0)
         {
-            for (int k = 0; k < 8; k++)
+            /*for (int k = 0; k < 8; k++)
             {
                 Dust.NewDust(NPC.position, NPC.width, NPC.height, DustID.Blood, 2.5f * hit.HitDirection, -2.5f, Scale: 0.8f);
             }
@@ -551,7 +616,7 @@ public class Mutant : ModNPC
 
                 pos = NPC.position + new Vector2(Main.rand.Next(NPC.width - 8), Main.rand.Next(NPC.height / 2));
                 Gore.NewGore(NPC.GetSource_Death(), pos, NPC.velocity, Find<ModGore>("Fargowiltas", "MutantGore1").Type);
-            }
+            }*/
         }
         else
         {
@@ -578,7 +643,7 @@ public class Mutant : ModNPC
         Vector2 origin = rectangle.Size() / 2f;
         SpriteEffects effects = SpriteEffects.None;
 
-        Vector2 position = NPC.Center - screenPos + new Vector2(-4 * NPC.direction, NPC.gfxOffY - 6);
+        Vector2 position = NPC.Center - screenPos + new Vector2(-4 * NPC.direction, NPC.gfxOffY - 5);
         sb.Draw(texture, position, new Microsoft.Xna.Framework.Rectangle?(rectangle), NPC.GetAlpha(drawColor), NPC.rotation, origin, NPC.scale, effects, 0);
         return false;
     }

@@ -67,6 +67,7 @@ public class EnergizedGlobalNPC : GlobalNPC
 
                 case NPCID.BrainofCthulhu:
                     maxHealth = (int)(maxHealth / 2.5f);
+                    Fargowiltas.SwarmSpeedReduction = 1;
                     break;
 
                 case NPCID.DD2DarkMageT1:
@@ -80,7 +81,7 @@ public class EnergizedGlobalNPC : GlobalNPC
                     break;
 
                 case NPCID.SkeletronHead:
-                    maxHealth = maxHealth / 2;
+                    maxHealth /= 2;
                     break;
 
                 case NPCID.WallofFlesh:
@@ -246,14 +247,14 @@ public class EnergizedGlobalNPC : GlobalNPC
     public override bool PreAI(NPC npc)
     {
         if (Fargowiltas.SwarmNoHyperActive)
-            return true;
-        if (Fargowiltas.LateHardmodeSwarmActive && Main.GameUpdateCount % 3 == 0)
-            return true;
-        if (Fargowiltas.HardmodeSwarmActive && Main.GameUpdateCount % 2 == 0)
-            return true;
+            return base.PreAI(npc);
+        if ((Fargowiltas.LateHardmodeSwarmActive || Fargowiltas.SwarmSpeedReduction == 2) && Main.GameUpdateCount % 3 == 0)
+            return base.PreAI(npc);
+        if ((Fargowiltas.HardmodeSwarmActive || Fargowiltas.SwarmSpeedReduction == 1) && Main.GameUpdateCount % 2 == 0)
+            return base.PreAI(npc);
 
         if (npc.type == NPCID.MoonLordFreeEye)
-            return true;
+            return base.PreAI(npc);
 
         if (Fargowiltas.SwarmActive && !npc.townNPC && npc.lifeMax > 1 && go < 2)
         {
@@ -266,7 +267,7 @@ public class EnergizedGlobalNPC : GlobalNPC
                 npc.position = newPos;
             }
         }
-        return true;
+        return base.PreAI(npc);
     }
 
     public override void PostAI(NPC npc)

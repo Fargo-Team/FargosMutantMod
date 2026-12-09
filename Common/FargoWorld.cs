@@ -210,6 +210,7 @@ public class FargoWorld : ModSystem
         IsAnglerQuestComplete = bits[6];
         MasochistMode = bits[7];
 
+        SwarmSpeedReduction = reader.ReadUInt16();
         AbomClearCD = reader.ReadUInt16();
         WoodChopped = reader.ReadUInt16();
     }
@@ -247,6 +248,7 @@ public class FargoWorld : ModSystem
         bits[6] = IsAnglerQuestComplete;
         bits[7] = MasochistMode;
         writer.Write(bits);
+        writer.Write((ushort)SwarmSpeedReduction);
 
         writer.Write((ushort)AbomClearCD);
         writer.Write((ushort)WoodChopped);
@@ -276,6 +278,7 @@ public class FargoWorld : ModSystem
             SwarmActive = false;
             HardmodeSwarmActive = false;
             SwarmNoHyperActive = false;
+            SwarmSpeedReduction = 0;
             FargoGlobalNPC.LastWoFIndex = -1;
             FargoGlobalNPC.WoFDirection = 0;
             NetMessage.SendData(MessageID.WorldData);

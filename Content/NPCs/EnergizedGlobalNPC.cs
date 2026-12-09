@@ -79,6 +79,7 @@ public class EnergizedGlobalNPC : GlobalNPC
                     break;
 
                 case NPCID.QueenBee:
+                    Fargowiltas.SwarmSpeedReduction = 1;
                     break;
 
                 case NPCID.SkeletronHead:

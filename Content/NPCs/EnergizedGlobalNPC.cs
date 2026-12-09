@@ -75,6 +75,7 @@ public class EnergizedGlobalNPC : GlobalNPC
                     break;
 
                 case NPCID.Deerclops:
+                    Fargowiltas.SwarmSpeedReduction = 1;
                     break;
 
                 case NPCID.QueenBee:
@@ -190,7 +191,7 @@ public class EnergizedGlobalNPC : GlobalNPC
             switch (npc.type)
             {
                 case NPCID.Creeper:
-                    npc.lifeMax = 1000;
+                    npc.lifeMax = maxHealth / 50;
                     break;
 
                 case NPCID.EaterofWorldsBody:

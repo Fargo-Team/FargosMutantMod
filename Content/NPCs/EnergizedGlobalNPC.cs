@@ -95,7 +95,7 @@ public class EnergizedGlobalNPC : GlobalNPC
                     break;
 
                 case NPCID.QueenSlimeBoss:
-                    maxHealth = (int)(maxHealth * HMmult * 0.6f);
+                    maxHealth = (int)(maxHealth * HMmult * 0.5f);
                     Fargowiltas.HardmodeSwarmActive = true;
                     break;
 
@@ -105,12 +105,12 @@ public class EnergizedGlobalNPC : GlobalNPC
                     break;
 
                 case NPCID.Retinazer:
-                    maxHealth = (int)(maxHealth * HMmult / 1.5f);
+                    maxHealth = (int)(maxHealth * HMmult / 2f);
                     Fargowiltas.HardmodeSwarmActive = true;
                     break;
 
                 case NPCID.Spazmatism:
-                    maxHealth = (int)(maxHealth * HMmult / 1.5f);
+                    maxHealth = (int)(maxHealth * HMmult / 2f);
                     Fargowiltas.HardmodeSwarmActive = true;
                     break;
 
@@ -120,17 +120,17 @@ public class EnergizedGlobalNPC : GlobalNPC
                     break;
 
                 case NPCID.Plantera:
-                    maxHealth = (int)(maxHealth * HMmult / 2);
+                    maxHealth = (int)(maxHealth * HMmult / 3);
                     Fargowiltas.HardmodeSwarmActive = true;
                     break;
 
                 case NPCID.Golem:
-                    maxHealth = (int)(maxHealth * HMmult / 6);
+                    maxHealth = (int)(maxHealth * HMmult / 8);
                     Fargowiltas.HardmodeSwarmActive = true;
                     break;
 
                 case NPCID.DD2Betsy:
-                    maxHealth = (int)(maxHealth * HMmult / 1.5f);
+                    maxHealth = (int)(maxHealth * HMmult / 2.25f);
                     Fargowiltas.HardmodeSwarmActive = true;
                     Fargowiltas.LateHardmodeSwarmActive = true;
                     break;
@@ -142,19 +142,19 @@ public class EnergizedGlobalNPC : GlobalNPC
                     break;
 
                 case NPCID.HallowBoss:
-                    maxHealth = (int)(maxHealth * HMmult / 1.5f);
+                    maxHealth = (int)(maxHealth * HMmult / 1.75f);
                     Fargowiltas.HardmodeSwarmActive = true;
                     Fargowiltas.LateHardmodeSwarmActive = true;
                     break;
 
                 case NPCID.CultistBoss:
-                    maxHealth = (int)(maxHealth * HMmult / 4);
+                    maxHealth = (int)(maxHealth * HMmult / 5);
                     Fargowiltas.HardmodeSwarmActive = true;
                     Fargowiltas.LateHardmodeSwarmActive = true;
                     break;
 
                 case NPCID.MoonLordCore:
-                    maxHealth = (int)(maxHealth * HMmult);
+                    maxHealth = (int)(maxHealth * HMmult / 3);
                     Fargowiltas.HardmodeSwarmActive = true;
                     Fargowiltas.LateHardmodeSwarmActive = true;
                     break;
@@ -242,7 +242,7 @@ public class EnergizedGlobalNPC : GlobalNPC
 
                 case NPCID.MoonLordHand:
                 case NPCID.MoonLordHead:
-                    npc.lifeMax = maxHealth;
+                    npc.lifeMax = maxHealth / 3;
                     break;
 
                 default: break;

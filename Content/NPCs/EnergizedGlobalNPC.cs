@@ -101,12 +101,12 @@ public class EnergizedGlobalNPC : GlobalNPC
                     break;
 
                 case NPCID.Retinazer:
-                    maxHealth = (int)(maxHealth * HMmult / 2);
+                    maxHealth = (int)(maxHealth * HMmult / 1.5f);
                     Fargowiltas.HardmodeSwarmActive = true;
                     break;
 
                 case NPCID.Spazmatism:
-                    maxHealth = (int)(maxHealth * HMmult / 2);
+                    maxHealth = (int)(maxHealth * HMmult / 1.5f);
                     Fargowiltas.HardmodeSwarmActive = true;
                     break;
 

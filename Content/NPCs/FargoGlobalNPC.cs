@@ -20,39 +20,6 @@ namespace Fargowiltas.Content.NPCs;
 
 public class FargoGlobalNPC : GlobalNPC
 {
-    internal static int[] Bosses = [
-        NPCID.KingSlime,
-        NPCID.EyeofCthulhu,
-        //NPCID.EaterofWorldsHead,
-        NPCID.BrainofCthulhu,
-        NPCID.QueenBee,
-        NPCID.SkeletronHead,
-        NPCID.QueenSlimeBoss,
-        NPCID.TheDestroyer,
-        NPCID.SkeletronPrime,
-        NPCID.Retinazer,
-        NPCID.Spazmatism,
-        NPCID.Plantera,
-        NPCID.Golem,
-        NPCID.DukeFishron,
-        NPCID.HallowBoss,
-        NPCID.CultistBoss,
-        NPCID.MoonLordCore,
-        NPCID.MartianSaucerCore,
-        NPCID.Pumpking,
-        NPCID.IceQueen,
-        NPCID.DD2Betsy,
-        NPCID.DD2OgreT3,
-        NPCID.IceGolem,
-        NPCID.SandElemental,
-        NPCID.Paladin,
-        NPCID.Everscream,
-        NPCID.MourningWood,
-        NPCID.SantaNK1,
-        NPCID.HeadlessHorseman,
-        NPCID.PirateShip
-    ];
-
     public static int LastWoFIndex = -1;
     public static int WoFDirection = 0;
 
@@ -69,24 +36,6 @@ public class FargoGlobalNPC : GlobalNPC
     public bool woodDrop;
 
     public override bool InstancePerEntity => true;
-
-    //        public override void SetDefaults(NPC npc)
-    //        {
-    //            if (GetInstance<FargoConfig>().CatchNPCs)
-    //            {
-    //                if (npc.townNPC && npc.type < NPCID.Count && npc.type != NPCID.OldMan)
-    //                {
-    //                    Main.npcCatchable[npc.type] = true;
-    //                    npc.catchItem = npc.type == NPCID.DD2Bartender ? (short)mod.ItemType("Tavernkeep") : (short)mod.ItemType(NPCID.GetUniqueKey(npc.type).Replace("Terraria ", string.Empty));
-    //                }
-
-    //                if (npc.type == NPCID.SkeletonMerchant)
-    //                {
-    //                    Main.npcCatchable[npc.type] = true;
-    //                    npc.catchItem = (short)mod.ItemType("SkeletonMerchant");
-    //                }
-    //            }
-    //        }
 
     #region moon event drop fixes
 
@@ -317,35 +266,7 @@ public class FargoGlobalNPC : GlobalNPC
                     AddItem(ItemID.SliceOfCake, condition: Condition.BirthdayParty);
                     break;
 
-                case NPCID.Clothier:
-                //AddItem(ItemID.PharaohsMask, Item.buyPrice(gold: 1));
-                //AddItem(ItemID.PharaohsRobe, Item.buyPrice(gold: 1));
-
-                //AddItem(ItemID.AnglerHat, condition: angler10);
-                //AddItem(ItemID.AnglerVest, condition: angler15);
-                //AddItem(ItemID.AnglerPants, condition: angler20);
-
-                //AddItem(ItemID.BlueBrick, Item.buyPrice(silver: 1));
-
-                //AddItem(ItemID.GreenBrick, Item.buyPrice(silver: 1));
-
-                //AddItem(ItemID.PinkBrick, Item.buyPrice(silver: 1));
-
                 case NPCID.Merchant:
-
-                    //AddItem(ItemID.FuzzyCarrot, condition: angler5);
-                    //AddItem(ItemID.AnglerEarring, condition: angler10);
-                    //AddItem(ItemID.HighTestFishingLine, condition: angler10);
-                    //AddItem(ItemID.TackleBox, condition: angler10);
-                    //AddItem(ItemID.GoldenBugNet, condition: angler10);
-                    //AddItem(ItemID.FishHook, condition: angler10);
-
-                    //AddItem(ItemID.FinWings, conditions: [angler10, Condition.Hardmode]);
-                    //AddItem(ItemID.SuperAbsorbantSponge, conditions: [angler10, Condition.Hardmode]); ;
-                    //AddItem(ItemID.BottomlessBucket, conditions: [angler10, Condition.Hardmode]);
-                    //AddItem(ItemID.HotlineFishingHook, conditions: [angler25, Condition.Hardmode]);
-                    //AddItem(ItemID.GoldenFishingRod, conditions: [angler30, Condition.Hardmode]);
-
                     AddItem(ItemID.Seed, 3, condition: new Condition("Mods.Fargowiltas.Conditions.Seeds", () => Main.LocalPlayer.inventory.Any(i => !i.IsAir && i.useAmmo == AmmoID.Dart)));
                     break;
 
@@ -437,28 +358,6 @@ public class FargoGlobalNPC : GlobalNPC
 
                 case NPCID.Demolitionist:
                     AddItem(ItemType<BoomShuriken>(), Item.buyPrice(0, 0, 2, 50));
-                    /*AddItem(ItemID.CopperOre, condition: Condition.Hardmode);
-                    AddItem(ItemID.TinOre, condition: Condition.Hardmode);
-                    AddItem(ItemID.IronOre, condition: Condition.Hardmode);
-                    AddItem(ItemID.LeadOre, condition: Condition.Hardmode);
-                    AddItem(ItemID.SilverOre, condition: Condition.Hardmode);
-                    AddItem(ItemID.TungstenOre, condition: Condition.Hardmode);
-                    AddItem(ItemID.GoldOre, condition: Condition.Hardmode);
-                    AddItem(ItemID.PlatinumOre, condition: Condition.Hardmode);
-
-                    AddItem(ItemID.Meteorite, condition: Condition.DownedPlantera);
-                    AddItem(ItemID.DemoniteOre, condition: Condition.DownedPlantera);
-                    AddItem(ItemID.CrimtaneOre, condition: Condition.DownedPlantera);
-                    AddItem(ItemID.Hellstone, condition: Condition.DownedPlantera);
-
-                    AddItem(ItemID.CobaltOre, condition: Condition.DownedMoonLord);
-                    AddItem(ItemID.PalladiumOre, condition: Condition.DownedMoonLord);
-                    AddItem(ItemID.MythrilOre, condition: Condition.DownedMoonLord);
-                    AddItem(ItemID.OrichalcumOre, condition: Condition.DownedMoonLord);
-                    AddItem(ItemID.AdamantiteOre, condition: Condition.DownedMoonLord);
-                    AddItem(ItemID.TitaniumOre, condition: Condition.DownedMoonLord);
-                    AddItem(ItemID.ChlorophyteOre, condition: Condition.DownedMoonLord);*/
-
                     break;
 
                 case NPCID.Steampunker:
@@ -946,17 +845,11 @@ public class FargoGlobalNPC : GlobalNPC
         }
     }
 
-    public override void ModifyNPCLoot(NPC npc, NPCLoot npcLoot)
-    {
-        base.ModifyNPCLoot(npc, npcLoot);
-    }
-
     public override void ModifyHitByProjectile(NPC npc, Projectile projectile, ref NPC.HitModifiers modifiers)
     {
         if (FargoServerConfig.Instance.RottenEggs && projectile.type == ProjectileID.RottenEgg && npc.townNPC)
         {
             modifiers.FinalDamage *= 20;
-            //damage *= 20;
         }
     }
 
@@ -1009,54 +902,6 @@ public class FargoGlobalNPC : GlobalNPC
         }
     }
 
-    private void SpawnBoss(NPC npc, int boss)
-    {
-        int spawn;
-
-        if (SwarmActive)
-        {
-            if (npc.type == NPCID.WallofFlesh)
-            {
-                NPC currentWoF = Main.npc[LastWoFIndex];
-                int startingPos = (int)currentWoF.position.X;
-                spawn = NPC.NewNPC(NPC.GetBossSpawnSource(Main.myPlayer), startingPos + 400 * WoFDirection, (int)currentWoF.position.Y, NPCID.WallofFlesh, 0);
-                if (spawn != Main.maxNPCs)
-                {
-                    Main.npc[spawn].GetGlobalNPC<FargoGlobalNPC>().SwarmActive = true;
-                    LastWoFIndex = spawn;
-                }
-            }
-            else
-            {
-                spawn = NPC.NewNPC(NPC.GetBossSpawnSource(Main.myPlayer), (int)npc.position.X + Main.rand.Next(-1000, 1000), (int)npc.position.Y + Main.rand.Next(-400, -100), boss);
-
-                if (spawn != Main.maxNPCs)
-                {
-                    Main.npc[spawn].GetGlobalNPC<FargoGlobalNPC>().SwarmActive = true;
-                    NetMessage.SendData(MessageID.SyncNPC, number: boss);
-                }
-            }
-        }
-        else
-        {
-            // Pandora
-            int random;
-
-            do
-            {
-                random = Main.rand.Next(Bosses);
-            }
-            while (NPC.CountNPCS(random) >= 4);
-
-            spawn = NPC.NewNPC(NPC.GetBossSpawnSource(Main.myPlayer), (int)npc.position.X + Main.rand.Next(-1000, 1000), (int)npc.position.Y + Main.rand.Next(-400, -100), random);
-            if (spawn != Main.maxNPCs)
-            {
-                Main.npc[spawn].GetGlobalNPC<FargoGlobalNPC>().PandoraActive = true;
-                NetMessage.SendData(MessageID.SyncNPC, number: spawn);
-            }
-        }
-    }
-
     private void Swarm(NPC npc, int boss, int minion, int bossbag, int trophy, int reward)
     {
         if (bossbag >= 0 && bossbag != ItemID.DefenderMedal)
@@ -1085,7 +930,6 @@ public class FargoGlobalNPC : GlobalNPC
                 if (Main.npc[i].active && Main.npc[i].type == minion)
                 {
                     Main.npc[i].SimpleStrikeNPC(Main.npc[i].lifeMax, -Main.npc[i].direction, true, 0, null, false, 0, true);
-                    //Main.npc[i].StrikeNPCNoInteraction(Main.npc[i].lifeMax, 0f, -Main.npc[i].direction, true);
                 }
             }
         }
@@ -1117,10 +961,4 @@ public class FargoGlobalNPC : GlobalNPC
 
         LastWoFIndex = wof;
     }
-
-    // Only runs on host
-    /*public override bool ModifyDeathMessage(NPC npc, ref NetworkText customText, ref Color color)
-    {
-        return base.ModifyDeathMessage(npc, ref customText, ref color);
-    }*/
 }

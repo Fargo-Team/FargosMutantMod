@@ -149,7 +149,7 @@ public class EnergizedGlobalNPC : GlobalNPC
                     break;
 
                 case NPCID.MoonLordCore:
-                    maxHealth = (int)(maxHealth * HMmult / 2.5f);
+                    maxHealth = (int)(maxHealth * HMmult);
                     Fargowiltas.HardmodeSwarmActive = true;
                     Fargowiltas.LateHardmodeSwarmActive = true;
                     break;
@@ -232,7 +232,7 @@ public class EnergizedGlobalNPC : GlobalNPC
 
                 case NPCID.MoonLordHand:
                 case NPCID.MoonLordHead:
-                    npc.lifeMax = maxHealth / 4;
+                    npc.lifeMax = maxHealth;
                     break;
 
                 default: break;

@@ -78,7 +78,7 @@ public class Fargowiltas : Mod
         {
             float dmg;
             if (HardmodeSwarmActive)
-                dmg = 63 + 2 * SwarmItemsUsed;
+                dmg = 52 + 1 * SwarmItemsUsed;
             else
                 dmg = 40 + 1 * SwarmItemsUsed;
             if (Main.masterMode)

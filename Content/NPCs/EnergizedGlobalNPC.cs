@@ -263,12 +263,18 @@ public class EnergizedGlobalNPC : GlobalNPC
         {
             go++;
             npc.AI();
+
+            if (!npc.noTileCollide)
+            {
+                npc.GetTileCollisionParameters(out var cPosition, out var cWidth, out var cHeight);
+                npc.ApplyTileCollision(NPCLoader.CanFallThroughPlatforms(npc).GetValueOrDefault(npc.Collision_DecideFallThroughPlatforms()), cPosition, cWidth, cHeight);
+            }
+
             float speedToAdd = 0.5f;
             Vector2 newPos = npc.position + npc.velocity * speedToAdd;
-            if (!Collision.SolidCollision(newPos, npc.width, npc.height))
-            {
+            if (!Collision.SolidCollision(newPos, npc.width, npc.height, NPCLoader.CanFallThroughPlatforms(npc).GetValueOrDefault(npc.Collision_DecideFallThroughPlatforms())) || npc.noTileCollide)
                 npc.position = newPos;
-            }
+
         }
         return base.PreAI(npc);
     }

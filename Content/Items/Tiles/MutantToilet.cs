@@ -6,6 +6,7 @@ namespace Fargowiltas.Content.Items.Tiles;
 
 public class MutantToilet : ModItem
 {
+    public override bool IsLoadingEnabled(Mod mod) => false;
     public override void SetDefaults()
     {
         Item.DefaultToPlaceableTile(ModContent.TileType<MutantToiletSheet>());

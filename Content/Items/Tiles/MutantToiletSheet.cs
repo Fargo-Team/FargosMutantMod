@@ -14,6 +14,7 @@ namespace Fargowiltas.Content.Items.Tiles;
 
 public class MutantToiletSheet : ModTile
 {
+    public override bool IsLoadingEnabled(Mod mod) => false;
     public const int NextStyleHeight = 40; // Calculated by adding all CoordinateHeights + CoordinatePaddingFix.Y applied to all of them + 2
 
     public override void SetStaticDefaults()

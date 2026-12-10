@@ -56,6 +56,7 @@ public class EnergizedGlobalNPC : GlobalNPC
             switch (npc.type)
             {
                 case NPCID.KingSlime:
+                    maxHealth = (int)(maxHealth * 0.8f);
                     break;
 
                 case NPCID.EyeofCthulhu:
@@ -75,10 +76,12 @@ public class EnergizedGlobalNPC : GlobalNPC
                     break;
 
                 case NPCID.Deerclops:
+                    maxHealth = (int)(maxHealth * 0.7f);
                     Fargowiltas.SwarmSpeedReduction = 1;
                     break;
 
                 case NPCID.QueenBee:
+                    maxHealth = (int)(maxHealth * 0.7f);
                     Fargowiltas.SwarmSpeedReduction = 1;
                     break;
 
@@ -194,6 +197,11 @@ public class EnergizedGlobalNPC : GlobalNPC
             {
                 case NPCID.Creeper:
                     npc.lifeMax = maxHealth / 50;
+                    break;
+
+                case NPCID.TheHungry:
+                case NPCID.TheHungryII:
+                    npc.lifeMax = maxHealth / 120;
                     break;
 
                 case NPCID.EaterofWorldsBody:

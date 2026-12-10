@@ -4,6 +4,7 @@ using System;
 using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
+using static Fargowiltas.Core.LocalizationReferences.Mods;
 
 namespace Fargowiltas.Content.NPCs;
 
@@ -131,6 +132,7 @@ public class EnergizedGlobalNPC : GlobalNPC
                 case NPCID.DD2Betsy:
                     maxHealth = (int)(maxHealth * HMmult / 1.5f);
                     Fargowiltas.HardmodeSwarmActive = true;
+                    Fargowiltas.LateHardmodeSwarmActive = true;
                     break;
 
                 case NPCID.DukeFishron:

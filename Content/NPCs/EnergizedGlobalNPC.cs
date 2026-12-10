@@ -201,7 +201,7 @@ public class EnergizedGlobalNPC : GlobalNPC
 
                 case NPCID.TheHungry:
                 case NPCID.TheHungryII:
-                    npc.lifeMax = maxHealth / 120;
+                    npc.lifeMax = maxHealth / 240;
                     break;
 
                 case NPCID.EaterofWorldsBody:

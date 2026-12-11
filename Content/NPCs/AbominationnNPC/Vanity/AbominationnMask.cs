@@ -1,11 +1,15 @@
 ﻿using Terraria.ID;
 using Terraria.ModLoader;
 
-namespace Fargowiltas.Content.Items.Vanity;
+namespace Fargowiltas.Content.NPCs.AbominationnNPC.Vanity;
 
 [AutoloadEquip(EquipType.Head)]
 public class AbominationnMask : ModItem
 {
+    public override void SetStaticDefaults()
+    {
+        ArmorIDs.Head.Sets.DrawHatHair[Item.headSlot] = true;
+    }
     public override void SetDefaults()
     {
         Item.width = 18;

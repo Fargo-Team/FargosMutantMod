@@ -1,7 +1,7 @@
 ﻿using Terraria.ID;
 using Terraria.ModLoader;
 
-namespace Fargowiltas.Content.Items.Vanity;
+namespace Fargowiltas.Content.NPCs.AbominationnNPC.Vanity;
 
 [AutoloadEquip(EquipType.Legs)]
 public class AbominationnPants : ModItem

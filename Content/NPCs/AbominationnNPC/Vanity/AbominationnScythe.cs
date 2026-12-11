@@ -6,6 +6,7 @@ namespace Fargowiltas.Content.NPCs.AbominationnNPC.Vanity;
 [AutoloadEquip(EquipType.HandsOff)]
 public class AbominationnScythe : ModItem
 {
+    public override bool IsLoadingEnabled(Mod mod) => false;
     public override void SetDefaults()
     {
         Item.width = 18;

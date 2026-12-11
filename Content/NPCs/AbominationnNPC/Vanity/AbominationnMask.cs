@@ -1,4 +1,5 @@
-﻿using Terraria.ID;
+﻿using Fargowiltas.Common.Systems.Recipes;
+using Terraria.ID;
 using Terraria.ModLoader;
 
 namespace Fargowiltas.Content.NPCs.AbominationnNPC.Vanity;
@@ -21,9 +22,10 @@ public class AbominationnMask : ModItem
     public override void AddRecipes()
     {
         CreateRecipe()
-            .AddIngredient(ItemID.BallaHat)
-            .AddIngredient(ItemID.JackOLanternMask)
-            .AddTile(TileID.TinkerersWorkbench)
+            .AddIngredient(ItemID.Leather, 5)
+            .AddIngredient(ItemID.Pumpkin, 10)
+            .AddRecipeGroup(RecipeGroups.AnyGoldBar, 1)
+            .AddTile(TileID.Loom)
             .Register();
     }
 }

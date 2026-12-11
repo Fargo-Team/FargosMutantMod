@@ -17,9 +17,10 @@ public class AbominationnPants : ModItem
     public override void AddRecipes()
     {
         CreateRecipe()
-            .AddIngredient(ItemID.TreeTrunks)
-            .AddIngredient(ItemID.FallenTuxedoPants)
-            .AddTile(TileID.TinkerersWorkbench)
+
+            .AddIngredient(ItemID.Silk, 10)
+            .AddIngredient(ItemID.BlackDye)
+            .AddTile(TileID.Loom)
             .Register();
     }
 }

@@ -1,7 +1,7 @@
 ﻿using Terraria.ID;
 using Terraria.ModLoader;
 
-namespace Fargowiltas.Content.Items.Vanity;
+namespace Fargowiltas.Content.NPCs.AbominationnNPC.Vanity;
 
 [AutoloadEquip(EquipType.Legs)]
 public class AbominationnPants : ModItem
@@ -17,9 +17,10 @@ public class AbominationnPants : ModItem
     public override void AddRecipes()
     {
         CreateRecipe()
-            .AddIngredient(ItemID.TreeTrunks)
-            .AddIngredient(ItemID.FallenTuxedoPants)
-            .AddTile(TileID.TinkerersWorkbench)
+
+            .AddIngredient(ItemID.Silk, 10)
+            .AddIngredient(ItemID.BlackDye)
+            .AddTile(TileID.Loom)
             .Register();
     }
 }

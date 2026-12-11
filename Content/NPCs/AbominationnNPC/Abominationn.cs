@@ -3,7 +3,7 @@ using Fargowiltas.Content.Biomes;
 using Fargowiltas.Content.Items.Summons.Abom;
 using Fargowiltas.Content.Items.Summons.Deviantt;
 using Fargowiltas.Content.Items.Tiles;
-using Fargowiltas.Content.Items.Vanity;
+using Fargowiltas.Content.NPCs.AbominationnNPC.Vanity;
 using Fargowiltas.Content.NPCs.DevianttNPC;
 using Fargowiltas.Content.NPCs.MutantNPC;
 using Fargowiltas.Content.UI.Emotes;

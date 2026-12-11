@@ -1089,17 +1089,17 @@ WoodenToken: {
 }
 
 AbominationnBody: {
-	DisplayName: Abominationn Body
+	DisplayName: Abominable Coat
 	Tooltip: ""
 }
 
 AbominationnMask: {
-	DisplayName: Abominationn Mask
+	DisplayName: Abominable Hat
 	Tooltip: ""
 }
 
 AbominationnPants: {
-	DisplayName: Abominationn Pants
+	DisplayName: Abominable Pants
 	Tooltip: ""
 }
 

@@ -225,12 +225,6 @@ public class Deviantt : ModNPC
     public override string GetChat() //=> string.Empty;
     {
         Mod souls = Fargowiltas.SoulsMod;
-        if (FargoWorld.EternityMode
-            && (bool?)souls?.Call("GiftsReceived") == false)
-        {
-            souls?.Call("GiveDevianttGifts");
-            return Main.npcChatText = DeviChat("GiveGifts");
-        }
 
         if (Main.notTheBeesWorld && !Main.zenithWorld)
         {

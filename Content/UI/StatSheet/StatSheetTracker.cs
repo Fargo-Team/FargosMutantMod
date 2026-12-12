@@ -112,7 +112,7 @@ public class StatTracker
         Mod souls = Fargowiltas.SoulsMod;
         if (souls != null)
         {
-            StatRegistry.TryAddStatToCategory("Summon", "SummonCritical", () => Crit(DamageClass.Summon) - 4, () => StatSheetLocal(souls.Name, "SummonCritical"), 1 + float.Epsilon, modName: souls.Name);
+            //StatRegistry.TryAddStatToCategory("Summon", "SummonCritical", () => Crit(DamageClass.Summon) - 4, () => StatSheetLocal(souls.Name, "SummonCritical"), 1 + float.Epsilon, modName: souls.Name);
             StatRegistry.TryAddStatToCategory("Combat", "AttackSpeed", () => (int)Math.Round(MathF.Max((float)souls.Call("GetCachedAttackSpeed"), (float)souls.Call("GetAttackSpeed")) * 100), () => StatSheetLocal(souls.Name, "AttackSpeed"), modName: souls.Name);
 
         }

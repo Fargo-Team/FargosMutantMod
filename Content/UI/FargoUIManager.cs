@@ -1,5 +1,4 @@
-﻿using Fargowiltas.Content.UI.NPCUI;
-using Microsoft.Xna.Framework;
+﻿using Microsoft.Xna.Framework;
 using System.Collections.Generic;
 using Terraria;
 using Terraria.Audio;
@@ -148,18 +147,5 @@ public static class FargoUIManager
             }
 
         }
-
-        if (FargoUIManager.IsOpen<DevianttNPCUI>())
-        {
-            foreach (GameInterfaceLayer layer in layers)
-            {
-                if (layer.Name == "Vanilla: Map / Minimap" || layer.Name == "Vanilla: Hotbar" || layer.Name == "Vanilla: Info Accessories Bar" || layer.Name == "Vanilla: Resource Bars")
-                {
-                    layer.Active = false;
-                }
-
-            }
-        }
-
     }
 }

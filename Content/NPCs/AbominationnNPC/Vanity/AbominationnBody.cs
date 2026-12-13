@@ -1,7 +1,8 @@
-﻿using Terraria.ID;
+﻿using Fargowiltas.Common.Systems.Recipes;
+using Terraria.ID;
 using Terraria.ModLoader;
 
-namespace Fargowiltas.Content.Items.Vanity;
+namespace Fargowiltas.Content.NPCs.AbominationnNPC.Vanity;
 
 [AutoloadEquip(EquipType.Body)]
 public class AbominationnBody : ModItem
@@ -17,9 +18,10 @@ public class AbominationnBody : ModItem
     public override void AddRecipes()
     {
         CreateRecipe()
-            .AddIngredient(ItemID.PirateShirt)
-            .AddIngredient(ItemID.ChargedBlasterCannon)
-            .AddTile(TileID.TinkerersWorkbench)
+            .AddIngredient(ItemID.Silk, 15)
+            .AddIngredient(ItemID.BlackDye)
+            .AddRecipeGroup(RecipeGroups.AnyGoldBar, 5)
+            .AddTile(TileID.Loom)
             .Register();
     }
 }

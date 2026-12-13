@@ -1,26 +1,15 @@
 using Fargowiltas.Common.Systems.Collections;
-using Fargowiltas.Content.Buffs;
 using Microsoft.Xna.Framework;
-using System.Reflection;
+using System;
 using Terraria;
-using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
-using static Fargowiltas.Content.NPCs.EnergizedGlobalNPC;
+using static Fargowiltas.Core.LocalizationReferences.Mods;
 
 namespace Fargowiltas.Content.NPCs;
 
 public class EnergizedGlobalNPC : GlobalNPC
 {
-    public enum Binding
-    {
-        None,
-        PreHardmode,
-        PreMechs,
-        PostMechs,
-        PostPlantera,
-        PreMoonLord
-    }
     public override bool InstancePerEntity => true;
     public bool SwarmActive(NPC npc) => npc.GetGlobalNPC<FargoGlobalNPC>().SwarmActive;
     public bool SwarmHealth = false;
@@ -60,7 +49,7 @@ public class EnergizedGlobalNPC : GlobalNPC
 
     public override void SetDefaults(NPC npc)
     {
-        int maxHealth = 180000; //
+        int maxHealth = 180000;
         float HMmult = 2.5f;
         bool validBoss = true;
         if (Fargowiltas.SwarmSetDefaults)
@@ -68,120 +57,112 @@ public class EnergizedGlobalNPC : GlobalNPC
             switch (npc.type)
             {
                 case NPCID.KingSlime:
-                    Fargowiltas.Binding = Binding.PreHardmode;
+                    maxHealth = (int)(maxHealth * 0.8f);
                     break;
 
                 case NPCID.EyeofCthulhu:
-                    Fargowiltas.Binding = Binding.PreHardmode;
                     break;
 
                 case NPCID.EaterofWorldsHead:
-                    maxHealth = maxHealth / 12;
-                    Fargowiltas.Binding = Binding.PreHardmode;
+                    maxHealth /= 16;
                     break;
 
                 case NPCID.BrainofCthulhu:
                     maxHealth = (int)(maxHealth / 2.5f);
-                    Fargowiltas.Binding = Binding.PreHardmode;
+                    Fargowiltas.SwarmSpeedReduction = 1;
                     break;
 
                 case NPCID.DD2DarkMageT1:
                     maxHealth = (int)(maxHealth / 1.5f);
-                    Fargowiltas.Binding = Binding.PreHardmode;
                     break;
 
                 case NPCID.Deerclops:
-                    Fargowiltas.Binding = Binding.PreHardmode;
+                    maxHealth = (int)(maxHealth * 0.7f);
+                    Fargowiltas.SwarmSpeedReduction = 1;
                     break;
 
                 case NPCID.QueenBee:
-                    Fargowiltas.Binding = Binding.PreHardmode;
+                    maxHealth = (int)(maxHealth * 0.7f);
+                    Fargowiltas.SwarmSpeedReduction = 1;
                     break;
 
                 case NPCID.SkeletronHead:
-                    maxHealth = maxHealth / 2;
-                    Fargowiltas.Binding = Binding.PreHardmode;
+                    maxHealth /= 2;
                     break;
 
                 case NPCID.WallofFlesh:
-                    Fargowiltas.Binding = Binding.PreHardmode;
+                    maxHealth = (int)(maxHealth / 1.5f);
                     break;
 
                 case NPCID.QueenSlimeBoss:
-                    maxHealth = (int)(maxHealth * HMmult * 0.6f);
+                    maxHealth = (int)(maxHealth * HMmult * 0.5f);
                     Fargowiltas.HardmodeSwarmActive = true;
-                    Fargowiltas.Binding = Binding.PreMechs;
                     break;
 
                 case NPCID.TheDestroyer:
                     maxHealth = (int)(maxHealth * HMmult * 1.5f);
                     Fargowiltas.HardmodeSwarmActive = true;
-                    Fargowiltas.Binding = Binding.PreMechs;
                     break;
 
                 case NPCID.Retinazer:
-                    maxHealth = (int)(maxHealth * HMmult / 2);
+                    maxHealth = (int)(maxHealth * HMmult / 2f);
                     Fargowiltas.HardmodeSwarmActive = true;
-                    Fargowiltas.Binding = Binding.PreMechs;
                     break;
 
                 case NPCID.Spazmatism:
-                    maxHealth = (int)(maxHealth * HMmult / 2);
+                    maxHealth = (int)(maxHealth * HMmult / 2f);
                     Fargowiltas.HardmodeSwarmActive = true;
-                    Fargowiltas.Binding = Binding.PreMechs;
                     break;
 
                 case NPCID.SkeletronPrime:
                     maxHealth = (int)(maxHealth * HMmult / 1.5f);
                     Fargowiltas.HardmodeSwarmActive = true;
-                    Fargowiltas.Binding = Binding.PreMechs;
                     break;
 
                 case NPCID.Plantera:
-                    maxHealth = (int)(maxHealth * HMmult / 2);
+                    maxHealth = (int)(maxHealth * HMmult / 3);
                     Fargowiltas.HardmodeSwarmActive = true;
-                    Fargowiltas.Binding = Binding.PostMechs;
                     break;
 
                 case NPCID.Golem:
-                    maxHealth = (int)(maxHealth * HMmult / 6);
+                    maxHealth = (int)(maxHealth * HMmult / 8);
                     Fargowiltas.HardmodeSwarmActive = true;
-                    Fargowiltas.Binding = Binding.PostPlantera;
                     break;
 
                 case NPCID.DD2Betsy:
-                    maxHealth = (int)(maxHealth * HMmult / 1.5f);
+                    maxHealth = (int)(maxHealth * HMmult / 2.25f);
                     Fargowiltas.HardmodeSwarmActive = true;
-                    Fargowiltas.Binding = Binding.PostPlantera;
+                    Fargowiltas.LateHardmodeSwarmActive = true;
                     break;
 
                 case NPCID.DukeFishron:
                     maxHealth = (int)(maxHealth * HMmult / 1.5f);
                     Fargowiltas.HardmodeSwarmActive = true;
-                    Fargowiltas.Binding = Binding.PostPlantera;
+                    Fargowiltas.LateHardmodeSwarmActive = true;
                     break;
 
                 case NPCID.HallowBoss:
-                    maxHealth = (int)(maxHealth * HMmult / 1.5f);
+                    maxHealth = (int)(maxHealth * HMmult / 1.75f);
                     Fargowiltas.HardmodeSwarmActive = true;
-                    Fargowiltas.Binding = Binding.PostPlantera;
+                    Fargowiltas.LateHardmodeSwarmActive = true;
                     break;
 
                 case NPCID.CultistBoss:
-                    maxHealth = (int)(maxHealth * HMmult / 4);
+                    maxHealth = (int)(maxHealth * HMmult / 5);
                     Fargowiltas.HardmodeSwarmActive = true;
-                    Fargowiltas.Binding = Binding.PreMoonLord;
+                    Fargowiltas.LateHardmodeSwarmActive = true;
                     break;
 
                 case NPCID.MoonLordCore:
-                    maxHealth = (int)(maxHealth * HMmult / 2.5f);
+                    maxHealth = (int)(maxHealth * HMmult / 3);
                     Fargowiltas.HardmodeSwarmActive = true;
-                    Fargowiltas.Binding = Binding.PreMoonLord;
+                    Fargowiltas.LateHardmodeSwarmActive = true;
                     break;
 
                 case NPCID.DungeonGuardian:
                     npc.lifeMax += 100 * Fargowiltas.SwarmItemsUsed;
-                    validBoss = false;
+                    validBoss = false; 
+                    Fargowiltas.SwarmNoHyperActive = true;
                     break;
 
                 default:
@@ -189,236 +170,130 @@ public class EnergizedGlobalNPC : GlobalNPC
                     break;
             }
 
-            if (validBoss) {
+            if (validBoss) 
+            {
                 float swarm = Fargowiltas.SwarmItemsUsed - 1;
                 float progress = (swarm / 9f);
                 float baseMult = 2f;
-                int newhealth = (int)MathHelper.Lerp(npc.lifeMax * baseMult, maxHealth, progress);
-
-
-                npc.lifeMax = newhealth;
+                npc.lifeMax = (int)MathHelper.Lerp(npc.lifeMax * baseMult, maxHealth, progress);
 
                 SwarmHealth = true;
 
-                float damageMult = MathHelper.Lerp(1, 1.5f, progress);
+                float damageMult = MathHelper.Lerp(1, 2f, progress);
 
                 if (!npc.townNPC && npc.lifeMax > 10 && npc.damage > 0)
                     npc.damage = (int)(npc.damage * damageMult);
 
+                if (!npc.friendly && npc.damage > 0 && npc.damage < Fargowiltas.SwarmMinDamage * 2)
+                {
+                    //doubled bc projectile dmg is doubled by default
+                    npc.damage = (int)MathF.Round(Fargowiltas.SwarmMinDamage * 2);
+                }
             }
         }
         else validBoss = false;
 
-        if (Fargowiltas.SwarmActive)
+        if (Fargowiltas.SwarmActive && !validBoss)
         {
-            if (!validBoss)
+            switch (npc.type)
             {
-                validBoss = true;
-                switch (npc.type)
-                {
-                    case NPCID.Creeper:
-                        npc.lifeMax = 1000;
-                        break;
+                case NPCID.Creeper:
+                    npc.lifeMax = maxHealth / 50;
+                    break;
 
-                    case NPCID.EaterofWorldsBody:
-                    case NPCID.EaterofWorldsTail:
-                        npc.lifeMax = maxHealth / 12;
-                        break;
+                case NPCID.TheHungry:
+                case NPCID.TheHungryII:
+                    npc.lifeMax = maxHealth / 240;
+                    break;
 
-                    case NPCID.SkeletronHand:
-                        npc.lifeMax = maxHealth / 12;
-                        break;
+                case NPCID.EaterofWorldsBody:
+                case NPCID.EaterofWorldsTail:
+                    npc.lifeMax = maxHealth / 16;
+                    break;
 
-                    case NPCID.PrimeCannon:
-                    case NPCID.PrimeLaser:
-                    case NPCID.PrimeSaw:
-                    case NPCID.PrimeVice:
-                        npc.lifeMax = maxHealth / 5;
-                        break;
+                case NPCID.SkeletronHand:
+                    npc.lifeMax = maxHealth / 12;
+                    break;
 
-                    case NPCID.Probe:
-                        npc.lifeMax = maxHealth / 50;
-                        break;
+                case NPCID.PrimeCannon:
+                case NPCID.PrimeLaser:
+                case NPCID.PrimeSaw:
+                case NPCID.PrimeVice:
+                    npc.lifeMax = maxHealth / 5;
+                    break;
 
-                    case NPCID.PlanterasHook:
-                    case NPCID.PlanterasTentacle:
-                        npc.lifeMax = maxHealth / 20;
-                        break;
-                    case NPCID.Spore:
-                        npc.lifeMax = maxHealth / 40;
-                        break;
+                case NPCID.Probe:
+                    npc.lifeMax = maxHealth / 50;
+                    break;
 
-                    case NPCID.GolemHead:
-                    case NPCID.GolemFistLeft:
-                    case NPCID.GolemHeadFree:
-                        npc.lifeMax = maxHealth / 4;
-                        break;
+                case NPCID.PlanterasHook:
+                case NPCID.PlanterasTentacle:
+                    npc.lifeMax = maxHealth / 20;
+                    break;
+                case NPCID.Spore:
+                    npc.lifeMax = maxHealth / 40;
+                    break;
 
-                    case NPCID.MoonLordHand:
-                    case NPCID.MoonLordHead:
-                        npc.lifeMax = maxHealth / 4;
-                        break;
+                case NPCID.GolemHead:
+                case NPCID.GolemFistLeft:
+                case NPCID.GolemHeadFree:
+                    npc.lifeMax = maxHealth / 4;
+                    break;
 
-                    default:
-                        validBoss = false;
-                        break;
-                }
+                case NPCID.MoonLordHand:
+                case NPCID.MoonLordHead:
+                    npc.lifeMax = maxHealth / 3;
+                    break;
+
+                default: break;
             }
+
             if (FargoNPCSets.SwarmHealth[npc.type] != 0)
             {
-                validBoss = true;
                 npc.lifeMax = FargoNPCSets.SwarmHealth[npc.type];
             }
-
-            
         }
     }
 
-}
+    private int go = 1;
 
-public class EnergizedModPlayer : ModPlayer
-{
-    public void SetMovement(float runSpeed, int dashType, bool infFlight)
+    public override bool PreAI(NPC npc)
     {
-        Player.accRunSpeed = runSpeed;
+        if (Fargowiltas.SwarmNoHyperActive)
+            return base.PreAI(npc);
+        if ((Fargowiltas.LateHardmodeSwarmActive || Fargowiltas.SwarmSpeedReduction == 2) && Main.GameUpdateCount % 3 == 0)
+            return base.PreAI(npc);
+        if ((Fargowiltas.HardmodeSwarmActive || Fargowiltas.SwarmSpeedReduction == 1) && Main.GameUpdateCount % 2 == 0)
+            return base.PreAI(npc);
 
-        if (Player.dashType != 0)
-            Player.dashType = dashType;
-        Player.empressBrooch = false;
-        Player.blockExtraJumps = true;
-        if (Player.mount.Active)
-            Player.mount.Dismount(Player);
-    }
-    public void SetMoveStats()
-    {
-        switch (Fargowiltas.Binding)
-        {
-            case Binding.None:
-                return;
-            case Binding.PreHardmode:
-                SetMovement(6.75f, DashID.ShieldOfCthulhu, false);
-                break;
-            case Binding.PreMechs:
-                SetMovement(7.5f, DashID.CrystalAssassin, false);
-                break;
-            case Binding.PostMechs:
-                SetMovement(7.5f, DashID.CrystalAssassin, false);
-                break;
-            case Binding.PostPlantera:
-                SetMovement(7.5f, DashID.TabiAndMasterNinjaGear, false);
-                break;
-            case Binding.PreMoonLord:
-                SetMovement(7.5f, DashID.TabiAndMasterNinjaGear, true);
-                break;
-        }
-    }
-    public override void PostUpdateEquips()
-    {
-        if (Fargowiltas.Binding != Binding.None)
-            Player.AddBuff(ModContent.BuffType<FairFightBuff>(), 2);
+        if (npc.type == NPCID.MoonLordFreeEye)
+            return base.PreAI(npc);
 
-        SetMoveStats();
-    }
-    public override void PostUpdateRunSpeeds()
-    {
-        SetMoveStats();
-    }
-    private static readonly MethodInfo VerticalWingSpeeds_Method = typeof(ItemLoader).GetMethod("VerticalWingSpeeds", FargoUtils.UniversalBindingFlags);
-    public delegate void Orig_VerticalWingSpeeds(Player player, ref float ascentWhenFalling, ref float ascentWhenRising,
-        ref float maxCanAscendMultiplier, ref float maxAscentMultiplier, ref float constantAscend);
-    internal static void VerticalWingSpeeds_Detour(Orig_VerticalWingSpeeds orig, Player player, ref float ascentWhenFalling, ref float ascentWhenRising,
-        ref float maxCanAscendMultiplier, ref float maxAscentMultiplier, ref float constantAscend)
-    {
-        switch (Fargowiltas.Binding)
+        if (Fargowiltas.SwarmActive && !npc.townNPC && npc.lifeMax > 1 && go < 2)
         {
-            case Binding.None:
-                orig(player, ref ascentWhenFalling, ref ascentWhenRising, ref maxCanAscendMultiplier, ref maxAscentMultiplier, ref constantAscend);
-                return;
-            case Binding.PreHardmode:
-                break;
-            case Binding.PreMechs:
-                break;
-            case Binding.PostMechs:
-                break;
-            case Binding.PostPlantera:
-                break;
-            case Binding.PreMoonLord:
-                break;
+            go++;
+            npc.AI();
+
+            if (!npc.noTileCollide)
+            {
+                npc.GetTileCollisionParameters(out var cPosition, out var cWidth, out var cHeight);
+                npc.ApplyTileCollision(NPCLoader.CanFallThroughPlatforms(npc).GetValueOrDefault(npc.Collision_DecideFallThroughPlatforms()), cPosition, cWidth, cHeight);
+            }
+
+            float speedToAdd = 0.5f;
+            Vector2 newPos = npc.position + npc.velocity * speedToAdd;
+            if (!Collision.SolidCollision(newPos, npc.width, npc.height, NPCLoader.CanFallThroughPlatforms(npc).GetValueOrDefault(npc.Collision_DecideFallThroughPlatforms())) || npc.noTileCollide)
+                npc.position = newPos;
+
         }
+        return base.PreAI(npc);
     }
-    private static readonly MethodInfo HorizontalWingSpeeds_Method = typeof(ItemLoader).GetMethod("HorizontalWingSpeeds", FargoUtils.UniversalBindingFlags);
-    public delegate void Orig_HorizontalWingSpeeds(Player player);
-    internal static void HorizontalWingSpeeds_Detour(Orig_HorizontalWingSpeeds orig, Player player)
+
+    public override void PostAI(NPC npc)
     {
-        switch (Fargowiltas.Binding)
+        if (go == 2)
         {
-            case Binding.None:
-                orig(player);
-                return;
-            case Binding.PreHardmode:
-                break;
-            case Binding.PreMechs:
-                break;
-            case Binding.PostMechs:
-                break;
-            case Binding.PostPlantera:
-                break;
-            case Binding.PreMoonLord:
-                break;
+            go = 1;
         }
-    }
-    internal static WingStats GetWingStats_Detour(On_Player.orig_GetWingStats orig, Player self, int wingID)
-    {
-        var stats = orig(self, wingID);
-        switch (Fargowiltas.Binding)
-        {
-            case Binding.None:
-                break;
-            case Binding.PreHardmode:
-                stats = ArmorIDs.Wing.Sets.Stats[ArmorIDs.Wing.CreativeWings];
-                break;
-            case Binding.PreMechs:
-                stats = ArmorIDs.Wing.Sets.Stats[ArmorIDs.Wing.HarpyWings];
-                break;
-            case Binding.PostMechs:
-                stats = ArmorIDs.Wing.Sets.Stats[ArmorIDs.Wing.FlameWings];
-                break;
-            case Binding.PostPlantera:
-                stats = ArmorIDs.Wing.Sets.Stats[ArmorIDs.Wing.SpookyWings];
-                break;
-            case Binding.PreMoonLord:
-                stats = ArmorIDs.Wing.Sets.Stats[ArmorIDs.Wing.FishronWings];
-                break;
-        }
-        return stats;
-    }
-    public static int GetHookType()
-    {
-        return Fargowiltas.Binding switch
-        {
-            Binding.PreHardmode => ItemID.DiamondHook,
-            Binding.PreMechs => ItemID.DualHook,
-            Binding.PostMechs => ItemID.DualHook,
-            Binding.PostPlantera => ItemID.SpookyHook,
-            Binding.PreMoonLord => ItemID.SpookyHook,
-            _ => 0
-        };
-    }
-    internal static Item QuickGrapple_GetItemToUse_Detour(On_Player.orig_QuickGrapple_GetItemToUse orig, Player self)
-    {
-        var item = orig(self);
-        int hookOverride = GetHookType();
-        if (hookOverride != 0)
-        {
-            item = ContentSamples.ItemsByType[hookOverride];
-        }
-        return item;
-    }
-    public override void Load()
-    {
-        MonoModHooks.Add(VerticalWingSpeeds_Method, VerticalWingSpeeds_Detour);
-        MonoModHooks.Add(HorizontalWingSpeeds_Method, HorizontalWingSpeeds_Detour);
-        On_Player.GetWingStats += GetWingStats_Detour;
-        On_Player.QuickGrapple_GetItemToUse += QuickGrapple_GetItemToUse_Detour;
     }
 }

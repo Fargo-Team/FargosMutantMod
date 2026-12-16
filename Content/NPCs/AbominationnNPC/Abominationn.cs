@@ -166,9 +166,7 @@ public class Abominationn : ModNPC
             }
         }
 
-        //Main.NewText(NPC.DistanceSQ(Main.LocalPlayer.Center));
         bool shouldBrandish = NPC.DistanceSQ(Main.LocalPlayer.Center) / 10 <= 2500;
-        //|| targetIndex != -1;
         if (shouldBrandish)
             shouldDrawStyxGazer = true;
         else
@@ -177,38 +175,10 @@ public class Abominationn : ModNPC
         if (shouldDrawStyxGazer && StyxFrame == 1 && Main.netMode != NetmodeID.Server)
             SoundEngine.PlaySound(StyxActivation with { Volume = 0.3f, PauseBehavior = PauseBehavior.PauseWithGame }, NPC.Center);
 
-
         Lighting.AddLight(NPC.Top, TorchID.Orange);
 
-        /*
-        //fetch the NPC that Abominationn is currently targeting
-        foreach (NPC npc in Main.ActiveNPCs)
-        {
-            if (!npc.active || npc.type == NPCID.TargetDummy || npc == null)
-                return;
-
-            if (npc.whoAmI == NPC.whoAmI)
-                return;
-
-            if (npc.friendly || npc.damage <= 0)
-                return;
-
-            if (npc.Distance(NPC.Center) >= NPCID.Sets.DangerDetectRange[Type])
-                return;
-
-            if (npc.Distance(NPC.Center) <= NPCID.Sets.DangerDetectRange[Type] + 200)
-                shouldBrandish = true;
-
-            //Main.NewText()
-            if (npc.CanBeChasedBy() && npc.Distance(NPC.Center) <= NPCID.Sets.DangerDetectRange[Type])
-            {
-                targetIndex = npc.whoAmI;
-                Main.NewText(npc.type);
-            }
-            else
-                targetIndex = -1;
-        }
-        */
+        if (StyxFrame > 0)
+            Lighting.AddLight(NPC.Center, TorchID.Yellow);
     }
 
     public override void ModifyTypeName(ref string typeName)
@@ -581,13 +551,14 @@ public class Abominationn : ModNPC
     public override bool PreDraw(SpriteBatch sb, Vector2 screenPos, Color drawColor)
     {
         Texture2D texture = (Texture2D)TownNPCProfile().GetTextureNPCShouldUse(NPC);
-        Rectangle rectangle = NPC.frame;
+        bool flip = NPC.direction == 1;
+        Rectangle rectangle = new(58 * (flip? 1 : 0), NPC.frame.Y, 58, NPC.frame.Height);
         Vector2 origin = rectangle.Size() / 2f;
-        SpriteEffects effects = NPC.direction == 1 ? SpriteEffects.FlipHorizontally : SpriteEffects.None;
-        Vector2 position = NPC.Center - Main.screenPosition + new Vector2(6 * NPC.direction, 1 + NPC.gfxOffY);
+        SpriteEffects effects = flip ? SpriteEffects.FlipHorizontally : SpriteEffects.None;
+        Vector2 position = NPC.Center - screenPos + new Vector2(6 * NPC.direction, 1 + NPC.gfxOffY);
 
         if (NPC.IsABestiaryIconDummy)
-            position = NPC.Center + new Vector2(6 * NPC.direction, 1 + NPC.gfxOffY);
+            position += screenPos;
 
         Rectangle capeRect = new(54 * CapeFrameX, 72 * CapeFrameY, 54, 72);
         Vector2 capeOrigin = capeRect.Size() / 2f;
@@ -601,37 +572,12 @@ public class Abominationn : ModNPC
         Rectangle styxFlamesRect = new(0, 72 * StyxFrame, 72, 72);
         Vector2 styxFlamesOrigin = styxFlamesRect.Size() / 2f;
 
-        sb.Draw(StyxGazer.Value, position, rectangle, drawColor, NPC.rotation, origin, NPC.scale, effects, 0);
+        sb.Draw(StyxGazer.Value, position, rectangle, drawColor, NPC.rotation, origin, NPC.scale, SpriteEffects.None, 0);
         if (StyxFrame != 0)
             sb.Draw(StyxGazerFlames.Value, styxFlamesPosition, styxFlamesRect, NPC.GetAlpha(Color.White), NPC.rotation, styxFlamesOrigin, NPC.scale, effects, 0);
 
-        sb.Draw(texture, position, rectangle, drawColor, NPC.rotation, origin, NPC.scale, effects, 0);
-        sb.Draw(Glow.Value, position, rectangle, NPC.GetAlpha(Color.White), NPC.rotation, origin, NPC.scale, effects, 0);
-
-        // if attacking
-        Rectangle armRect = new(0, 18 * ArmFrame, 24, 18);
-        Vector2 armOrigin = armRect.Size() / 2f;
-        Vector2 armPosition = position + new Vector2(14, 12);
-        /*
-        Main.NewText(targetIndex);
-        //todo: ?? figure out how town npc targetting works
-        if (NPC.ai[0] == 10f || NPC.ai[0] == 13f)
-        {
-            float armRotation = 0;
-
-            if (targetIndex != -1)
-            {
-                NPC npc = Main.npc[targetIndex];
-                if (npc != null && npc.active)
-                {
-                    armRotation = NPC.DirectionTo(npc.Center).ToRotation();
-                    //Main.NewText(npc.type);
-                }
-                sb.Draw(Arm.Value, armPosition, armRect, NPC.GetAlpha(drawColor), armRotation, armOrigin, NPC.scale, effects, 0);
-                sb.Draw(ArmGlow.Value, armPosition, armRect, NPC.GetAlpha(Color.White), armRotation, armOrigin, NPC.scale, effects, 0);
-            }
-        }
-        */
+        sb.Draw(texture, position, rectangle, drawColor, NPC.rotation, origin, NPC.scale, SpriteEffects.None, 0);
+        sb.Draw(Glow.Value, position, rectangle, NPC.GetAlpha(Color.White), NPC.rotation, origin, NPC.scale, SpriteEffects.None, 0);
 
         return false;
     }
@@ -641,15 +587,14 @@ public class Abominationn : ModNPC
         Vector2 position = currentFrame switch
         {
             0 => new(4, 2),
-            1 or 2 => new(2, 0), // im falling!
+            1 => new(2, 0), // im falling!
             // walking
-            3 or 4 or 5 => new(4, -2),
-            6 or 7 or 8 or 9 => new(2, 0),
-            10 => new(2, -2),
-            11 or 12 => new(-2, -2),
-            13 => new(0, 0),
-            14 or 15 => new(2, 0),
-            //
+            2 => new(2, 4),
+            3 or 4 or 5 or 6 => new(1, 4),
+            7 => new(2, 4),
+            8 => new(2, 2),
+            9 or 10 or 11 => new(4, 2),
+            12 or 13 or 14 or 15 => new(4, 4),
             16 or 17 => new(4, 2),
             18 => new(4, -2), // im sitting!
 
@@ -660,6 +605,7 @@ public class Abominationn : ModNPC
             21 or 22 or 23 or 24 => new(4, 2),
             _ => new(4, 2),
         };
+        position.X += 1;
         position.X *= NPC.direction;
         return position;
     }

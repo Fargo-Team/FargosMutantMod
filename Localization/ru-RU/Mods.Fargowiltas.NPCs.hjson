@@ -51,10 +51,10 @@ Abominationn: {
 		// HateNPC_Mechanic: "{NPCName} keeps saying that her teleporters would make my life easier. Some people will never get it, huh?"
 		// HateNPC_GoblinTinkerer: I despise {NPCName}! All of my shop’s earnings have gone towards his services, and he never gets me what I need. He even broke my Styx Gazer once!
 		LikeNPC_Princess: В целом, {NPCName} неплоха.
-		// Princess_LikesNPC: People say Abominationn is mean, but I think it’s really inspiring how much he cares about his siblings!
+		// set to LikesNPC in 1.4.5
+		Princess_LovesNPC: "{NPCName} рассказывает замечательные истории о своих сражениях!"
 		// Cyborg_LikesNPC: The entity “Abominationn” has proved a valuable customer. Conclusion: Anyone with a cannon arm is cool.
 		// Angler_DislikesNPC: I really don’t get that pumpkin guy’s deal! He does all my quests, but he’s so scary and rude about it!
-		Princess_LovesNPC: "{NPCName} рассказывает замечательные истории о своих сражениях!"
 	}
 
 	Chat: {
@@ -447,9 +447,9 @@ Mutant: {
 		LikeNPC_Clothier: "{NPCName} когда-то обладал силами, похожими на мои, это впечатляет. А ещё он дал мне шоколадный апельсин!"
 		DislikeNPC_Fargowiltas/LumberJack: Ч-ч-что? Почему {NPCName} здесь?! Всё хорошо, Мутант, просто не смотри ему в глаз, и он тебя не напугает…
 		DislikeNPC_Dryad: Я думал, что {NPCName} и я сможем найти общий язык, но она просто закидывает меня порошками. Грубо с её стороны.
-		// Princess_LikesNPC: "{NPCName} has some amazing items, they're great for meeting new friends!"
-		// Clothier_LovesNPC: That Mutant has the markings of someone who's faced hell and came back stronger for it. They're a kindred spirit in that way.
+		// set to LikesNPC in 1.4.5
 		Princess_LovesNPC: "{NPCName} держит в карманах много предметов, которые очень помогают заводить новых друзей!"
+		// Clothier_LovesNPC: That Mutant has the markings of someone who's faced hell and came back stronger for it. They're a kindred spirit in that way.
 	}
 
 	Chat: {
@@ -581,9 +581,9 @@ Squirrel: {
 		DislikeNPC: *злой писк о {NPCName}*
 		HateNPC: *очень злой писк о {NPCName}*
 		LikeNPC_Princess: *счастливый писк о {NPCName}*
-		// Princess_LikesNPC: I just can’t get over how CUTE {NPCName} is!
-		// BestiaryGirl_LikesNPC: Can I keep {NPCName} the Squirrel? Like, forever and ever, please?
+		// set to LikesNPC in 1.4.5
 		Princess_LovesNPC: "{NPCName} такой милый!"
+		// BestiaryGirl_LikesNPC: Can I keep {NPCName} the Squirrel? Like, forever and ever, please?
 	}
 
 	Chat: {

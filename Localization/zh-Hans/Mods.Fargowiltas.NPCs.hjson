@@ -51,10 +51,10 @@ Abominationn: {
 		// HateNPC_Mechanic: "{NPCName} keeps saying that her teleporters would make my life easier. Some people will never get it, huh?"
 		// HateNPC_GoblinTinkerer: I despise {NPCName}! All of my shop’s earnings have gone towards his services, and he never gets me what I need. He even broke my Styx Gazer once!
 		LikeNPC_Princess: "{NPCName}看起来真棒。"
-		// Princess_LikesNPC: People say Abominationn is mean, but I think it’s really inspiring how much he cares about his siblings!
+		// set to LikesNPC in 1.4.5
+		Princess_LovesNPC: "{NPCName}正在讲述他精彩的冒险故事！"
 		// Cyborg_LikesNPC: The entity “Abominationn” has proved a valuable customer. Conclusion: Anyone with a cannon arm is cool.
 		// Angler_DislikesNPC: I really don’t get that pumpkin guy’s deal! He does all my quests, but he’s so scary and rude about it!
-		Princess_LovesNPC: "{NPCName}正在讲述他精彩的冒险故事！"
 	}
 
 	Chat: {
@@ -447,9 +447,9 @@ Mutant: {
 		// LikeNPC_Clothier: "{NPCName} handled powers akin to mine, it’s impressive. And he gave me a chocolate orange!"
 		// DislikeNPC_Fargowiltas/LumberJack: W-why is {NPCName} here!? It's okay, Mutant, just don't look him in the eyes and he can't scare you…
 		// DislikeNPC_Dryad: I thought I’d get along better with {NPCName}, but she just keeps trying to powder me. Very rude.
-		// Princess_LikesNPC: "{NPCName} has some amazing items, they're great for meeting new friends!"
-		// Clothier_LovesNPC: That Mutant has the markings of someone who's faced hell and came back stronger for it. They're a kindred spirit in that way.
+		// set to LikesNPC in 1.4.5
 		Princess_LovesNPC: "{NPCName}有一些很奇特的东西，他很适合当朋友！"
+		// Clothier_LovesNPC: That Mutant has the markings of someone who's faced hell and came back stronger for it. They're a kindred spirit in that way.
 	}
 
 	Chat: {
@@ -581,9 +581,9 @@ Squirrel: {
 		DislikeNPC: *对{NPCName}愤怒的吱吱声*
 		HateNPC: *对{NPCName}非常愤怒的吱吱声*
 		LikeNPC_Princess: *对{NPCName}快乐的吱吱声*
-		// Princess_LikesNPC: I just can’t get over how CUTE {NPCName} is!
-		// BestiaryGirl_LikesNPC: Can I keep {NPCName} the Squirrel? Like, forever and ever, please?
+		// set to LikesNPC in 1.4.5
 		Princess_LovesNPC: "{NPCName}真的真的真的好可爱！！"
+		// BestiaryGirl_LikesNPC: Can I keep {NPCName} the Squirrel? Like, forever and ever, please?
 	}
 
 	Chat: {

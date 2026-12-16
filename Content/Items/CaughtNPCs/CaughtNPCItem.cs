@@ -69,10 +69,13 @@ public class CaughtNPCItem : ModItem
             texture = NPCLoader.GetNPC(AssociatedNpcId).Texture;
             if (AssociatedNpcId == ModContent.NPCType<Mutant>())
                 texture = "Fargowiltas/Content/NPCs/MutantNPC/CaughtMutantItem";
+            if (AssociatedNpcId == ModContent.NPCType<Abominationn>())
+                texture = "Fargowiltas/Content/NPCs/AbominationnNPC/CaughtAbominationnItem";
             if (AssociatedNpcId == ModContent.NPCType<Deviantt>())
                 texture = "Fargowiltas/Content/NPCs/DevianttNPC/CaughtDevianttItem";
             if (AssociatedNpcId == ModContent.NPCType<Squirrel>())
                 texture = "Fargowiltas/Content/NPCs/SquirrelNPC/CaughtSquirrelItem";
+
         }
 
         return texture;

@@ -51,7 +51,10 @@ Abominationn: {
 		HateNPC_Mechanic: "{NPCName} keeps saying that her teleporters would make my life easier. Some people will never get it, huh?"
 		HateNPC_GoblinTinkerer: I despise {NPCName}! All of my shop’s earnings have gone towards his services, and he never gets me what I need. He even broke my Styx Gazer once!
 		LikeNPC_Princess: I like {NPCName}.
-		Princess_LovesNPC: I like {NPCName}.
+		// set to LikesNPC in 1.4.5
+		Princess_LovesNPC: People say Abominationn is mean, but I think it’s really inspiring how much he cares about his siblings!
+		Cyborg_LikesNPC: The entity “Abominationn” has proved a valuable customer. Conclusion: Anyone with a cannon arm is cool.
+		Angler_DislikesNPC: I really don’t get that pumpkin guy’s deal! He does all my quests, but he’s so scary and rude about it!
 	}
 
 	Chat: {
@@ -442,9 +445,11 @@ Mutant: {
 		LikeNPC_Princess: "{NPCName} is so kind! Just a moment ago, she offered to smooth out the wrinkles of my brain!"
 		LikeNPC_Cyborg: "{NPCName} understands two things most people don’t. One is the struggles of upkeeping mechanical parts. The second is that it’s cool to be blue."
 		LikeNPC_Clothier: "{NPCName} handled powers akin to mine, it’s impressive. And he gave me a chocolate orange!"
-		Princess_LovesNPC: "{NPCName} has some amazing items, they're great for meeting new friends!"
 		DislikeNPC_Fargowiltas/LumberJack: W-why is {NPCName} here!? It's okay, Mutant, just don't look him in the eyes and he can't scare you…
 		DislikeNPC_Dryad: I thought I’d get along better with {NPCName}, but she just keeps trying to powder me. Very rude.
+		// set to LikesNPC in 1.4.5
+		Princess_LovesNPC: "{NPCName} has some amazing items, they're great for meeting new friends!"
+		Clothier_LovesNPC: That Mutant has the markings of someone who's faced hell and came back stronger for it. They're a kindred spirit in that way.
 	}
 
 	Chat: {
@@ -500,10 +505,6 @@ Mutant: {
 		Abominationn2: Have you ever read “Dictionary”? I usually can’t get into Abom’s book recommendations, but this one really has me hooked.
 		Deviantt1: You’ve met my sister, right? Do you know if she ever beat that…Eridan fellow? Whatever his name was.
 		Deviantt2: What? Devi’s shop is too expensive? Come on, she has to fund those shows of hers somehow. And hat food is expensive.
-		// Undirect Mutant dialogue. (unused currently)
-		
-		PrincessMutant: Mutant keeps telling me all about these really cool battles, they’re so strong!
-		ClothierMutant: That Mutant has the markings of someone who's faced hell and came back stronger for it. They're a kindred spirit in that way.
 		// Normal
 		Generic1: I’ve been thinking… how come I stand out on this planet when there’s creatures like “Bunnies” roaming around?
 		Generic2: The stronger you get, the more stuff I give you. Makes sense, right?
@@ -561,7 +562,8 @@ Squirrel: {
 	NPCName5: Truffle
 	NPCName6: Furgo
 	NPCName7: Squeaks
-	Bestiary: This dapper critter sells strange gadgets and artifacts. Won't divulge how it gets them, mostly because it can't speak.
+	Bestiary: This dapper critter is the CEO and founder of Squirreltech, having helped squirrel civilization advance dramatically.
+	BestiarySoulsEnabled: Recognisable by his iconic hat, this squirrel singlehandedly created Squirreltech. Though it may look shoddy, it’s convenience cannot be understated, especially after recent advancements thanks to a mysterious benefactor.
 
 	TownNPCMood: {
 		Content: *content squeak*
@@ -579,7 +581,9 @@ Squirrel: {
 		DislikeNPC: *angry squeak about {NPCName}*
 		HateNPC: *very angry squeak about {NPCName}*
 		LikeNPC_Princess: *happy squeak about {NPCName}*
-		Princess_LovesNPC: "{NPCName} is really adorable!"
+		// set to LikesNPC in 1.4.5
+		Princess_LovesNPC: I just can’t get over how CUTE {NPCName} is!
+		BestiaryGirl_LikesNPC: Can I keep {NPCName} the Squirrel? Like, forever and ever, please?
 	}
 
 	Chat: {

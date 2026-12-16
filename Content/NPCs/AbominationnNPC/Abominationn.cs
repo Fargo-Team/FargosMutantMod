@@ -95,6 +95,10 @@ public class Abominationn : ModNPC
         //NPC.Happiness.SetNPCAffection(NPCID.Mechanic, AffectionLevel.Hate);
         NPC.Happiness.SetNPCAffection(NPCID.GoblinTinkerer, AffectionLevel.Hate);
 
+        //NPCHappiness.Get(NPCID.Princess).SetNPCAffection(NPCType<Abominationn>(), AffectionLevel.Like);
+        //NPCHappiness.Get(NPCID.Cyborg).SetNPCAffection(NPCType<Abominationn>(), AffectionLevel.Like);
+        //NPCHappiness.Get(NPCID.Angler).SetNPCAffection(NPCType<Abominationn>(), AffectionLevel.Dislike);
+
         NPC.AddDebuffImmunities(new List<int>()
         {
              BuffID.Suffocation

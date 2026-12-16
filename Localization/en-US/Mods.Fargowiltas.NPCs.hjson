@@ -14,67 +14,150 @@ Abominationn: {
 	NPCName11: Bardo
 	NPCName12: Betson
 	*/
-	Bestiary: Can control the weather and stop invasions, but he's lazy and his weapons are fused to his hands. Good thing he doesn't need to eat and doors magically open when he approaches.
+	Bestiary: The second strongest of the siblings, having gained the power to control the weather and events, something he will make sure you’re aware of. He’s obsessed with proving his superiority through various challenges, despite the fact no one looks down on him.
+	BestiarySoulsEnabled: Being the second strongest of the siblings, very few combatants match him in power, yet he remains leagues behind Mutant’s strength. He tends to fight off Eridanus, but decided to let Deviantt handle it this time.
 
 	TownNPCMood: {
-		Content: I am content.
-		NoHome: Give me a home and I'll lower my prices.
+		Content: Eh, this place is good enough.
+		NoHome: I can totally survive without a home, but this challenge run has gone on long enough.
 		LoveSpace: Not being crowded around is good.
-		FarFromHome: I'd fly back to my house, but I don't really feel like being watched.
-		DislikeCrowded: There's too many humans around, they keep poking at my face.
-		HateCrowded: Do you know how hard it is to carry a scythe and not cut anyone with this many people around?
+		FarFromHome: I could totally make it back home with no movement accessories, but it's such a hassle.
+		DislikeCrowded: Ugh, can you move these people somewhere they won’t bother me?
+		HateCrowded: I can’t stand how crowded this place is! Get me peace and quiet or I’ll bug net them myself!
+		LoveBiome: I like it up here, it reminds me of home.
+		LoveBiomePreEridanus: I wanna go home, I already no-hit every boss on your planet. When are you going to beat that space guy?
+		LoveBiomePostEridanus: I can see my ship from here! Good job on taking care of that space guy, it made my sister happy. I think I’ll hang out here for a while longer.
 		LikeBiome: I like {BiomeName}, the tides are relaxing and I've been learning to fish recently.
-		LoveBiome: I love Space, it's nostalgic and completely silent.
-		DislikeBiome: Too many weak enemies live in {BiomeName}.
-		HateBiome: I dislike {BiomeName} a lot.
-		LikeNPC: "{NPCName} is my sister... she's a bit loud, but she's okay."
-		LoveNPC: "{NPCName} is my brother... I've fought more bosses than him, but he's strong."
-		DislikeNPC: I do not like {NPCName}.
-		HateNPC: "{NPCName} ruins the glory of battle, I don't want her near me."
-		LikeNPC_Princess: "{NPCName} is okay."
-		Princess_LovesNPC: "{NPCName} tells great stories about his battles!"
+		DislikeBiome: All this cold is making it hard to keep my flame lit!
+		HateBiome: My flame is gonna go out with all this water around! It’ll be your damn fault, enjoy these prices!
+		LoveNPC: My sibling Mutant and I have fought many battles together. They might take it slow these days, but they still pack a punch like you wouldn’t believe.
+		LikeNPC: My sister Deviantt only joined the family relatively recently. She might seem weak, but I have high hopes that her potential may surpass even mine.
+		DislikeNPC: Why does everyone like {NPCName}? I’ve beaten way more events than her.
+		HateNPC: I despise {NPCName}! All of my shop’s earnings have gone towards his services, and he never gets me what I need. He even broke my Styx Gazer once!
+		// LikeNPC_Princess: "{NPCName} is okay."
+		// Princess_LovesNPC: "{NPCName} tells great stories about his battles!"
+		LoveNPC_Fargowiltas/Mutant: My sibling Mutant and I have fought many battles together. They might take it slow these days, but they still pack a punch like you wouldn’t believe. One day, I’ll beat them in one of our duels!
+		LoveNPC_Fargowiltas/Deviantt: My sister Deviantt only joined the family relatively recently. She might seem weak, but I have high hopes that her potential may surpass even mine. You best treat her nice.
+		LikeNPC_Cyborg: "{NPCName} is useful, he supplies me with a bunch of rockets I can shoot at people."
+		LikeNPC_SantaClaus: Santa! Now there’s a man who understands the power of holidays! Shame he wastes his potential on gifts, though.
+		LikeNPC_Pirate: "{NPCName} understands how to lead an invasion, he makes for a good challenge."
+		LikeNPC_Bartender: Just as I thought this world was getting boring, {NPCName} shows up and brings hell with him! He’s the Old One that commands the army, right?
+		LikeNPC_Steampunker: "{NPCName} is cool. She knows about cars, and gave me some pointers for how to upgrade my arm."
+		LikeNPC_SurlySlime: I feel kinship towards Surly Slime. Blood moon fishing AND a cute stylish hat? ...Don’t you dare tell my siblings.
+		DislikeNPC_PartyGirl: "{NPCName} kept insisting that parties are a real event, and even had me participate in one. She made me take my hat off, and there weren’t even any enemies."
+		DislikeNPC_Princess: Why does everyone like {NPCName}? I’ve beaten way more events than her.
+		DislikeNPC_Angler: I’ve lost count of how many quests I’ve done for {NPCName}, I wish he would just give me what I need without the hassle!
+		HateNPC_Nurse: That {NPCName} goes against everything I stand for. She ruins any good challenge! I better not see you go near her.
+		HateNPC_Mechanic: "{NPCName} keeps saying that her teleporters would make my life easier. Some people will never get it, huh?"
+		HateNPC_GoblinTinkerer: I despise {NPCName}! All of my shop’s earnings have gone towards his services, and he never gets me what I need. He even broke my Styx Gazer once!
+		LikeNPC_Princess: I like {NPCName}.
+		Princess_LovesNPC: I like {NPCName}.
 	}
 
 	Chat: {
+		// Armors
+		NekomiArmor: You don’t wear that armor well.
+		EridanusArmor: Oh yeah, Eridanus. I beat him too. What, you didn’t know? Maybe start paying attention.
+		StyxArmor: Did you need to rub it in?
+		EternalArmor: I have an armor like that too. Mutant gave it to me because, unlike some people, I have a family who loves me. Not so proud now, huh?
 		// Special
-		Defeat: ...don't you dare tell anyone about this. It was all luck and I wasn't even really trying.
-		MutantShimmer: He turned himself into a squirrel. Funniest stuff I've ever seen.
-		StyxArmor: What nostalgic armor you're wearing. I was upset earlier, but you're worthy of my old set... and you put up a good fight. You wanna rematch later?
-		Graveyard: Do all these graves lying around really belong to you?
-		Mechanic: Can you please ask {0} to stop touching my laser arm? Please.
-		// Normal
-		Formattable1: Where'd I get my scythe from? {0}
-		Formatter1PHM: Ask me later.
-		Formatter1HM: You'll figure it out.
-		Normal1: I CAN SLAY ANYTHING! NOTHING CAN BEAT M- *cough* *cough* ...can I have a lozenge? My throat is sore...
-		Normal2: I have defeated EVERYTHING in this land! What's a beast-cherry? Oh, that... I never kept count.
-		Normal3: Have you ever had a weapon grafted to your arm? It's not very handy.
-		Normal4: Who's Coo-thoo-loo? No idea who you're talking about.
-		Normal5: You wish you could dress like me? Ha! Actually... yea, you can.
-		Normal6: You ever read the ancient classics? I love all the fighting in them.
-		Normal7: I sure wish I was a boss.
-		Normal8: Have you ever read The King in Yellow? I loved it when [REDACTED]... I meant when [DATA EXPUNGED]... Fine, forget it.
-		Normal9: Like my wings? Thanks, the thing I got them from didn't like it much.
-		Normal10: Heroism has no place in this world, instead let's just play ping pong.
-		Normal11: Why are you looking at me like that? Your fashion sense isn't going to be winning you any awards either.
-		Normal12: No, you can't have my hat.
-		Normal13: Embrace suffering... ...what do you mean that's already taken?
-		Normal14: Why did they call it "House of Leaves" if you can't even exit? Are they stupid?
-		Normal15: Is it really a crime if everyone else does it? Unrelated - tonight's movie night!
-		Normal16: Inflicting suffering upon others is cool and all, but have you ever caught a 6 pound bass?
-		Normal17: Irony is the best kind of humor, isn't that ironic?
-		Normal18: I like Cat... What do you mean who's Cat?
-		Normal19: Check the wiki if you need anything, some higher beings are slowly getting it up to par.
-		Normal20: I've heard tales of a legendary Diver... Anyway what was that about a giant jellyfish?
-		Normal21: Overloaded events...? Yeah, they're pretty cool.
-		Normal22: It's not like I don't enjoy your company, but can you buy something?
+		Defeat: You’re welcome for my pity.
+		DefeatNohit: Wow, seriously? Just raise the damn difficulty already.
+		EternityDefeat: I’m going easy on you. You’ll fold when I really get serious.
+		EternityNohit: ...Look, my equipment was malfunctioning.
+		MasochistDefeat: ...Well, you still got hit {0} times, so who really won here?
+		MasochistNohit: …$!@# you.
+		// world changes
+		DownedDevi: You fought my sister? That better have been her idea.
+		DownedWOF: Your planet has gotten a lot more interesting ever since you beat the flesh thing.
+		DownedML: Heard you killed Cthulhu. I don’t know who started that rumor, that was a totally different guy you beat.
+		DownedEridanus: You beat the cosmos guy, huh? Took you long enough.
+		DownedAbom: You know, you only beat me because I was doing a challenge during our fight. ...No, you can’t know what kind.
+		DownedMutant: What? You beat my older sibling? ...Tryhard.
+		EternityMode: What, trying to embrace eternity? Yeah, I’ll believe it when I see it.
+		MasochistMode: You look like the kind to appreciate a good challenge.
+		// events
+		FrostMoon: Do you even know how many points you’re losing out on by talking to me right now?
+		BloodMoon: Oh, there’s a blood moon? I didn’t notice. Barely even counts as an event.
+		PumpkinMoon: Now this is my kind of weather.
+		FrostLegion: The frost legion is still around? I kinda forgot they existed.
+		GoblinArmy: Goblins are invading? I call dibs on killing the reforges guy.
+		OOA: Hell are you talking to me for? I’m not gonna help to protect that crystal.
+		PirateInvasion: You wouldn’t pirate a car.
+		Pillars: Heads up, you’re probably going to die to an ancient eldritch horror after this.
+		Martian: My spaceship is way cooler than any of these martian ones.
+		Party: You’re here to crash the party, right? Just leave it to me.
+		PartyWithoutPartyGirl: Can you really call this an event? Nothing’s even trying to kill me! Except boredom, I guess.
+		Graveyard: Do all these graves lying around belong to you? What a loser.
+		Generic1: Still throwing yourself into danger until you brute force it, I see...
+		Generic2: You’re lucky I’m on your side.
+		Generic3: You ever read the ancient classics? I love all the fighting in them.
+		Generic4: Have you ever read The King in Yellow? I loved it when [REDACTED]... I meant when [DATA EXPUNGED]... Fine, forget it.
+		Generic5: Nietzsche wrote about this.
+		Generic6: No, you can't have my hat.
+		Generic7: No, you can’t have my Shadow Mantle.
+		Generic8: Inflicting suffering upon others is cool and all, but have you ever caught a big nautilus?
+		Generic9: Stick around long enough and you’ll find out...holidays are full of surprises.
+		Generic10: I hate the extra letter thing, but I guess it does push me to become stronger.
+		Generic11: You don’t need defense if you don’t get hit.
+		Generic12: You interrupted my reading.
+		Generic13: You wanna know the hardest challenge of all? Society.
+		Generic14: You know, you actually need a very high IQ to understand the Goblin Army.
+		Generic15: Where I come from, it’s actually a sign of immense disrespect to talk to someone without buying their summons.
+		Generic16: Go away, you’re messing up my low% social interaction challenge.
+		Generic17: I bet I can hold more items than you
+		NoDeaths: You haven’t died yet. I’m right here if you wanna change that.
+		YesDeaths: You’ve died {0} times, and I’m alive, I’m pretty sure that makes me better than you.
+		PostAbomDeaths: You’ve died {0} times, and I didn’t die when you beat me, I’m pretty sure that still makes me better than you.
+		// npcs
+		Mutant1: My sibling always tells me that I can’t get stronger through gear alone. They just don’t get it…
+		Mutant2: Some people say that my sibling is hard to look at. I’ve started to just make their eyeballs explode when they say that.
+		Deviantt1: My sister keeps yapping my ear off about how beautiful romance is. I really don’t get the hype.
+		Deviantt2: One good part of being in this planet, lots of gear and weird freaks for my sister to find.
+		Golfer: Golf is a fake sport with no skill that I would never normally endorse, but I’m gonna need you to get me one of those golf carts, alright?
+		Matthew: Why are you wearing my sister’s item? What’s it called again, Hatthew?
 		// Cancel Event
-		Canceled: Hocus pocus, the event is over.
-		CancelCD: I'm not feeling it right now, come back in {0} seconds.
-		NoEvent: I don't think there's an event right now.
-		PillarFail: I'm not getting rid of those pillars, that's for you to do.
-		PillarFail2: Hocus pocus, the event is over. Those pillars are staying though.
-		PillarFailCD: I'm not feeling it right now, come back in {0} seconds. Still not getting rid of those pillars, by the way.
+		Canceled1: Hocus pocus, the event is over.
+		Canceled2: Alright, pack it up.
+		Canceled3: Yeah, I was getting pretty sick of that.
+		Canceled4: Coward.
+		Canceled5: Alakazam. No more event for you.
+		Canceled6: What, you done already?
+		Canceled7: C'mon, seriously? Live a little.
+		Canceled8: Sure, whatever. No more of that.
+		Canceled9: "'Kay, done."
+		Canceled10: Wow, can't believe you're already giving up.
+		Canceled11: I'll cancel the event, but I still get to call you lame for it.
+		Canceled12: What, too hard for you?
+		Canceled13: I should really be charging for this. I mean, it's super easy, but still.
+		Canceled14: Guess we aren't doing that anymore.
+		// No event
+		NoEvent1: What are you asking me to cancel? Your life?
+		NoEvent2: Look around, buddy.
+		NoEvent3: Well, I guess technically I did.
+		NoEvent4: Hey, dingus, there's no event.
+		NoEvent5: How about you come back when something's actually happening?
+		NoEvent6: Quit wasting my time.
+		// Pillar fail
+		PillarFail1: I'm not getting rid of those pillars, that's for you to do.
+		PillarFail2: I mean, I obviously could get rid of the pillars, but I don't really feel like it.
+		PillarFail3: Nah, go fix your own problems.
+		PillarFail4: Hey, you brought this upon yourself.
+		PillarFail5: What, the pillars? Not happening.
+		PillarCancel1: Hocus pocus, the event is over. Those pillars are staying though.
+		PillarCancel2: Alright, pack it up. Not the pillars, those are staying.
+		PillarCancel3: Yeah, I was getting pretty sick of that. I wanna keep the pillars, though.
+		PillarCancel4: Coward. At least go deal with the pillars yourself.
+		PillarCancel5: Alakazam. No more event for you. Plenty more pillars for you, though.
+		PillarCancel6: What, you done already? Not with those pillars, you aren't.
+		PillarCancel7: C'mon, seriously? Live a little. And while you're at it, get rid of those pillars yourself.
+		PillarCancel8: Sure, whatever. No more of that. More of the pillars, though, I'm keeping those.
+		PillarCancel9: "'Kay, done. The pillars are staying, though."
+		PillarCancel10: Wow, can't believe you're already giving up. Too bad I'm not letting you do the same with these pillars.
+		PillarCancel11: I'll cancel the event, but I still get to call you lame for it. Maybe you'll stop being lame if you do the pillars. I'll leave them up for you. You're welcome.
+		PillarCancel12: What, too hard for you? Hopefully you can at least take the pillars, because those are staying.
+		PillarCancel13: I should really be charging for this. I mean, it's super easy, but still. You can't pay for the pillars, though, I'm not getting rid of them.
+		PillarCancel14: Guess we aren't doing that anymore. I'm keeping the pillars, though.
 	}
 
 	WoTGDialogue: {

@@ -34,17 +34,6 @@ public class Mutant : ModNPC
 
     internal bool spawned;
     public static int defeatQuoteState = 0;
-
-    public enum DefeatQuote
-    {
-        None,
-        Defeat,
-        DefeatNohit,
-        Eternity,
-        EternityNohit,
-        MasochistDefeat,
-        MasochistNohit
-    }
     private int defeatQuoteTimer = 900;
 
     public override ITownNPCProfile TownNPCProfile() => new MutantProfile();

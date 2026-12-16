@@ -16,10 +16,12 @@ using Terraria;
 using Terraria.Audio;
 using Terraria.GameContent;
 using Terraria.GameContent.Bestiary;
+using Terraria.GameContent.Events;
 using Terraria.GameContent.Personalities;
 using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
+using Terraria.Utilities;
 using static Fargowiltas.Fargowiltas;
 using static Terraria.ModLoader.ModContent;
 
@@ -28,8 +30,10 @@ namespace Fargowiltas.Content.NPCs.AbominationnNPC;
 [AutoloadHead]
 public class Abominationn : ModNPC
 {
-    private bool canSayDefeatQuote = true;
-    private bool canSayMutantShimmerQuote = false;
+    public static int defeatQuoteState = 0;
+
+    public static int bossHitCount = 0;
+
     private int defeatQuoteTimer = 900;
 
     private static int ShimmerHeadIndex;
@@ -70,19 +74,26 @@ public class Abominationn : ModNPC
         NPCID.Sets.NPCBestiaryDrawOffset.Add(Type, drawModifiers);
 
         NPC.Happiness.SetBiomeAffection<SkyBiome>(AffectionLevel.Love);
-        NPC.Happiness.SetBiomeAffection<OceanBiome>(AffectionLevel.Dislike);
+        NPC.Happiness.SetBiomeAffection<SnowBiome>(AffectionLevel.Dislike);
+        NPC.Happiness.SetBiomeAffection<OceanBiome>(AffectionLevel.Hate);
 
         NPC.Happiness.SetNPCAffection<Mutant>(AffectionLevel.Love);
-        NPC.Happiness.SetNPCAffection<Deviantt>(AffectionLevel.Love);
+
+        NPC.Happiness.SetNPCAffection<Deviantt>(AffectionLevel.Like); // set to love in 1.4.5
+        /*
         NPC.Happiness.SetNPCAffection(NPCID.Pirate, AffectionLevel.Like);
         NPC.Happiness.SetNPCAffection(NPCID.Steampunker, AffectionLevel.Like);
         NPC.Happiness.SetNPCAffection(NPCID.Cyborg, AffectionLevel.Like);
         NPC.Happiness.SetNPCAffection(NPCID.DD2Bartender, AffectionLevel.Like);
         NPC.Happiness.SetNPCAffection(NPCID.SantaClaus, AffectionLevel.Like);
+        */
         NPC.Happiness.SetNPCAffection(NPCID.Princess, AffectionLevel.Dislike);
-        NPC.Happiness.SetNPCAffection(NPCID.Angler, AffectionLevel.Dislike);
-        NPC.Happiness.SetNPCAffection(NPCID.Nurse, AffectionLevel.Hate);
-        NPC.Happiness.SetNPCAffection(NPCID.Mechanic, AffectionLevel.Hate);
+        //NPC.Happiness.SetNPCAffection(NPCID.PartyGirl, AffectionLevel.Dislike);
+        //NPC.Happiness.SetNPCAffection(NPCID.Angler, AffectionLevel.Dislike);
+
+        //NPC.Happiness.SetNPCAffection(NPCID.Nurse, AffectionLevel.Hate);
+        //NPC.Happiness.SetNPCAffection(NPCID.Mechanic, AffectionLevel.Hate);
+        NPC.Happiness.SetNPCAffection(NPCID.GoblinTinkerer, AffectionLevel.Hate);
 
         NPC.AddDebuffImmunities(new List<int>()
         {
@@ -109,7 +120,7 @@ public class Abominationn : ModNPC
     {
         bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[] {
             BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Sky,
-            new FlavorTextBestiaryInfoElement("Mods.Fargowiltas.NPCs.Abominationn.Bestiary")
+            new FlavorTextBestiaryInfoElement(Fargowiltas.SoulsMod != null ? "Mods.Fargowiltas.NPCs.Abominationn.BestiarySoulsEnabled" : "Mods.Fargowiltas.NPCs.Abominationn.Bestiary")
         });
     }
 
@@ -156,15 +167,7 @@ public class Abominationn : ModNPC
         if (defeatQuoteTimer > 0)
             defeatQuoteTimer--;
         else
-            canSayDefeatQuote = false;
-        int mutant = NPC.FindFirstNPC(NPCType<Mutant>());
-        if (mutant != -1)
-        {
-            if (!Main.npc[mutant].IsShimmerVariant)
-            {
-                canSayMutantShimmerQuote = true;
-            }
-        }
+            defeatQuoteState = (int)DefeatQuote.None;
 
         bool shouldBrandish = NPC.DistanceSQ(Main.LocalPlayer.Center) / 10 <= 2500;
         if (shouldBrandish)
@@ -207,46 +210,137 @@ public class Abominationn : ModNPC
     public override string GetChat()
     {
         Mod souls = Fargowiltas.SoulsMod;
-        if (NPC.homeless && canSayDefeatQuote && (bool?)souls?.Call("DownedAbom") == true)
+        WeightedRandom<string> dialogue = new();
+        if (NPC.homeless && defeatQuoteState != (int)DefeatQuote.None && souls != null && (bool)souls.Call("DownedAbom"))
         {
-            canSayDefeatQuote = false;
-            return AbomChat("Defeat");
+            switch ((DefeatQuote)defeatQuoteState)
+            {
+                case DefeatQuote.Defeat: dialogue.Add(AbomChat("Defeat"), 100000); break;
+                case DefeatQuote.DefeatNohit: dialogue.Add(AbomChat("DefeatNohit"), 100000); break;
+                case DefeatQuote.Eternity: dialogue.Add(AbomChat("EternityDefeat"), 100000); break;
+                case DefeatQuote.EternityNohit: dialogue.Add(AbomChat("EternityNohit"), 100000); break;
+                case DefeatQuote.MasochistDefeat: dialogue.Add(AbomChat("MasochistDefeat", bossHitCount), 100000); break;
+                case DefeatQuote.MasochistNohit: dialogue.Add(AbomChat("MasochistNohit"), 100000); break;
+            }
+            defeatQuoteState = (int)DefeatQuote.None;
+            bossHitCount = 0;
         }
 
-        int mutant = NPC.FindFirstNPC(NPCType<Mutant>());
-        if (mutant != -1)
-        {
-            if (Main.npc[mutant].IsShimmerVariant)
-            {
-                if (canSayMutantShimmerQuote)
-                {
-                    canSayMutantShimmerQuote = false;
-                    return AbomChat("MutantShimmer");
-                }
+        foreach (var value in Language.FindAll(Lang.CreateDialogFilter("Mods.Fargowiltas.NPCs.Abominationn.Chat.Generic")).Select(item => item.Value).ToList())
+            dialogue.Add(value);
 
+        if (Main.hardMode)
+            dialogue.Add(AbomChat("DownedWOF"), 1.5f);   
+
+        if (NPC.downedMoonlord)
+            dialogue.Add(AbomChat("DownedML"), 2.5f);
+
+        if (souls != null)
+            SoulsModDialogues(dialogue, souls);
+
+        if (Main.LocalPlayer.ZoneGraveyard)
+            dialogue.Add(AbomChat("Graveyard"));
+
+        if (Main.bloodMoon)
+            dialogue.Add(AbomChat("BloodMoon"));
+
+        if (Main.snowMoon)
+            dialogue.Add(AbomChat("FrostMoon"));
+
+        if (Main.pumpkinMoon)
+            dialogue.Add(AbomChat("PumpkinMoon"));
+
+        if (DD2Event.Ongoing)
+            dialogue.Add(AbomChat("OOA"));
+
+        switch (Main.invasionType)
+        {
+            case InvasionID.GoblinArmy: dialogue.Add(AbomChat("GoblinArmy")); break;
+            case InvasionID.PirateInvasion: dialogue.Add(AbomChat("PirateInvasion")); break;
+            case InvasionID.MartianMadness: dialogue.Add(AbomChat("Martian")); break;
+            case InvasionID.SnowLegion: dialogue.Add(AbomChat("FrostLegion")); break;
+        }
+
+        int partyGirl = NPC.FindFirstNPC(NPCID.PartyGirl);
+        if (BirthdayParty.PartyIsUp)
+        {
+            if (partyGirl >= 0)
+                dialogue.Add(AbomChat("Party"));
+            else
+                dialogue.Add(AbomChat("PartyWithoutPartyGirl"));
+        }
+
+        if (Main.LocalPlayer.numberOfDeathsPVE == 0)
+        {
+            dialogue.Add(AbomChat("NoDeaths"));
+        }
+        else
+        {   
+            if (souls == null)
+                dialogue.Add(AbomChat("YesDeaths", Main.LocalPlayer.numberOfDeathsPVE));
+            else
+            {
+                if ((bool)souls.Call("DownedAbom"))
+                {
+                    dialogue.Add(AbomChat("PostAbomDeaths", Main.LocalPlayer.numberOfDeathsPVE));
+                }
+                else
+                    dialogue.Add(AbomChat("YesDeaths", Main.LocalPlayer.numberOfDeathsPVE));
             }
         }
 
-        if (souls != null && Main.rand.NextBool(3) && (bool)souls.Call("StyxArmor"))
+        int matthewEquipID = EquipLoader.GetEquipSlot(Mod, "MatthewVanity", EquipType.Head);
+        if (Main.LocalPlayer.head == matthewEquipID || Main.LocalPlayer.armor[10].headSlot == matthewEquipID)
+            dialogue.Add(AbomChat("Matthew"), 3.75f);
+
+        int golfer = NPC.FindFirstNPC(NPCID.Golfer);
+        if (golfer != -1)
+            dialogue.Add(AbomChat("Golfer"));
+
+        int mutant = NPC.FindFirstNPC(ModContent.NPCType<Mutant>());
+        if (mutant != 0)
         {
-            return AbomChat("StyxArmor");
+            dialogue.Add(AbomChat("Mutant1"));
+            dialogue.Add(AbomChat("Mutant2"));
+        }
+        int devi = NPC.FindFirstNPC(NPCType<Deviantt>());
+        if (devi >= 0)
+        {
+            dialogue.Add(AbomChat("Deviantt1"));
+            dialogue.Add(AbomChat("Deviantt2"));
         }
 
-        List<string> dialogue = Language.FindAll(Lang.CreateDialogFilter("Mods.Fargowiltas.NPCs.Abominationn.Chat.Normal")).Select(item => item.Value).ToList();
-        dialogue.Add(AbomChat("Formattable1", !Main.hardMode ? AbomChat("Formatter1PHM") : AbomChat("Formatter1HM")));
+        return dialogue;
+    }
 
-        if (Main.LocalPlayer.ZoneGraveyard)
-        {
-            dialogue.Add(AbomChat("Graveyard"));
-        }
+    public static void SoulsModDialogues(WeightedRandom<string> dialogue, Mod souls)
+    {
+        if (FargoWorld.EternityMode && !FargoWorld.MasochistMode)
+            dialogue.Add(AbomChat("EternityMode"));
 
-        int mechanic = NPC.FindFirstNPC(NPCID.Mechanic);
-        if (mechanic != -1)
-        {
-            dialogue.Add(AbomChat("Mechanic", Main.npc[mechanic].GivenName));
-        }
+        if (FargoWorld.EternityMode && FargoWorld.MasochistMode)
+            dialogue.Add(AbomChat("MasochistMode"));
 
-        return Main.rand.Next(dialogue);
+        if ((bool)souls.Call("DownedMutant"))
+            dialogue.Add(AbomChat("DownedMutant"), 4f);
+        else if ((bool)souls.Call("DownedAbom"))
+            dialogue.Add(AbomChat("DownedAbom"), 4f);
+        else if ((bool)souls.Call("DownedEri"))
+            dialogue.Add(AbomChat("DownedEridanus"), 4f);
+        else if ((bool)souls.Call("DownedDevi"))
+            dialogue.Add(AbomChat("DownedDevi"), 4f);
+
+        if ((bool)souls.Call("NekomiArmor"))
+            dialogue.Add(AbomChat("NekomiArmor"), 2.75f);
+
+        if ((bool)souls.Call("StyxArmor"))
+            dialogue.Add(AbomChat("StyxArmor"), 2.75f);
+
+        if ((bool)souls.Call("EridanusArmor"))
+            dialogue.Add(AbomChat("EridanusArmor"), 2.75f);
+
+        if ((bool)souls.Call("MutantArmor"))
+            dialogue.Add(AbomChat("EternalArmor"), 2.75f);
     }
 
     public override void SetChatButtons(ref string button, ref string button2)
@@ -277,11 +371,17 @@ public class Abominationn : ModNPC
 
                 if (didClearSomething)
                 {
-                    Main.npcChatText = AbomChat("PillarFail2");
+                    WeightedRandom<string> pillarFail2 = new();
+                    foreach (var value in Language.FindAll(Lang.CreateDialogFilter("Mods.Fargowiltas.NPCs.Abominationn.Chat.PillarCancel")).Select(item => item.Value).ToList())
+                        pillarFail2.Add(value);
+                    Main.npcChatText = pillarFail2;
                 }
                 else
                 {
-                    Main.npcChatText = canClear ? AbomChat("PillarFail") : AbomChat("PillarFailCD", FargoWorld.AbomClearCD / 60);
+                    WeightedRandom<string> pillarFail = new();
+                    foreach (var value in Language.FindAll(Lang.CreateDialogFilter("Mods.Fargowiltas.NPCs.Abominationn.Chat.PillarFail")).Select(item => item.Value).ToList())
+                        pillarFail.Add(value);
+                    Main.npcChatText = pillarFail;
                 }
             }
 
@@ -295,12 +395,18 @@ public class Abominationn : ModNPC
                     netMessage.Send();
                 }
 
-                Main.npcChatText = didClearSomething ? AbomChat("Canceled") : AbomChat("CancelCD", FargoWorld.AbomClearCD / 60);
+                WeightedRandom<string> eventClear = new();
+                foreach (var value in Language.FindAll(Lang.CreateDialogFilter("Mods.Fargowiltas.NPCs.Abominationn.Chat.Canceled")).Select(item => item.Value).ToList())
+                    eventClear.Add(value);
+                Main.npcChatText = eventClear;
             }
 
             else
             {
-                Main.npcChatText = AbomChat("NoEvent");
+                WeightedRandom<string> noEvent = new();
+                foreach (var value in Language.FindAll(Lang.CreateDialogFilter("Mods.Fargowiltas.NPCs.Abominationn.Chat.NoEvent")).Select(item => item.Value).ToList())
+                    noEvent.Add(value);
+                Main.npcChatText = noEvent;
             }
         }
     }

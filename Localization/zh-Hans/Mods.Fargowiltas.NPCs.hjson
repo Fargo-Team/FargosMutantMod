@@ -14,162 +14,162 @@ Abominationn: {
 	NPCName11: Bardo
 	NPCName12: Betson
 	*/
-	// Bestiary: The second strongest of the siblings, having gained the power to control the weather and events, something he will make sure you're aware of. He's obsessed with proving his superiority through various challenges, despite the fact no one looks down on him.
-	// BestiarySoulsEnabled: Being the second strongest of the siblings, very few combatants match him in power, yet he remains leagues behind Mutant's strength. He tends to fight off Eridanus, but decided to let Deviantt handle it this time.
+	Bestiary: 在三兄妹中实力排行第二，拥有操控天气与事件的力量，而且他一定会让你清楚这一点。他痴迷于通过各种挑战证明自己的优越，尽管其实根本没人看不起他。
+	BestiarySoulsEnabled: 作为三兄妹中实力第二强的一位，能与他匹敌的战士寥寥无几，但与突变体的实力相比仍相去甚远。他平时会去对付厄里达诺斯，不过这次决定把对方交给戴薇安处理。
 
 	TownNPCMood: {
-		// Content: Eh, this place is good enough.
-		// NoHome: I can totally survive without a home, but this challenge run has gone on long enough.
+		Content: 嗯，这地方还算凑合。
+		NoHome: 就算没有家我完全也能活下去，不过这场挑战之旅已经够久了。
 		LoveSpace: 不用挤在一起针不戳。
-		// FarFromHome: I could totally make it back home with no movement accessories, but it's such a hassle.
-		// DislikeCrowded: Ugh, can you move these people somewhere they won't bother me?
-		// HateCrowded: I can't stand how crowded this place is! Get me peace and quiet or I'll bug net them myself!
-		// LoveBiome: I like it up here, it reminds me of home.
-		// LoveBiomePreEridanus: I wanna go home, I already no-hit every boss on your planet. When are you going to beat that space guy?
-		// LoveBiomePostEridanus: I can see my ship from here! Good job on taking care of that space guy, it made my sister happy. I think I'll hang out here for a while longer.
+		FarFromHome: 就算没有移动饰品我也完全能自己回家，但实在太麻烦了。
+		DislikeCrowded: 呃，你能把这些人都挪到不会来烦我的地方去吗？
+		HateCrowded: 我受不了这地方挤成这样！让我清静清静，不然我就亲自拿捕虫网把他们抓走！
+		LoveBiome: 我喜欢待在这上面，让我想起家。
+		LoveBiomePreEridanus: 我想回家，你们星球上的每个Boss我都已经无伤打过了。你什么时候才去收拾那个太空家伙？
+		LoveBiomePostEridanus: 我从这里都能看见我的飞船了！干得不错，把那个太空家伙料理掉了，我妹妹很开心。我想我还会在这里多待一阵子。
 		LikeBiome: 我喜欢{BiomeName}，潮汐很舒缓，我最近还在学钓鱼呢。
-		// DislikeBiome: All this cold is making it hard to keep my flame lit!
-		// HateBiome: My flame is gonna go out with all this water around! It'll be your damn fault, enjoy these prices!
-		// LoveNPC: My sibling Mutant and I have fought many battles together. They might take it slow these days, but they still pack a punch like you wouldn't believe.
-		// LikeNPC: My sister Deviantt only joined the family relatively recently. She might seem weak, but I have high hopes that her potential may surpass even mine.
-		// DislikeNPC: Why does everyone like {NPCName}? I've beaten way more events than her.
-		// HateNPC: I despise {NPCName}! All of my shop's earnings have gone towards his services, and he never gets me what I need. He even broke my Styx Gazer once!
+		DislikeBiome: 这鬼地方这么冷，快要把我的火苗吹灭了！
+		HateBiome: 周围这么多水，我的火都要熄了！全怪你，好好享受这些价格吧！
+		LoveNPC: 我和我的兄弟姐妹突变体一起打过无数场仗。他们最近也许慢下来了，但打起架来仍旧猛得让你不敢相信。
+		LikeNPC: 我妹妹戴薇安加入这个家不算久。她看起来也许很弱，但我对她寄予厚望，她的潜力甚至可能超过我。
+		DislikeNPC: "为什么大家都喜欢{NPCName}？我打赢过的事件可比她多多了。"
+		HateNPC: "我讨厌{NPCName}！我商店赚的钱全花在他的服务上了，可我想要的东西他从来没弄到过。他甚至还弄坏过一次我的冥河凝视者！"
 		// LikeNPC_Princess: "{NPCName} is okay."
 		// Princess_LovesNPC: "{NPCName} tells great stories about his battles!"
-		// LoveNPC_Fargowiltas/Mutant: My sibling Mutant and I have fought many battles together. They might take it slow these days, but they still pack a punch like you wouldn't believe. One day, I'll beat them in one of our duels!
-		// LoveNPC_Fargowiltas/Deviantt: My sister Deviantt only joined the family relatively recently. She might seem weak, but I have high hopes that her potential may surpass even mine. You best treat her nice.
-		// LikeNPC_Cyborg: "{NPCName} is useful, he supplies me with a bunch of rockets I can shoot at people."
-		// LikeNPC_SantaClaus: Santa! Now there's a man who understands the power of holidays! Shame he wastes his potential on gifts, though.
-		// LikeNPC_Pirate: "{NPCName} understands how to lead an invasion, he makes for a good challenge."
-		// LikeNPC_Bartender: Just as I thought this world was getting boring, {NPCName} shows up and brings hell with him! He's the Old One that commands the army, right?
-		// LikeNPC_Steampunker: "{NPCName} is cool. She knows about cars, and gave me some pointers for how to upgrade my arm."
-		// LikeNPC_SurlySlime: I feel kinship towards Surly Slime. Blood moon fishing AND a cute stylish hat? ...Don't you dare tell my siblings.
-		// DislikeNPC_PartyGirl: "{NPCName} kept insisting that parties are a real event, and even had me participate in one. She made me take my hat off, and there weren't even any enemies."
-		// DislikeNPC_Princess: Why does everyone like {NPCName}? I've beaten way more events than her.
-		// DislikeNPC_Angler: I've lost count of how many quests I've done for {NPCName}, I wish he would just give me what I need without the hassle!
-		// HateNPC_Nurse: That {NPCName} goes against everything I stand for. She ruins any good challenge! I better not see you go near her.
-		// HateNPC_Mechanic: "{NPCName} keeps saying that her teleporters would make my life easier. Some people will never get it, huh?"
-		// HateNPC_GoblinTinkerer: I despise {NPCName}! All of my shop's earnings have gone towards his services, and he never gets me what I need. He even broke my Styx Gazer once!
-		// LikeNPC_Princess: I like {NPCName}.
+		LoveNPC_Fargowiltas/Mutant: 我和我的兄弟姐妹突变体一起打过无数场仗。他们最近也许慢下来了，但打起架来仍旧猛得让你不敢相信。总有一天，我会在他们的决斗里赢过他们！
+		LoveNPC_Fargowiltas/Deviantt: 我妹妹戴薇安加入这个家不算久。她看起来也许很弱，但我对她寄予厚望，她的潜力甚至可能超过我。你最好对她好一点。
+		LikeNPC_Cyborg: "{NPCName}很有用，他给我供应了一堆火箭，我可以拿来轰人。"
+		LikeNPC_SantaClaus: 圣诞老人！这才是个懂得节日力量的人！可惜他把潜力都浪费在送礼物上了。
+		LikeNPC_Pirate: "{NPCName}懂得如何领导一场入侵，跟他对阵会是不错的挑战。"
+		LikeNPC_Bartender: "我正觉得这个世界越来越无聊，{NPCName}就带着地狱出现了！他就是统领那支军队的旧日之主，对吧？"
+		LikeNPC_Steampunker: "{NPCName}挺酷的。她懂机械，还指点过我怎么升级我的手臂。"
+		LikeNPC_SurlySlime: 我对暴躁史莱姆有种亲切感。血月钓鱼，还戴着一顶可爱又时髦的帽子？……你敢告诉我兄弟姐妹试试。
+		DislikeNPC_PartyGirl: "{NPCName}一直坚称派对也算正经事件，甚至还拉我去参加了一场。她逼我摘了帽子，结果连个敌人都没有。"
+		DislikeNPC_Princess: "为什么大家都喜欢{NPCName}？我打赢过的事件可比她多多了。"
+		DislikeNPC_Angler: "我都数不清替{NPCName}做了多少个任务了，真希望他能直接把我要的东西给我，省得这么折腾！"
+		HateNPC_Nurse: "那个{NPCName}和我的一切理念都背道而驰。她会毁掉任何一场精彩的挑战！你最好别让我看见你靠近她。"
+		HateNPC_Mechanic: "{NPCName}老是说她的传送器能让我的生活更轻松。有些人就是永远说不通，是吧？"
+		HateNPC_GoblinTinkerer: "我讨厌{NPCName}！我商店赚的钱全花在他的服务上了，可我想要的东西他从来没弄到过。他甚至还弄坏过一次我的冥河凝视者！"
+		LikeNPC_Princess: "我喜欢{NPCName}。"
 		// set to LikesNPC in 1.4.5
-		// Princess_LovesNPC: People say Abominationn is mean, but I think it's really inspiring how much he cares about his siblings!
-		// Cyborg_LikesNPC: The entity “Abominationn” has proved a valuable customer. Conclusion: Anyone with a cannon arm is cool.
-		// Angler_DislikesNPC: I really don't get that pumpkin guy's deal! He does all my quests, but he's so scary and rude about it!
+		Princess_LovesNPC: 大家都说憎恶很刻薄，但我觉得他这么在乎自己的兄弟姐妹，真的很鼓舞人心！
+		Cyborg_LikesNPC: 实体“憎恶”已被证实是位宝贵的顾客。结论：任何装着加农炮手臂的人都很酷。
+		Angler_DislikesNPC: 我实在搞不懂那个南瓜头家伙是怎么回事！我所有的任务他都帮我做了，可他做起来又吓人又没礼貌！
 	}
 
 	Chat: {
 		// Armors
-		// NekomiArmor: You don't wear that armor well.
-		// EridanusArmor: Oh yeah, Eridanus. I beat him too. What, you didn't know? Maybe start paying attention.
-		// StyxArmor: Did you need to rub it in?
-		// EternalArmor: I have an armor like that too. Mutant gave it to me because, unlike some people, I have a family who loves me. Not so proud now, huh?
+		NekomiArmor: 你那身盔甲穿得可不怎么样。
+		EridanusArmor: 哦对，厄里达诺斯。我也打赢过他。怎么，你不知道？也许你该多留意一下。
+		StyxArmor: 有必要这样戳我痛处吗？
+		EternalArmor: 我也有过那样一套盔甲。是突变体给我的，因为不像某些人，我有爱我的家人。现在没这么得意了吧？
 		// Special
-		// Defeat: You're welcome for my pity.
-		// DefeatNohit: Wow, seriously? Just raise the damn difficulty already.
-		// EternityDefeat: I'm going easy on you. You'll fold when I really get serious.
-		// EternityNohit: ...Look, my equipment was malfunctioning.
-		// MasochistDefeat: ...Well, you still got hit {0} times, so who really won here?
-		// MasochistNohit: …$!@# you.
+		Defeat: 不用谢我的怜悯。
+		DefeatNohit: 哇，认真的？赶紧把那该死的难度调高吧。
+		EternityDefeat: 我已经手下留情了。等我认真起来，你会直接趴下的。
+		EternityNohit: ……行吧，我的装备出了点故障。
+		MasochistDefeat: "……好吧，你毕竟还是被打中了{0}次，所以到底是谁赢了？"
+		MasochistNohit: ……去你$!@#的。
 		// world changes
-		// DownedDevi: You fought my sister? That better have been her idea.
-		// DownedWOF: Your planet has gotten a lot more interesting ever since you beat the flesh thing.
-		// DownedML: Heard you killed Cthulhu. I don't know who started that rumor, that was a totally different guy you beat.
-		// DownedEridanus: You beat the cosmos guy, huh? Took you long enough.
-		// DownedAbom: You know, you only beat me because I was doing a challenge during our fight. ...No, you can't know what kind.
-		// DownedMutant: What? You beat my older sibling? ...Tryhard.
-		// EternityMode: What, trying to embrace eternity? Yeah, I'll believe it when I see it.
-		// MasochistMode: You look like the kind to appreciate a good challenge.
+		DownedDevi: 你跟我妹妹打过了？那最好是她自己的主意。
+		DownedWOF: 自从你打败那个血肉玩意儿之后，你们星球变得有趣多了。
+		DownedML: 听说你杀了克苏鲁。我不知道是谁传的谣言，你打败的明明是完全不同的家伙。
+		DownedEridanus: 你打败了那个宇宙家伙，是吗？花了你不少时间呢。
+		DownedAbom: 你知道吗，你赢我只是因为我们打的时候我在给自己加难度。……不行，不能让你知道是哪一种。
+		DownedMutant: 什么？你打赢了我的兄弟姐妹？……卷王。
+		EternityMode: 怎么，想拥抱永恒？行啊，等我亲眼看到再说。
+		MasochistMode: 你看起来像是那种会享受精彩挑战的人。
 		// events
-		// FrostMoon: Do you even know how many points you're losing out on by talking to me right now?
-		// BloodMoon: Oh, there's a blood moon? I didn't notice. Barely even counts as an event.
-		// PumpkinMoon: Now this is my kind of weather.
-		// FrostLegion: The frost legion is still around? I kinda forgot they existed.
-		// GoblinArmy: Goblins are invading? I call dibs on killing the reforges guy.
-		// OOA: Hell are you talking to me for? I'm not gonna help to protect that crystal.
-		// PirateInvasion: You wouldn't pirate a car.
-		// Pillars: Heads up, you're probably going to die to an ancient eldritch horror after this.
-		// Martian: My spaceship is way cooler than any of these martian ones.
-		// Party: You're here to crash the party, right? Just leave it to me.
-		// PartyWithoutPartyGirl: Can you really call this an event? Nothing's even trying to kill me! Except boredom, I guess.
-		// Graveyard: Do all these graves lying around belong to you? What a loser.
-		// Generic1: Still throwing yourself into danger until you brute force it, I see...
-		// Generic2: You're lucky I'm on your side.
-		// Generic3: You ever read the ancient classics? I love all the fighting in them.
-		// Generic4: Have you ever read The King in Yellow? I loved it when [REDACTED]... I meant when [DATA EXPUNGED]... Fine, forget it.
-		// Generic5: Nietzsche wrote about this.
-		// Generic6: No, you can't have my hat.
-		// Generic7: No, you can't have my Shadow Mantle.
-		// Generic8: Inflicting suffering upon others is cool and all, but have you ever caught a big nautilus?
-		// Generic9: Stick around long enough and you'll find out...holidays are full of surprises.
-		// Generic10: I hate the extra letter thing, but I guess it does push me to become stronger.
-		// Generic11: You don't need defense if you don't get hit.
-		// Generic12: You interrupted my reading.
-		// Generic13: You wanna know the hardest challenge of all? Society.
-		// Generic14: You know, you actually need a very high IQ to understand the Goblin Army.
-		// Generic15: Where I come from, it's actually a sign of immense disrespect to talk to someone without buying their summons.
-		// Generic16: Go away, you're messing up my low% social interaction challenge.
-		// Generic17: I bet I can hold more items than you.
-		// NoDeaths: You haven't died yet. I'm right here if you wanna change that.
-		// YesDeaths: You've died {0} times, and I'm alive, I'm pretty sure that makes me better than you.
-		// PostAbomDeaths: You've died {0} times, and I didn't die when you beat me, I'm pretty sure that still makes me better than you.
+		FrostMoon: 你知道现在跟我说话会让你损失多少分数吗？
+		BloodMoon: 哦，有血月？我没注意。勉强才算个事件吧。
+		PumpkinMoon: 这才是我喜欢的天气。
+		FrostLegion: 霜月军团还在啊？我都快忘了他们存在了。
+		GoblinArmy: 哥布林入侵了？那个做重铸的哥布林的人头归我了。
+		OOA: 你找我说话干什么？我才不会帮你去守那颗水晶。
+		PirateInvasion: 你总不会去偷一辆车吧。
+		Pillars: 提醒你一下，这之后你大概会死在某个远古邪神手里。
+		Martian: 我的飞船可比这些火星人的酷多了。
+		Party: 你是来砸场子的，对吧？交给我吧。
+		PartyWithoutPartyGirl: 这也算事件？连个想杀我的东西都没有！大概只有无聊吧。
+		Graveyard: 周围这些墓碑都是你的？真是个菜鸟。
+		Generic1: 我还在想你会一直把自己往危险里扔，直到靠蛮力硬闯过去呢……
+		Generic2: 算你走运，我站你这边。
+		Generic3: 你读过那些古代经典吗？我喜欢里面所有的战斗。
+		Generic4: "你读过《黄衣之王》吗？我最喜欢[已屏蔽]的那段……我是说[数据删除]的那段……算了，当我没说。"
+		Generic5: 尼采写过这个。
+		Generic6: 不，你不能拿走我的帽子。
+		Generic7: 不，你不能拿走我的暗影披风。
+		Generic8: 给别人制造痛苦是很酷，不过你钓到过大鹦鹉螺吗？
+		Generic9: 待久一点你就会发现……节日充满了惊喜。
+		Generic10: 我讨厌多出来的那个字母，不过我想它确实激励我变得更强。
+		Generic11: 只要不被打中，就不需要防御。
+		Generic12: 你打断我看书了。
+		Generic13: 你想知道最难的挑战是什么吗？是社会。
+		Generic14: 你知道吗，要理解哥布林军队，其实需要非常高的智商。
+		Generic15: 在我来的地方，不买对方召唤物就跟他搭话，可是极度无礼的行为。
+		Generic16: 走开，你打乱了我的低社交互动挑战。
+		Generic17: 我打赌我能拿的东西比你多。
+		NoDeaths: 你还没死过呢。如果你想改变这一点，我就在这儿。
+		YesDeaths: "你已经死了{0}次，而我还活着，我很确定这说明我比你强。"
+		PostAbomDeaths: "你已经死了{0}次，而你打败我时我可没死，我很确定这仍然说明我比你强。"
 		// npcs
-		// Mutant1: My sibling always tells me that I can't get stronger through gear alone. They just don't get it…
-		// Mutant2: Some people say that my sibling is hard to look at. I've started to just make their eyeballs explode when they say that.
-		// Deviantt1: My sister keeps yapping my ear off about how beautiful romance is. I really don't get the hype.
-		// Deviantt2: One good part of being in this planet, lots of gear and weird freaks for my sister to find.
-		// Golfer: Golf is a fake sport with no skill that I would never normally endorse, but I'm gonna need you to get me one of those golf carts, alright?
-		// Matthew: Why are you wearing my sister's item? What's it called again, Hatthew?
+		Mutant1: 我的兄弟姐妹老说我光靠装备是变不强的。他们就是不懂……
+		Mutant2: 有些人说我的兄弟姐妹看着就让人难受。现在他们这么说的时候，我就让他们的眼球炸掉。
+		Deviantt1: 我妹妹老是在我耳边喋喋不休地说爱情有多美好。我实在不懂有什么好激动的。
+		Deviantt2: 来到这个星球还有一点好处：有好多装备和怪胎可以让我妹妹去找。
+		Golfer: 高尔夫是一项毫无技巧的假运动，平时我绝不会推荐，不过我需要你给我弄一辆那种高尔夫球车，行吗？
+		Matthew: 你为什么戴着我妹妹的物品？它叫什么来着，帽修？
 		// Cancel Event
-		// Canceled1: Hocus pocus, the event is over.
-		// Canceled2: Alright, pack it up.
-		// Canceled3: Yeah, I was getting pretty sick of that.
-		// Canceled4: Coward.
-		// Canceled5: Alakazam. No more event for you.
-		// Canceled6: What, you done already?
-		// Canceled7: C'mon, seriously? Live a little.
-		// Canceled8: Sure, whatever. No more of that.
-		// Canceled9: "'Kay, done."
-		// Canceled10: Wow, can't believe you're already giving up.
-		// Canceled11: I'll cancel the event, but I still get to call you lame for it.
-		// Canceled12: What, too hard for you?
-		// Canceled13: I should really be charging for this. I mean, it's super easy, but still.
-		// Canceled14: Guess we aren't doing that anymore.
+		Canceled1: 阿布拉卡达布拉，事件结束了。
+		Canceled2: 好了，收工。
+		Canceled3: 是啊，我也快受够那个了。
+		Canceled4: 胆小鬼。
+		Canceled5: 阿啦卡赞。没事件给你玩了。
+		Canceled6: 怎么，你已经打完了？
+		Canceled7: 拜托，认真的？活得精彩点。
+		Canceled8: 行吧，随便。别再来了。
+		Canceled9: “行，完事了。”
+		Canceled10: 哇，真不敢相信你这么快就放弃了。
+		Canceled11: 我会取消事件，但我还是可以叫你菜鸟。
+		Canceled12: 怎么，对你来说太难了？
+		Canceled13: 我真该收你钱的。我是说，这超级简单，但还是要收。
+		Canceled14: 看来我们不再继续那个了。
 		// No event
-		// NoEvent1: What are you asking me to cancel? Your life?
-		// NoEvent2: Look around, buddy.
-		// NoEvent3: Well, I guess technically I did.
-		// NoEvent4: Hey, dingus, there's no event.
-		// NoEvent5: How about you come back when something's actually happening?
-		// NoEvent6: Quit wasting my time.
+		NoEvent1: 你要我取消什么？你的命吗？
+		NoEvent2: 看看周围吧，老兄。
+		NoEvent3: 好吧，严格来说我确实那么做过。
+		NoEvent4: 喂，笨蛋，现在没有事件。
+		NoEvent5: 等真有事发生的时候再来找我怎么样？
+		NoEvent6: 别浪费我时间。
 		// Pillar fail
-		// PillarFail1: I'm not getting rid of those pillars, that's for you to do.
-		// PillarFail2: I mean, I obviously could get rid of the pillars, but I don't really feel like it.
-		// PillarFail3: Nah, go fix your own problems.
-		// PillarFail4: Hey, you brought this upon yourself.
-		// PillarFail5: What, the pillars? Not happening.
-		// PillarCancel1: Hocus pocus, the event is over. Those pillars are staying though.
-		// PillarCancel2: Alright, pack it up. Not the pillars, those are staying.
-		// PillarCancel3: Yeah, I was getting pretty sick of that. I wanna keep the pillars, though.
-		// PillarCancel4: Coward. At least go deal with the pillars yourself.
-		// PillarCancel5: Alakazam. No more event for you. Plenty more pillars for you, though.
-		// PillarCancel6: What, you done already? Not with those pillars, you aren't.
-		// PillarCancel7: C'mon, seriously? Live a little. And while you're at it, get rid of those pillars yourself.
-		// PillarCancel8: Sure, whatever. No more of that. More of the pillars, though, I'm keeping those.
-		// PillarCancel9: "'Kay, done. The pillars are staying, though."
-		// PillarCancel10: Wow, can't believe you're already giving up. Too bad I'm not letting you do the same with these pillars.
-		// PillarCancel11: I'll cancel the event, but I still get to call you lame for it. Maybe you'll stop being lame if you do the pillars. I'll leave them up for you. You're welcome.
-		// PillarCancel12: What, too hard for you? Hopefully you can at least take the pillars, because those are staying.
-		// PillarCancel13: I should really be charging for this. I mean, it's super easy, but still. You can't pay for the pillars, though, I'm not getting rid of them.
-		// PillarCancel14: Guess we aren't doing that anymore. I'm keeping the pillars, though.
+		PillarFail1: 我不会帮你清掉那些天界柱，那是你该做的事。
+		PillarFail2: 我是说，我当然能清掉天界柱，只是我实在懒得动。
+		PillarFail3: 不，自己去解决你的问题。
+		PillarFail4: 嘿，这是你自找的。
+		PillarFail5: 怎么，天界柱？想都别想。
+		PillarCancel1: 阿布拉卡达布拉，事件结束了。不过那些天界柱会留下来。
+		PillarCancel2: 好了，收工。天界柱不算，它们会留下。
+		PillarCancel3: 是啊，我也快受够那个了。不过天界柱我想留着。
+		PillarCancel4: 胆小鬼。至少自己去把天界柱处理掉吧。
+		PillarCancel5: 阿啦卡赞。没事件给你玩了。不过天界柱倒是还有很多留给你。
+		PillarCancel6: 怎么，你已经打完了？那些天界柱可还没完呢。
+		PillarCancel7: 拜托，认真的？活得精彩点。顺便自己去把那些天界柱清掉吧。
+		PillarCancel8: 行吧，随便。别再来了。不过天界柱会更多，那些我要留着。
+		PillarCancel9: “行，完事了。不过天界柱会留下。”
+		PillarCancel10: 哇，真不敢相信你这么快就放弃了。可惜我可不会让你对天界柱也这样一走了之。
+		PillarCancel11: 我会取消事件，但我还是可以叫你菜鸟。也许你把天界柱打了就不再菜了。我把它们留给你。不用谢。
+		PillarCancel12: 怎么，对你来说太难了？希望至少能搞定那些天界柱，因为它们会留下。
+		PillarCancel13: 我真该收你钱的。我是说，这超级简单，但还是要收。不过天界柱你付钱也没用，我不会清掉它们。
+		PillarCancel14: 看来我们不再继续那个了。不过天界柱我会留着。
 	}
 
 	WoTGDialogue: {
-		// RiftEclipse1: The sun and moon change all the time. Blood moons, eclipses, even a god-damn PUMPKIN. Is THIS really where you cross the line?!
-		// RiftEclipse2: If I'm gonna be honest with you... this is kind of freaking me out. At least the other two are taking it well.
-		// RiftEclipse3: Talk about life imitating art, guess that poem I wrote about impending doom came true...
-		// RiftEclipse4: Still up for that ping pong game?
-		// RiftEclipse5: Yeeeaaahh sorry, can't cancel that one. You'll find out a way how, right?
-		// Solyn: Solyn gave me one of her cinnamon rolls the other day. It was sickeningly sweet... Please don't tell her I said that.
+		RiftEclipse1: 太阳和月亮一直都在变。血月、日食，甚至还有个该死的南瓜。你偏偏在这种事上才觉得过分？！
+		RiftEclipse2: 说实话……这有点吓到我了。至少另外两个家伙还挺淡定。
+		RiftEclipse3: 说什么人生模仿艺术，看来我写的那首关于末日降临的诗成真了……
+		RiftEclipse4: 还想打那场乒乓吗？
+		RiftEclipse5: 是——啊，抱歉，那个我可取消不了。你会想办法解决的，对吧？
+		Solyn: 索琳前几天给了我一个她做的肉桂卷。甜得要命……请别告诉她我这么说。
 	}
 
 	Census.SpawnCondition: 击败过哥布林入侵。
@@ -193,31 +193,31 @@ Deviantt: {
 	NPCName12: Shion
 	NPCName13: Tewi
 	*/
-	// Bestiary: The youngest and weakest of the siblings provides monster-luring items and a helping hand. This upbeat and energetic creature likes money almost as much as she likes violence. She has a symbiotic relationship with her living hat, Matthew, though it has a habit of running off.
-	// BestiarySoulsEnabled: Being the weakest of the siblings, she still has a long way to go. She landed on the world of Terraria after getting her family's spaceship stolen by Eridanus. Help her beat that guy up and retrieve her home!
+	Bestiary: 三兄妹中最年轻、也最弱的一位，会提供引怪物品并伸出援手。这个活泼又精力充沛的生物对金钱的喜爱几乎不亚于她对暴力的喜爱。她与自己的活帽子马修是共生关系，不过那顶帽子总爱到处乱跑。
+	BestiarySoulsEnabled: 作为三兄妹中最弱的一位，她还有很长的路要走。厄里达诺斯抢走了她家的飞船，她因此迫降在泰拉瑞亚世界。帮她狠狠教训那个家伙，夺回她的家吧！
 
 	TownNPCMood: {
-		// Content: Well, I'm alive!
+		Content: 唔，我还活着！
 		NoHome: 请问你有空的房间吗？任何房间？即使是监狱也没问题！
 		LoveSpace: 和平与宁静意味着我可以尽情享受！
-		// FarFromHome: Being in a travelling troupe sounds fun, but maybe warn me first?
-		// DislikeCrowded: Having a couple neighbors is one thing, but what's a girl gotta do to get some peace and quiet around here?
-		// HateCrowded: Has your planet not discovered personal space yet? I can't have my crew of freaks live like this...
+		FarFromHome: 待在巡回剧团里听起来挺有趣的，不过能不能先提醒我一声？
+		DislikeCrowded: 有一两个邻居是一回事，可这姑娘想图个清静到底有多难？
+		HateCrowded: 你们星球还没发明私人空间这种东西吗？我可不能让我的怪胎剧团住在这种地方……
 		LikeBiome: 哈哈哈，关于{BiomeName}的一些东西只是出于某种原因让我无法控制地笑了起来！
 		LoveBiome: 天上的星星太美了，我很喜欢看它们划过天空！
 		DislikeBiome: 我们能去比这儿暖和的地方吗？
-		// HateBiome: The jungle is full of bugs weird enough to creep me out but not weird enough to keep as pets, constantly making noise and just plain smelly. Why do you hate me?
-		// LikeNPC: Abominationn is my big brother, isn't he just the coolest? Sure, he's not quite as strong as Mutant, but he's still super impressive!
-		// LoveNPC: Mutant is my eldest sibling! They're always trying to get me to be stronger, and I've really been feeling the effects. Maybe you should listen too!
-		// DislikeNPC: All of {NPCName}'s spells are bland and uninspired, and his sense of style is totally unoriginal. He's a total disgrace to the name of whimsy and magic.
-		// HateNPC: Oh, man, I'm gonna lose my mind if I spend another minute listening to {NPCName} complaining! Can't he just go mute already?!
-		// LikeNPC_Princess: I'm not usually a fan of monarchies, but {NPCName} is a real patron of the arts. I can afford SEATING for my shows now!
+		HateBiome: 丛林里全是些怪得让我毛骨悚然、却又不够怪到能当宠物的虫子，还一直吵个不停，而且臭烘烘的。你为什么这么恨我？
+		LikeNPC: 憎恶是我大哥，他是不是超酷的？虽然他不如突变体那么强，但还是很厉害！
+		LoveNPC: 突变体是我的长兄！他们总是想让我变强，我也确实感受到效果了。也许你也该听听。
+		DislikeNPC: "{NPCName}的法术全都平淡又毫无创意，他的穿衣品味也完全老套。他简直丢尽了奇思妙想与魔法的名头。"
+		HateNPC: "天啊，再多听{NPCName}抱怨一分钟我就要疯了！他就不能直接闭嘴吗？！"
+		LikeNPC_Princess: "我一般不喜欢君主制，但{NPCName}是真正的艺术赞助人。现在我的演出终于租得起座位了！"
 		Princess_LovesNPC: "{NPCName}非常令人愉快，我们能在一起聊几个小时都不厌倦！"
 	}
 
 	Chat: {
 		// Special
-		// GiveGifts: To show you how good of a friend I am, here's some... free stuff. Advice is free too, but no more discounts after that!!
+		GiveGifts: 为了让你看看我是个多好的朋友，这些……免费送你。建议也免费，但之后可就没有折扣了！！
 		NTB: 这里是有趣的蜜蜂世界！
 		NTBHA: 哈
 		NTBHEE: 嘻
@@ -225,16 +225,16 @@ Deviantt: {
 		NTBHEH: 嘿
 		NTBHAH: 呀
 		EridanusArmor: 呜哇！别伤害我……等等，是你啊……不要这样吓我！还有，为什么那东西在跟着你？！
-		// NekomiArmor: Woah, cute hoodie! Where'd you learn to make it?
-		// Defeat: That was fun! We should up the ante next time!
+		NekomiArmor: 哇，可爱的连帽衫！你在哪儿学会做这个的？
+		Defeat: 真有意思！下次我们应该把赌注再提高一点！
 		Stinky: 哇，你闻起来像是变质了。你上次洗澡是什么时候？你身上太臭了。
 		LoveStruck: 你对我冒出太多爱心了！对不起，我们现在的亲密等级只有{0}！
-		// BloodMoon: Jeez, I'm glad I don't get those.
+		BloodMoon: 天哪，幸好我不会变成那样。
 		HM: 我突然有个想法。如果我把你放进绞肉机，绞碎到只剩下两个染料……我一定会发财！我不会那样做的，至少不会对你……我的意思是……不要多想。
-		// Mutant1: Isn't Mutant just so cool?! One day, I'm gonna be as strong as them, and I'll remember EXACTLY how much money you gave me.
+		Mutant1: 突变体是不是超酷的？！总有一天，我会变得和他们一样强，而且我会牢牢记着你给了我多少钱。
 		Mutant2: 总有一天，我会卖自己的召唤物！……开玩笑的。那是{0}的工作。
 		Lumber: 什么？你想和{0}打一架？……嗯，我建议你最好别去尝试。
-		// EternityMode: Embrace eternity! And while you're at it, embrace another purchase!
+		EternityMode: 拥抱永恒吧！顺便再拥抱一次购物吧！
 		// Normal
 		Formattable1: "{0}！我刚才看到了一些啮齿类动物！你没有被仓鼠感染吧？对吧！？"
 		Normal1: 呃……我不会趁你不注意往你身上扔爱情药水的啦，嗯……我是说，买点东西吧！
@@ -253,39 +253,39 @@ Deviantt: {
 		Normal12: 总有一天我会卖自己的召唤物！……开玩笑的。
 		Normal13: 嗯，我看得出来！你屠杀了很多东西……但是还不够！
 		Normal14: 你问我为什么要多出一个字母？只有我们中的最强者才被允许删除他们多出来的字母！
-		// StyxArmor: Woah, congrats! I'm sure my brother loves your outfit!
-		// EternalArmor: The power around you... It really is inspiring!
-		// DefeatNohit: You dodged me beautifully! You sure you don't want me to go harder?
-		// EternityDefeat: That was a good performance! Hope you enjoy my rewards!
-		// EternityNohit: What a beautiful show! I think you're ready for my true power!
-		// MasochistDefeat: That was so fun! Glad to be able to stretch my wings properly!
-		// MasochistNohit: Incredible! Incredible!!! I wish I could be stronger to match you!
-		// DownedDevi: Feel free to see me next time you want to put on a show. I might not even charge you!
-		// DownedWOF: I heard the ancient spirits of light and dark have been released. Do you think they wanna hang out?
-		// DownedEridanus: Thank you, thank you, THANK YOU for taking that jerkwad down a peg! I do still need to make money, but I promise I'd be offering you a discount on all wares and tickets if I didn't!
-		// DownedAbom: Man, I can't believe you beat my big brother before I did! Not that I'm mad or anything, that's actually really cool. Keep it up!
-		// DownedMutant: Hey, now that you're the strongest person around here, mind selling me your name and likeness? ...what? Am I writing a play about your journey? Oh, that's a way better idea!
-		// Hardmode: I don't know what that meaty Hell guy ever did to you, but killing it released a bunch of cool monsters for me to find, so thanks!
-		// MasochistMode1: Embrace eterni- hey, that doesn't work anymore! Guys, we need something new!
-		// MasochistMode2: The world may be dangerous, but I'm still not giving you a discount!
-		// Matthew: Thank you for taking good care of Matthew, I'll let you know when I need him for a performance!
-		// Abominationn1: My big bro keeps trying to get me to perform classic plays, but he just doesn't get my vision for them. Like, why wouldn't Romeo and Juliet just kill each other's families? It's so simple!
-		// Abominationn2: You know, it took months for me and Abom to decide who got to sell the weather event enemy summons.
-		// LumberJack1: What's that? You want to fight {0}? ...even I know better than to try.
-		// LumberJack2: "{0} gave me an apple the other day… it was fun watching it decompose over the course of four hours!"
-		// Clothier: "{0} may be boring and old, but he sure knows how to sew a mean costume."
-		// Generic1: If you ever come up with a morally grey get-rich-quick scheme, I'm all ears...
-		// Generic2: Can't talk, it's tech week!
-		// Generic3: No, I'm totally not throwing potions while you're not looking!
-		// Generic4: Did you know? The only real music genres are anime and videogame OSTs!
-		// Generic5: Don't you know? The only real music genres are death metal and artcore!
-		// Generic6: I'm morally bankrupt? No, the bank loves me!
-		// Generic7: The more rare things you kill, the more stuff I sell! Simple, right?
-		// Generic8: Rip and tear and buy from me for more things to rip and tear!
-		// Generic9: One day, I'll sell a summon for myself! ...Just kidding, that'd be Mutant's thing.
-		// Generic10: Me and my brother have an extra letter at the end of our names. Only my oldest sibling doesn't, since they're the strongest!
-		// Generic11: Have you met my hat?
-		// Generic12: Everything shall bow before the showmaster! ...after you make this purchase.
+		StyxArmor: 哇，恭喜！我敢说我兄弟肯定很喜欢你这身打扮！
+		EternalArmor: 你身上的那股力量……真是鼓舞人心！
+		DefeatNohit: 你躲得太漂亮了！你确定不想让我再认真一点吗？
+		EternityDefeat: 演得真棒！希望你喜欢我的奖励！
+		EternityNohit: 多么精彩的演出！我想你已经准备好面对我的真正力量了！
+		MasochistDefeat: 太好玩了！很高兴能痛痛快快地伸展翅膀！
+		MasochistNohit: 不可思议！太不可思议了！！！真希望我能更强一点，强到能与你匹敌！
+		DownedDevi: 下次想开演的时候尽管来找我。说不定我都不收你钱了！
+		DownedWOF: 我听说古老的光明与黑暗之魂已经被释放了。你觉得它们愿意出来玩吗？
+		DownedEridanus: 谢谢你，谢谢你，太谢谢你把那个讨厌鬼好好教训了一顿！我确实还得赚钱，不过要不是这样，我保证所有商品和门票都会给你打折！
+		DownedAbom: 天哪，真不敢相信你比我还先打败了我大哥！倒不是我生气了，这其实真的很酷。继续加油！
+		DownedMutant: 嘿，既然你现在是这儿最强的人，介意把你的名字和肖像卖给我吗？……什么？我是不是在写一出关于你旅程的戏剧？哦，那主意可好多了！
+		Hardmode: 我不知道地狱里那个肉乎乎的大家伙怎么得罪你了，不过你杀了它之后，放出了一堆很酷的怪物让我找，所以谢啦！
+		MasochistMode1: 拥抱永——嘿，这招现在不管用了！伙计们，我们得想点新词了！
+		MasochistMode2: 这个世界也许很危险，但我还是不会给你打折的！
+		Matthew: 谢谢你好好照顾马修，需要他演出的时候我会告诉你的！
+		Abominationn1: 我大哥老想让我演经典戏剧，可他根本不懂我的艺术构想。比如，罗密欧和朱丽叶为什么就不能干脆把对方全家都杀了呢？多简单啊！
+		Abominationn2: 你知道吗，我和阿憎花了好几个月才决定由谁来卖天气事件的敌怪召唤物。
+		LumberJack1: "什么？你想和{0}打？……连我都知道最好别去试。"
+		LumberJack2: "{0}前几天给了我一个苹果……看着它在四个小时里慢慢腐烂还挺好玩的！"
+		Clothier: "{0}也许又无聊又老，但他缝戏服的手艺真是一流。"
+		Generic1: 如果你哪天想出什么游走在道德边缘的暴富计划，我洗耳恭听……
+		Generic2: 没空聊，现在是技术周！
+		Generic3: 没有，我绝对没有趁你不注意时朝你扔药水！
+		Generic4: 你知道吗？真正正统的音乐类型只有动漫歌曲和游戏原声带！
+		Generic5: 你难道不知道？真正正统的音乐类型只有死亡金属和艺术核心！
+		Generic6: 我道德败坏？不，银行可喜欢我了！
+		Generic7: 你杀的稀有怪物越多，我卖的东西就越多！很简单，对吧？
+		Generic8: 撕碎、砍伐，再从我这儿买更多东西去撕碎、砍伐！
+		Generic9: 总有一天，我会卖我自己的召唤物！……开玩笑的，那是突变体的业务。
+		Generic10: 我和我哥哥的名字末尾都多一个字母。只有我的长兄没有，因为他们是最强的！
+		Generic11: 你见过我的帽子了吗？
+		Generic12: 万物都将在演出大师面前俯首称臣！……等你完成这笔购买之后。
 	}
 
 	HelpDialogue: {
@@ -330,13 +330,13 @@ Deviantt: {
 	}
 
 	WoTGDialogue: {
-		// RiftEclipse1: Who turned the sun off? Was that you? Can you teach me how to do it?
-		// RiftEclipse2: The world is ending? If this is just some trick to get me to lower my prices it won't work.
-		// RiftEclipse3: "[{0} hums to herself, unconcerned with her surroundings.]"
-		// RiftEclipse4: Y'know, I wonder how this will affect the trout population.
-		// RiftEclipseAlien: I think I read an unfiction project like this once. Where are the aliens? {0}
-		// RiftEclipseAlienExtension: WHAT DO YOU MEAN YOU ALREADY FOUGHT THEM??
-		// Solyn: That other magical girl? Oh, you mean the star one? What about her? You better not be spending any of my future gold coi- I Mean Your Hard Earned Money over there.
+		RiftEclipse1: 谁把太阳关掉了？是你吗？能教教我怎么做吗？
+		RiftEclipse2: 世界要毁灭了？如果这是想骗我降价的把戏，那可没用。
+		RiftEclipse3: "[{0}自顾自地哼着歌，对周围的一切毫不在意。]"
+		RiftEclipse4: 话说，我在想这会对鳟鱼种群造成什么影响。
+		RiftEclipseAlien: "我好像读过类似这样的伪纪录片企划。外星人在哪儿呢？{0}"
+		RiftEclipseAlienExtension: 哦……你已经跟他们打过了！
+		Solyn: 那个别的魔法少女？哦，你说那个星星的那个？她怎么了？你最好别把我的未来金币——我是说你的血汗钱——花在她身上。
 	}
 
 	Census.SpawnCondition: 击败过任意稀有敌怪。
@@ -345,19 +345,19 @@ Deviantt: {
 
 LumberJack: {
 	DisplayName: 伐木工
-	// NPCName1: Griff
-	// NPCName2: Jack
-	// NPCName3: Bruce
-	// NPCName4: Larry
-	// NPCName5: Will
-	// NPCName6: Jerry
-	// NPCName7: Liam
-	// NPCName8: Stan
-	// NPCName9: Lee
-	// NPCName10: Woody
-	// NPCName11: Leif
-	// NPCName12: Paul
-	// Bestiary: A wholly ordinary lumberjack that loves collecting critters and chopping wood of any kind. But could there be more to him than meets the eye? Secret godly powers? ...Probably not.
+	NPCName1: 格里夫
+	NPCName2: 杰克
+	NPCName3: 布鲁斯
+	NPCName4: 拉里
+	NPCName5: 威尔
+	NPCName6: 杰瑞
+	NPCName7: 利亚姆
+	NPCName8: 斯坦
+	NPCName9: 李
+	NPCName10: 伍迪
+	NPCName11: 莱夫
+	NPCName12: 保罗
+	Bestiary: 一个彻头彻尾普通的伐木工，喜欢收集小动物，砍各种树。但他是否还有不为人知的一面？神秘的神力？……大概没有吧。
 
 	TownNPCMood: {
 		Content: 我很高兴只要世界上有需要砍伐的木头。
@@ -422,11 +422,11 @@ LumberJack: {
 	}
 
 	WoTGDialogue: {
-		// RiftEclipse1: What's all this about a rift in the sky? Well, if it ain't hurtin' the lil' critters, then it's not my problem.
-		// RiftEclipse2: Only you can prevent forest fires. And intergalactic turmoil too, I guess.
-		// RiftEclipse3: Once yer done killin' God or whatever, mind joinin' me under that tree? Which one? You'll figure it out.
-		// RiftEclipse4: If a tree falls down and nobody's around to hear it... didn't think I'd see the day is all.
-		// RiftEclipseSnow: Looks like the snow biome houses more than just boreal now. Still doesn't change my job though! Neither snow nor heat nor rain nor sleet!
+		RiftEclipse1: 天上裂了条缝是怎么回事？嗯，只要没伤着那些小生灵，就不关我的事。
+		RiftEclipse2: 只有你能防止森林火灾。还有星际动乱，大概吧。
+		RiftEclipse3: 等你把上帝之类的家伙干掉之后，要不要来那棵树下找我？哪棵树？你自个儿琢磨去吧。
+		RiftEclipse4: 如果一棵树倒下了却没人听见……我只是没想到真能见到这一天。
+		RiftEclipseSnow: 看来雪原生物群落里住的可不止北极生物了。不过我的工作还是没变！风霜雨雪都挡不住我！
 	}
 
 	Census.SpawnCondition: 砍伐400棵木头后会从树上掉下来。
@@ -450,134 +450,134 @@ Mutant: {
 	NPCName12: Weirdus
 	NPCName13: Polly
 	*/
-	// Bestiary: The eldest and strongest of the three siblings provides summons for powerful fights. They have done everything they could ever be interested in doing, and so these days they prefer to take it slow and look out for their siblings.
-	// BestiarySoulsEnabled: The eldest and strongest of the three siblings. After having achieved Eternity, they've started to take it slow and appreciate the small things in life. Not interested in fighting anymore, unless someone strong enough showed up…
+	Bestiary: 三兄妹中最年长、也最强的一位，能提供强大战斗所需的召唤物。凡是他们感兴趣的事都已经做遍了，所以如今更愿意放慢脚步，照看自己的兄弟姐妹。
+	BestiarySoulsEnabled: 三兄妹中最年长、也最强的一位。在达成永恒之后，他们开始放慢脚步，珍惜生活中的细小事物。除非出现足够强的对手，否则已无意再战……
 
 	TownNPCMood: {
-		// Content: I'm alright, I guess.
-		// NoHome: Could you get me a home? I always wanted to try one of those.
+		Content: 我还可以，大概吧。
+		NoHome: 能给我弄个家吗？我一直想试试住那种地方。
 		LoveSpace: Boss战之间的休息时间很不错，前提是周围没有很多人。
-		// FarFromHome: Oh, I'm not lost. I'm enjoying this planet's scenery.
-		// DislikeCrowded: Really not enjoying the amount of looks I'm getting from all these people. And they really don't enjoy it when I look back.
+		FarFromHome: 哦，我没迷路。我只是在欣赏这颗星球的风景。
+		DislikeCrowded: 真不喜欢这么多人盯着我看。而我回看他们的时候，他们也一点都开心不起来。
 		// replace buddy here with {PlayerName} in 1.4.5 when that substitution actually exists
-		// HateCrowded: Listen buddy, if you don't move some people out, I'm just going to start eating them. Please don't make me do that.
-		// LikeBiome: This place is pretty relaxing, I love that feeling of sun in my skin and wind blowing my hair.
-		// LoveBiome: I like it up here, reminds me of home.
-		// LoveBiomeSoulsEnabled: This is nice. If I look carefully, I can see my temple from here. Can't wait to get back to doing absolutely nothing.
-		// DislikeBiome: There's too much going on at once in the Hallow, it's giving me a brainache…
+		HateCrowded: 听着，伙计，你要是不把一些人挪走，我就要开始吃人了。请别逼我那么做。
+		LikeBiome: 这地方挺让人放松的，我喜欢阳光照在皮肤上、微风吹过头发的感觉。
+		LoveBiome: 我喜欢待在这上面，让我想起家。
+		LoveBiomeSoulsEnabled: 这儿真好。仔细看的话，从这里能看见我的神殿。真等不及回去继续什么都不干了。
+		DislikeBiome: 神圣之地里同时发生的事情太多了，弄得我脑仁疼……
 		HateBiome: 你想要更昂贵的召唤物吗？让我住在{BiomeName}意味着更贵的召唤物。
 		//... temp until 1.4.5
-		// HateNPC: Something else... ?
+		HateNPC: 别的事……？
 		// unused
-		// DislikeNPC: I thought I'd get along better with {NPCName}, but she just keeps trying to powder me. Very rude.
-		// LikeNPC: My sister Devi might seem weak, but you'd be surprised what she's capable of!
+		DislikeNPC: "我本以为能和{NPCName}处得更好，可她老是想给我撒粉。真没礼貌。"
+		LikeNPC: 我妹妹戴薇看着也许很弱，但她的本事会让你大吃一惊！
 		// Despite being a newer member of the family, our bond has already become something special. I have high hopes that she'll be able to match me in combat one day.
-		// LoveNPC: My brother Abom is important to me, we've bested many challengers together across the years, and he's the only one that can keep up with me in battle these days.
+		LoveNPC: 我兄弟阿憎对我很重要，这些年来我们一起击败过无数挑战者，如今也只有他能在战斗中跟上我。
 		// Don't let the ragabash scare you, he's pretty caring when you get to know him!
-		// LoveNPC_Fargowiltas/Deviantt: My sister Devi might seem weak, but you'd be surprised what she's capable of! Despite being a newer member of the family, our bond has already become something special. I have high hopes that she'll be able to match me in combat one day.
-		// LoveNPC_Fargowiltas/Abominationn: My brother Abom is important to me, we've bested many challengers together across the years, and he's the only one that can keep up with me in battle these days. Don't let the ragabash scare you, he's pretty caring when you get to know him!
-		// LikeNPC_Princess: "{NPCName} is so kind! Just a moment ago, she offered to smooth out the wrinkles of my brain!"
-		// LikeNPC_Cyborg: "{NPCName} understands two things most people don't. One is the struggles of upkeeping mechanical parts. The second is that it's cool to be blue."
-		// LikeNPC_Clothier: "{NPCName} handled powers akin to mine, it's impressive. And he gave me a chocolate orange!"
-		// DislikeNPC_Fargowiltas/LumberJack: W-why is {NPCName} here!? It's okay, Mutant, just don't look him in the eyes and he can't scare you…
-		// DislikeNPC_Dryad: I thought I'd get along better with {NPCName}, but she just keeps trying to powder me. Very rude.
+		LoveNPC_Fargowiltas/Deviantt: 我妹妹戴薇看着也许很弱，但她的本事会让你大吃一惊！虽然她加入这个家比较晚，但我们的感情已经变得很特别。我寄予厚望，总有一天她能在战斗中与我比肩。
+		LoveNPC_Fargowiltas/Abominationn: 我兄弟阿憎对我很重要，这些年来我们一起击败过无数挑战者，如今也只有他能在战斗中跟上我。别被那个坏小子吓到，了解之后你会发现他其实很会关心人！
+		LikeNPC_Princess: "{NPCName}真善良！就在刚才，她还主动提出要帮我抚平脑子里的褶皱！"
+		LikeNPC_Cyborg: "{NPCName}明白大多数人不懂的两件事。一是维护机械部件有多麻烦，二是蓝色的确很酷。"
+		LikeNPC_Clothier: "{NPCName}驾驭过与我相似的力量，真令人佩服。他还给了我一个巧克力橙子！"
+		DislikeNPC_Fargowiltas/LumberJack: "为、为什么{NPCName}会在这里！？没事的，突变体，只要别看他的眼睛，他就吓不到你……"
+		DislikeNPC_Dryad: "我本以为能和{NPCName}处得更好，可她老是想给我撒粉。真没礼貌。"
 		// set to LikesNPC in 1.4.5
 		Princess_LovesNPC: "{NPCName}有一些很奇特的东西，他很适合当朋友！"
-		// Clothier_LovesNPC: That Mutant has the markings of someone who's faced hell and came back stronger for it. They're a kindred spirit in that way.
+		Clothier_LovesNPC: 那个突变体身上带着经历过地狱、又变得更强的印记。从这点看，我们算是同类。
 	}
 
 	Chat: {
 		// Armors
-		// NekomiArmor: That armor is cute, almost obnoxiously so. You got it from my sister, didn't you?
-		// EridanusArmor: Have I seen that armor somewhere before?
-		// StyxArmor: Almost mistook you for my brother.
-		// EternalArmor: That armor, it suits you better than it suits me.
+		NekomiArmor: 那套盔甲真可爱，可爱得有点过分了。是你从我妹妹那儿拿的吧？
+		EridanusArmor: 我以前在哪儿见过那套盔甲吗？
+		StyxArmor: 差点把你认成我兄弟了。
+		EternalArmor: 那套盔甲，穿在你身上比穿在我身上还合适。
 		// Defeats or progression events
-		// Defeat: Good work. Let's end the battle there, I don't want to actually hurt you. We can try for real when you're able to handle something tougher.
-		// DefeatNohit: Good work! You dodged very well. I'd be very interested to see what you are actually capable of...
-		// EternityDefeat: Congratulations, you truly embraced eternity! So what happens next? Move on to some other world? Destroy this one? All the power's in your hands now.
+		Defeat: 干得好。战斗就到此为止吧，我不想真的伤到你。等你能够应付更强的对手时，我们再认真打一场。
+		DefeatNohit: 干得好！你躲得非常漂亮。我很想看看你真正的本事……
+		EternityDefeat: 恭喜，你真的拥抱了永恒！那么接下来会发生什么？前往另一个世界？还是毁灭这个世界？如今所有力量都在你手中了。
 		// bro i dont know how to grab the player steam name im just going to use PlayerName for now
-		// EternityNohit: Congratulations! Be proud of how you handled yourself. Not everyone can do what you just did, and I'm sure you've gone on an incredible journey to get here. So, hold your head up high.
+		EternityNohit: 恭喜！为你自己的表现感到骄傲吧。不是每个人都能做到你刚才做到的事，我相信你一路走来一定经历了不可思议的旅程。所以，抬起头来。
 		// , {PlayerName}.
-		// MasochistDefeat: CONGRATULATIONS! I didn't even hold back, that was the most fun I've ever had! You've come a long way, I'm proud of you. I must thank you for giving me the opportunity for so much fun, I will not forget your victory. Know that all beings will forever acknowledge your eternity.
-		// MasochistNohit: ...Truly, I have not felt this shaken since… I don't know when. What incredible power! You must have worked a thousand lives to get here. Incredible...
-		// DownedDevi: How'd my sister do? Did she do well?... Thank you.
-		// DownedWOF: After you killed that flesh thing, I saw a bunch of funny little spirits take shape. Unfortunately, they're all still pretty weak.
-		// DownedMLSoulsEnabled: Hey, you're pretty close to the finish line. If you get some forces and souls then you'll probably be able to beat…what was his name? Erinodas?
-		// DownedEridanus: Thank you for beating Ero… Erd… the Champion of the Cosmos. He may not be strong, but a smile on Devi's face is worth a thousand victories.
-		// DownedAbom: What's that? You want to fight me? ...well, you might actually be strong enough now.
-		// DownedMutant: What's that? You want to fight again? Sure, it was fun. Don't tell my brother though, he'll get jealous.
+		MasochistDefeat: 恭喜！我甚至都没留手，这是我打过的最有趣的一仗！你一路成长了很多，我为你骄傲。必须感谢你给我带来如此多的乐趣，我不会忘记你的胜利。要知道，所有存在都将永远铭记你的永恒。
+		MasochistNohit: ……说真的，我已经不知道多久没有这么震撼过了。多么惊人的力量！你一定熬过了上千次人生才走到这里。不可思议……
+		DownedDevi: 我妹妹表现得怎么样？她打得还好吗？……谢谢你。
+		DownedWOF: 你杀掉那个血肉玩意儿之后，我看到了许多有趣的小幽灵成形。可惜它们全都还很弱。
+		DownedMLSoulsEnabled: 嘿，你离终点很近了。如果你去弄些力量与灵魂，说不定就能打败……他叫什么来着？厄里诺达斯？
+		DownedEridanus: 谢谢你打败了厄里……厄达……宇宙斗士。他也许不算强，但戴薇脸上的笑容抵得过一千场胜利。
+		DownedAbom: 什么？你想和我打？……好吧，你现在说不定真的够强了。
+		DownedMutant: 什么？你想再打一场？行啊，刚才挺有趣的。不过别告诉我兄弟，他会吃醋的。
 		// random
-		// SoulsModDisabled: What's that? You want to fight me? Nah, it wouldn't be fair. Maybe if you had better gear.
-		// EternityMode: Embracing eternity, huh? That's a good start, keep it up.
-		// MasochistMode: You really want to experience unimaginable torment? That's cool, me too.
-		// SellingSummon: Selling a summon for myself? If I fight you, then there'll be no one to buy my things.
-		// SellingSummonSoulsPreMutant: Selling a summon for myself? That'd be weird.
-		// SellingSummonSoulsPostMutant: I still think it's weird to sell a summon for myself.
+		SoulsModDisabled: 什么？你想和我打？不，那可不太公平。等你有了更好的装备再说吧。
+		EternityMode: 想拥抱永恒，是吗？开头不错，继续保持。
+		MasochistMode: 你真的想体验难以想象的折磨？酷，我也是。
+		SellingSummon: 卖我自己的召唤物？如果我和你打，那就没人买我的东西了。
+		SellingSummonSoulsPreMutant: 卖我自己的召唤物？那也太奇怪了。
+		SellingSummonSoulsPostMutant: 我还是觉得卖我自己的召唤物很奇怪。
 		// events
-		// PumpkinMoon: A bit spooky tonight, isn't it? Reminds me of my brother…
-		// FrostMoon: Ugh, brainfreeze…
-		// SlimeRain: I always get so sleepy when the weather turns to this…
-		// BloodMoon1: What is this “Period” hurting your people? I'd like to fight them.
-		// BloodMoon2: I hope the constant arguing I'm hearing isn't my fault…
-		// NightTime: It's time for dinner! Fallen Stars are delicious.
-		// Party: "{0} invited me to this party. I think she noticed that I'm the only member of my family without a hat."
-		// PartyWithoutPartyGirl: You don't need a reason to celebrate. Your life is short, make the most of it. Not my life though, I live pretty long.
+		PumpkinMoon: 今晚有点阴森，不是吗？让我想起我兄弟……
+		FrostMoon: 呃，冻得脑子疼……
+		SlimeRain: 每当天变这样，我就特别困……
+		BloodMoon1: 这个“生理期”是什么东西，为什么要伤害你的人民？我想和他们打一场。
+		BloodMoon2: 希望我一直听到的争吵不是因我而起的……
+		NightTime: 晚饭时间到了！坠星很好吃。
+		Party: "{0}邀请我来参加这个派对。我觉得她是注意到我是家里唯一没戴帽子的成员。"
+		PartyWithoutPartyGirl: 庆祝不需要理由。你的生命很短暂，好好享受吧。哦，我说的是你的命，我的命可长得很。
 		// NPC specific
-		// Nurse: I've heard some people hate {0}. I don't understand why, she helps a lot of people.
-		// WitchDoctor: Apparently {0} has fountains that change the environment. My summons can do the same, though.
-		// Stylist: I don't think that {0} likes me. She kept trying to test wigs on me, but they all slid off my brain.
-		// Truffle: That mutated mushroom is fun to talk to. I wonder if he'll keep mutating?
-		// ShimmeredTruffle: I like talking to the mushroom fella, few people understand what it's like to have one big eye!
-		// TaxCollector: "{0} keeps telling me I have to pay my sister's share. I tried to, but my mouth ate the coins and he ran away scared."
-		// Guide: "{0} keeps looking at my stomach. Is he into me?"
-		// PartyGirl: Man, {0} keeps throwing confetti and it takes forever to get it out from between my brain's wrinkles.
-		// Demolitionist: "{0} has some pretty strong bombs. Probably not strong enough to break what lies beneath hell, though."
-		// Tavernkeep: "{0} gave me some beer, but he got confused when I poured it over my brain. I didn't know drinks worked differently here, that was embarrassing."
-		// DyeTrader: "{0} keeps requesting samples of my flesh for new dye colors. It's pretty weird, he really doesn't need to ask."
-		// Abominationn1: I heard you know my brother now. He can be hard to get along with, but I think you'll manage.
-		// Abominationn2: Have you ever read “Dictionary”? I usually can't get into Abom's book recommendations, but this one really has me hooked.
-		// Deviantt1: You've met my sister, right? Do you know if she ever beat that…Eridan fellow? Whatever his name was.
-		// Deviantt2: What? Devi's shop is too expensive? Come on, she has to fund those shows of hers somehow. And hat food is expensive.
+		Nurse: "我听说有些人讨厌{0}。我不明白为什么，她帮了很多人。"
+		WitchDoctor: "听说{0}拥有能改变环境的喷泉。不过我的召唤物也能做到同样的事。"
+		Stylist: "我觉得{0}不喜欢我。她一直想往我头上试假发，可它们全都从我脑子上滑下去了。"
+		Truffle: 那朵变异的蘑菇聊起来很有意思。不知道他会不会继续变异下去？
+		ShimmeredTruffle: 我喜欢和那个蘑菇老兄聊天，没几个人明白只长一只大眼睛是什么感觉！
+		TaxCollector: "{0}老说我得替我妹妹的那份交税。我试过交，可我的嘴把钱币吃掉了，然后他吓得跑了。"
+		Guide: "{0}老是盯着我的肚子看。他是对我有意思吗？"
+		PartyGirl: "天啊，{0}一直撒彩纸，我从脑子褶皱里弄出来要花好久。"
+		Demolitionist: "{0}有几枚挺厉害的炸弹。不过大概还不足以炸开地狱下面的东西。"
+		Tavernkeep: "{0}给了我一些啤酒，可我把酒从我脑子上浇下去的时候他一脸困惑。我不知道这里的饮料喝法不一样，真尴尬。"
+		DyeTrader: "{0}一直找我要我的血肉样本，说要调新的染料颜色。这挺奇怪的，他其实根本不用开口问。"
+		Abominationn1: 听说你现在认识我兄弟了。他这人不太好相处，不过我想你能应付得来。
+		Abominationn2: 你读过《字典》吗？阿憎推荐的书我一般读不进去，但这本真的让我入迷了。
+		Deviantt1: 你见过我妹妹了吧？你知道她有没有打赢那个……厄里丹的家伙吗？管他叫什么名字。
+		Deviantt2: 什么？戴薇的商店太贵？拜托，她总得想办法给那些演出筹钱吧。而且帽子的食物也很贵。
 		// Normal
-		// Generic1: I've been thinking… how come I stand out on this planet when there's creatures like “Bunnies” roaming around?
-		// Generic2: The stronger you get, the more stuff I give you. Makes sense, right?
-		// Generic3: There's something all of you have that I don't... Death perception, I think it's called?
-		// Generic4: My siblings get to wear stylish clothes, but I can't find any that fit me...
-		// Generic5: Huh? You want to know how my siblings and I could possibly be related? Well, it's more of a found family kind of thing.
-		// Generic6: I used to have a cute little blue doll. I lost it somewhere, though.
-		// Generic7: You ever wonder where monsters get their gold from?
-		// Generic8: What? You want my help? Nah, you've got it.
-		// Generic9: It feels like it's been an eternity since I've had someone worthy to fight.
-		// Generic10: My favorite kind of music is the beautiful sounds of nature. Some people mute it, though.
-		// Generic11: Did you beat the moon guy yet? What was his name, cathulu?
-		// Generic12: I'd give you this stuff for free, but someone has to feed my siblings' spending habits.
-		// Generic13: I try to understand the books Abom tells me about, but sometimes I wonder if these are even real.
-		// Generic14: Your urge to get stronger… that's what I like seeing in people.
-		// Generic15: I made up the extra letter rule to motivate my siblings. It was only afterwards that I realised you would pronounce their names the same anyway.
-		// Bed: Good thing I don't have a bed, I'd stay in it all day.
-		// BedSoulsEnabled: I miss my bed. Why'd you have to kill it? Oh well, I'll get another one when the weather is right.
-		// Unfamiliar1: Well, hey there, uh… you. I forgot, did you have a name?
-		// Unfamiliar2: ...oh, hi. I didn't notice you.
-		// Unfamiliar3: Sorry, have we met?
-		// Hardmode1: You know, I may have forgotten your name, but at least be happy I remembered you!
-		// Hardmode2: I see a bit of potential in you. Completely untapped, but still.
-		// Hardmode3: Say, didn't you kill the Wall of Flesh? Maybe I'm thinking of someone else.
-		// PostPlant1: Hello there, um… well at least I'm TRYING to remember your name.
-		// PostPlant2: I've got my eye on you. You aren't very impressive now, but I can see you getting somewhere.
-		// PostPlantSouls: Remind me to ask you for a favor if you get stronger. There's someone I'd like to see you take on.
-		// Matthew: I see you've met Matt. He's a pleasant sight, we've been able to bond over having one big eye.
+		Generic1: 我一直在想……这颗星球上明明还有“兔子”这样的生物，为什么偏偏是我这么显眼？
+		Generic2: 你变得越强，我给你的东西就越多。很合理，对吧？
+		Generic3: 你们都有一样我没有的东西……好像叫“死亡感知”？
+		Generic4: 我的兄弟姐妹都能穿时髦的衣服，可我怎么也找不到合身的……
+		Generic5: 嗯？你想知道我和我的兄弟姐妹怎么可能是亲戚？算是组建起来的家庭吧。
+		Generic6: 我以前有个可爱的蓝色小玩偶。不过不知道丢哪儿去了。
+		Generic7: 你有没有想过，怪物的金币是从哪儿来的？
+		Generic8: 什么？你想让我帮忙？不用，你已经做到了。
+		Generic9: 感觉已经过了永恒那么久，我都没遇到一个值得一战的对手。
+		Generic10: 我最喜欢的音乐是大自然美妙的声音。不过有些人会把它静音。
+		Generic11: 你打赢那个月亮家伙了吗？他叫什么来着，卡苏鲁？
+		Generic12: 我倒是可以白送这些东西给你，但总得有人养活我兄弟姐妹的花销习惯。
+		Generic13: 我试着去理解阿憎跟我讲的那些书，但有时候我怀疑那些书是不是真的存在。
+		Generic14: 你想变强的冲动……这才是我喜欢在别人身上看到的。
+		Generic15: 多出来的那个字母规则是我编出来激励兄弟姐妹的。后来我才意识到，反正你们念他们名字的发音都一样。
+		Bed: 幸好我没有床，不然我会整天赖在上面。
+		BedSoulsEnabled: 我想念我的床。你为什么非杀了它不可？算了，等天气合适我再弄一张。
+		Unfamiliar1: 哦，你好啊，呃……你。我忘了，你有名字吗？
+		Unfamiliar2: ……哦，嗨。我没注意到你。
+		Unfamiliar3: 抱歉，我们见过吗？
+		Hardmode1: 你知道，我可能忘了你的名字，但至少我记住你了，开心点吧！
+		Hardmode2: 我在你身上看到了一点潜力。完全没开发出来，但好歹有。
+		Hardmode3: 话说，你是不是杀了血肉墙？也许我记成别人了。
+		PostPlant1: 你好啊，嗯……至少我正在努力记住你的名字。
+		PostPlant2: 我可盯着你呢。你现在还不怎么样，但我看得出你会有所成就。
+		PostPlantSouls: 如果你变强了，记得提醒我找你帮个忙。有个人我很想看你和他打一场。
+		Matthew: 我看你见过马修了。他挺讨喜的，我们都只有一只大眼睛，所以很聊得来。
 	}
 
 	WoTGDialogue: {
-		// RiftEclipse1: It's a good thing your world is ending and not mine.
-		// RiftEclipse2: You want advice on a future battle? Sorry, I seem to have forgotten its name. Pretty chill dude though. We had beers last Tuesday.
-		// RiftEclipse3: You can handle flashing lights, right?
-		// RiftEclipse4: You ever try frostblessed salad? It's an... acquired taste.
-		// RiftEclipse5: This totally looks way better. Atmospheric. Unparalleled. Other Big Pretentious Words.
-		// Solyn: Still hanging out with Solyn? {0}
-		// SolynExtension1: She tends to get into a lot of trouble.
-		// SolynExtension2: ...What's that face supposed to mean?
+		RiftEclipse1: 幸好要完蛋的是你的世界，不是我的。
+		RiftEclipse2: 你想让我给未来的战斗提点建议？抱歉，我好像忘了那家伙的名字。人挺随和的，上周二我们还一起喝啤酒来着。
+		RiftEclipse3: 闪来闪去的灯你能应付吧，嗯？
+		RiftEclipse4: 你尝过霜佑沙拉吗？那个味道……得慢慢习惯。
+		RiftEclipse5: 这样看起来绝对棒多了。有氛围。无与伦比。其他又大又做作的词。
+		Solyn: "你还在跟索琳一起玩吗？{0}"
+		SolynExtension1: 她很容易惹上一堆麻烦。
+		SolynExtension2: ……你那表情是什么意思？
 	}
 
 	Census.SpawnCondition: 击败过任意Boss。
@@ -589,15 +589,15 @@ Mutant: {
 
 Squirrel: {
 	DisplayName: 松鼠
-	// NPCName1: Rick
-	// NPCName2: Acorn
-	// NPCName3: Puff
-	// NPCName4: Coco
-	// NPCName5: Truffle
-	// NPCName6: Furgo
-	// NPCName7: Squeaks
-	// Bestiary: This dapper critter is the CEO and founder of Squirreltech, having helped squirrel civilization advance dramatically.
-	// BestiarySoulsEnabled: Recognisable by his iconic hat, this squirrel singlehandedly created Squirreltech. Though it may look shoddy, it's convenience cannot be understated, especially after recent advancements thanks to a mysterious benefactor.
+	NPCName1: 瑞克
+	NPCName2: 橡子
+	NPCName3: 蓬蓬
+	NPCName4: 可可
+	NPCName5: 松露
+	NPCName6: 毛球
+	NPCName7: 吱吱
+	Bestiary: 这只衣冠楚楚的小动物是松鼠科技的CEO兼创始人，帮助松鼠文明实现了巨大飞跃。
+	BestiarySoulsEnabled: 这只松鼠以他那顶标志性的帽子闻名，仅凭一己之力创办了松鼠科技。虽然看起来有些简陋，但它的便利性绝不可小觑，尤其是在最近一位神秘恩人的资助下取得进步之后。
 
 	TownNPCMood: {
 		Content: *表达满足的吱吱声*
@@ -616,30 +616,30 @@ Squirrel: {
 		HateNPC: *对{NPCName}非常愤怒的吱吱声*
 		LikeNPC_Princess: *对{NPCName}快乐的吱吱声*
 		// set to LikesNPC in 1.4.5
-		// Princess_LovesNPC: I just can't get over how CUTE {NPCName} is!
-		// BestiaryGirl_LikesNPC: Can I keep {NPCName} the Squirrel? Like, forever and ever, please?
+		Princess_LovesNPC: "我就是看不够{NPCName}，他太可爱了！"
+		BestiaryGirl_LikesNPC: "我能收养松鼠{NPCName}吗？就……永远永远那种，求你了？"
 	}
 
 	Chat: {
 		// Special
 		BloodMoon: "[c/FF0000:你会受苦的。]"
-		// BloodMoonCritterCompanionship: ""
+		BloodMoonCritterCompanionship: ""
 		// Normal
 		Normal1: *吱吱*
 		Normal2: *啾啾*
-		// Normal3: *scratch scratch*
-		// CritterCompanionship1: ""
-		// CritterCompanionship2: ""
-		// CritterCompanionship3: ""
-		// FeedSuccess: *crunch*
-		// FeedFail: *disappointed squeak*
+		Normal3: *挠挠挠挠*
+		CritterCompanionship1: ""
+		CritterCompanionship2: ""
+		CritterCompanionship3: ""
+		FeedSuccess: *嘎吱嘎吱*
+		FeedFail: *失望地吱了一声*
 	}
 
-	// WoTGDialogue: "[{0} looks up at you. You can't tell what its expression means.]"
-	// WoTGDialogueCritterCompanionship: ""
+	WoTGDialogue: "[{0}抬头看着你。你读不懂它表情的含义。]"
+	WoTGDialogueCritterCompanionship: ""
 	Census.SpawnCondition: 库存中有一只高顶礼帽松鼠。
-	// Feed: Feed Held Item
-	// BlackMarket: Black Market
+	Feed: 喂食手持物品
+	BlackMarket: 黑市
 }
 
-// SuperDummyNPC.DisplayName: Super Dummy
+SuperDummyNPC.DisplayName: 超级假人

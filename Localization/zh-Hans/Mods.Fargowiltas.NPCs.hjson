@@ -108,7 +108,7 @@ Abominationn: {
 		// Generic14: You know, you actually need a very high IQ to understand the Goblin Army.
 		// Generic15: Where I come from, it's actually a sign of immense disrespect to talk to someone without buying their summons.
 		// Generic16: Go away, you're messing up my low% social interaction challenge.
-		// Generic17: I bet I can hold more items than you
+		// Generic17: I bet I can hold more items than you.
 		// NoDeaths: You haven't died yet. I'm right here if you wanna change that.
 		// YesDeaths: You've died {0} times, and I'm alive, I'm pretty sure that makes me better than you.
 		// PostAbomDeaths: You've died {0} times, and I didn't die when you beat me, I'm pretty sure that still makes me better than you.
@@ -194,7 +194,6 @@ Deviantt: {
 	NPCName13: Tewi
 	*/
 	Bestiary: 她提供敌怪召唤物和一些帮助（如果她想）。这个乐观又充满活力的生物喜爱钱的程度和喜爱暴力的程度相同。她有一点畸形。
-	// BestiarySoulsEnabled: Being the weakest of the siblings, she still has a long way to go. She landed on the world of Terraria after getting her family's spaceship stolen by Eridanus. Help her beat that guy up and retrieve her home!
 
 	TownNPCMood: {
 		Content: 我感觉很好！
@@ -203,12 +202,12 @@ Deviantt: {
 		FarFromHome: 我想我的房子就在那边……除非你正带我去什么地方？
 		DislikeCrowded: 人越多越好，但我开始觉得有点挤了。
 		HateCrowded: 我甚至不能把腿踢出去而不碰到别人。
-		LoveBiome: 天上的星星太美了，我很喜欢看它们划过天空！
 		LikeBiome: 哈哈哈，关于{BiomeName}的一些东西只是出于某种原因让我无法控制地笑了起来！
+		LoveBiome: 天上的星星太美了，我很喜欢看它们划过天空！
 		DislikeBiome: 我们能去比这儿暖和的地方吗？
 		HateBiome: 我想住在别的地方！这太可怕了，我正冒着暴风雨！
-		LoveNPC: "{NPCName}在这！那是我的老大哥，他不是最酷的吗？！"
 		LikeNPC: "{NPCName}是我的大哥，但不是最大的。他酷毙了！"
+		LoveNPC: "{NPCName}在这！那是我的老大哥，他不是最酷的吗？！"
 		DislikeNPC: 我受不了像{NPCName}那样的女孩，感觉她到这儿来只是为某个特定的观众。
 		HateNPC: 就在我们之间。你有没有想过把{NPCName}扔回你找到他的地方？
 		LikeNPC_Princess: 我要找时间再去看看{NPCName}，这儿有个女孩钩住了我！
@@ -224,52 +223,76 @@ Deviantt: {
 		NTBHOO: 呼
 		NTBHEH: 嘿
 		NTBHAH: 呀
-		// Armors
-		NekomiArmor: 哦，那是我的连帽衫！所以感觉如何？舒适、很适合打游戏，对吧？也许你甚至能无伤打败一个Boss！
-		// StyxArmor: Woah, congrats! I'm sure my brother loves your outfit!
 		EridanusArmor: 呜哇！别伤害我……等等，是你啊……不要这样吓我！还有，为什么那东西在跟着你？！
-		// EternalArmor: The power around you... It really is inspiring!
-		// Defeat
+		NekomiArmor: 哦，那是我的连帽衫！所以感觉如何？舒适、很适合打游戏，对吧？也许你甚至能无伤打败一个Boss！
 		Defeat: 不错，你战胜了我！希望我没有让你太辛苦。坚持到底吧——我想要看看你能前行多远！
-		// DefeatNohit: You dodged me beautifully! You sure you don't want me to go harder?
-		// EternityDefeat: That was a good performance! Hope you enjoy my rewards!
-		// EternityNohit: What a beautiful show! I think you're ready for my true power!
-		// MasochistDefeat: That was so fun! Glad to be able to stretch my wings properly!
-		// MasochistNohit: Incredible! Incredible!!! I wish I could be stronger to match you!
-		// world progressoin
-		// DownedDevi: Feel free to see me next time you want to put on a show. I might not even charge you!
-		// DownedWOF: I heard the ancient spirits of light and dark have been released. Do you think they wanna hang out?
-		// DownedEridanus: Thank you, thank you, THANK YOU for taking that jerkwad down a peg! I do still need to make money, but I promise I'd be offering you a discount on all wares and tickets if I didn't!
-		// DownedAbom: Man, I can't believe you beat my big brother before I did! Not that I'm mad or anything, that's actually really cool. Keep it up!
-		// DownedMutant: Hey, now that you're the strongest person around here, mind selling me your name and likeness? ...what? Am I writing a play about your journey? Oh, that's a way better idea!
-		// other
-		BloodMoon: 血月的影响？我早就不是人类了，所以不会影响到我啦！
-		// Hardmode: I don't know what that meaty Hell guy ever did to you, but killing it released a bunch of cool monsters for me to find, so thanks!
-		EternityMode: 拥抱痛苦吧……受虐时别忘了来我这买新东西！
-		// MasochistMode1: Embrace eterni- hey, that doesn't work anymore! Guys, we need something new!
-		// MasochistMode2: The world may be dangerous, but I'm still not giving you a discount!
-		// Matthew: Thank you for taking good care of Matthew, I'll let you know when I need him for a performance!
-		// npcs
-		Mutant1: 你能让{0}把衣服穿上吗？
-		// Abominationn1: My big bro keeps trying to get me to perform classic plays, but he just doesn't get my vision for them. Like, why wouldn't Romeo and Juliet just kill each other's families? It's so simple!
-		// Abominationn2: You know, it took months for me and Abom to decide who got to sell the weather event enemy summons.
-		// LumberJack1: What's that? You want to fight {0}? ...even I know better than to try.
-		// LumberJack2: "{0} gave me an apple the other day… it was fun watching it decompose over the course of four hours!"
-		// Clothier: "{0} may be boring and old, but he sure knows how to sew a mean costume."
-		// Generic1: If you ever come up with a morally grey get-rich-quick scheme, I'm all ears...
-		// Generic2: Can't talk, it's tech week!
-		// Generic3: No, I'm totally not throwing potions while you're not looking!
-		// Generic4: Did you know? The only real music genres are anime and videogame OSTs!
-		// Generic5: Don't you know? The only real music genres are death metal and artcore!
-		// Generic6: I'm morally bankrupt? No, the bank loves me!
-		// Generic7: The more rare things you kill, the more stuff I sell! Simple, right?
-		// Generic8: Rip and tear and buy from me for more things to rip and tear!
-		// Generic9: One day, I'll sell a summon for myself! ...Just kidding, that'd be Mutant's thing.
-		// Generic10: Me and my brother have an extra letter at the end of our names. Only my oldest sibling doesn't, since they're the strongest!
-		// Generic11: Have you met my hat?
-		// Generic12: Everything shall bow before the showmaster! ...after you make this purchase.
 		Stinky: 哇，你闻起来像是变质了。你上次洗澡是什么时候？你身上太臭了。
 		LoveStruck: 你对我冒出太多爱心了！对不起，我们现在的亲密等级只有{0}！
+		BloodMoon: 血月的影响？我早就不是人类了，所以不会影响到我啦！
+		HM: 我突然有个想法。如果我把你放进绞肉机，绞碎到只剩下两个染料……我一定会发财！我不会那样做的，至少不会对你……我的意思是……不要多想。
+		Mutant1: 你能让{0}把衣服穿上吗？
+		Mutant2: 总有一天，我会卖自己的召唤物！……开玩笑的。那是{0}的工作。
+		Lumber: 什么？你想和{0}打一架？……嗯，我建议你最好别去尝试。
+		EternityMode: 拥抱痛苦吧……受虐时别忘了来我这买新东西！
+		// Normal
+		Formattable1: "{0}！我刚才看到了一些啮齿类动物！你没有被仓鼠感染吧？对吧！？"
+		Normal1: 呃……我不会趁你不注意往你身上扔爱情药水的啦，嗯……我是说，买点东西吧！
+		Normal2: 你知道吗？唯一真正的音乐类型是死亡金属和艺术核心。
+		Normal3: 我道德沦丧？不，银行可喜欢我了。
+		Normal4: 如果你继续买，我可能承担得起更高的身体！
+		// Normal4: I might be able to afford a taller body if you keep buying!
+		Normal5: 我的个子可能会让你产生错觉！我可能只有4英尺6英寸高，但站在我的钱上时，我高达7英尺11英寸！
+		// Normal5: My size deceives you! I may be 4'6'' but I'm 7'11'' when I stand on my money!
+		Normal6: 你就是泰拉瑞亚人？老实说，我在期待一个稍微……高一点的人。
+		Normal7: 别用那种眼神看我！我唯一背离的就是我的人性。
+		Normal8: 撕裂你的敌人，再从我这买点东西，再撕裂你的敌人，这是个轮回……
+		Normal9: 重要的不是身高，而是你的信用评分！
+		Normal10: 等一下，你确定这房子不是传说中的“监狱”？
+		Normal11: 戴薇安已苏醒！快，把你所有的钱都给她就能打败她！
+		Normal12: 总有一天我会卖自己的召唤物！……开玩笑的。
+		Normal13: 嗯，我看得出来！你屠杀了很多东西……但是还不够！
+		Normal14: 你问我为什么要多出一个字母？只有我们中的最强者才被允许删除他们多出来的字母！
+	}
+
+	HelpDialogue: {
+		// About Bosses & Events
+		DownedMutant: 啥？你想和我来真的？……啊这，我自己一个人不太会打架。
+		DownedAbom: 嘿，你已经快到最后了！准备好所有的魂石了吗？啊，你想和我大哥打？……应该能吧，如果他有理由这么做。
+		DownedEridanus: 准备打我大哥了？回想你是如何学会洞察战斗的。保持专注，寻找规律，不要惊慌。祝好运！
+		PostML: 想合成九大力，但是缺少魔石？去做一个唤灵魔符。你想要的东西，只要你证明了自己的实力，他们就会给你。
+		MoonLord: 只有特定类型的武器能够有效对付每根特定的天界柱。至于那个没腿的大章鱼，它要求你不断变换手中的武器。
+		Cultist: 一些强大的敌人——例如那个地牢门口的家伙——可以创造自己的战斗区域。你无法逃出来，所以充分利用你掌握的空间。
+		Fishron: 你打过那个猪龙鱼了吗？每次你被击中，它都会降低你的最大生命值。它的力量强到足以一下破除你的防御，要是你没有强化钢板的话。这十分糟糕，是吧？
+		Betsy: 现在是去打双足翼龙的好时机！别担心。如果你撑到了最后一波但输掉了，你不需要从头来过。注意不要在最后一波前失误，并注意她对你造成的减益！
+		Golem: 那座神庙？碰一下祭坛来重新控制电线！石巨人会在你离开神庙时狂暴，所以最好在那里战斗。平台在这场战斗中不起作用，但丛林神庙炸弹可以帮助清理空间！
+		Plantera: 那株长得飞快的植物会造成一种特殊的毒液，如果你被她连续击中很多次，她就会进入狂暴状态。她还有一圈叶状水晶来保护自己，但召唤物能穿过它们。
+		Destroyer: 那条金属蠕虫经过了一些升级，但它的探针被削弱了以维持平衡。它会射出满天的暗星并试图撞你。当它盘旋在你身边时，不要试图逃跑！
+		Twins: 前几天我看到了那个金属眼球一边旋转一边射出一道巨大的激光。并且，即使你击败它们中的一个，它们也不会立即死亡，直到它们都被杀死！
+		Prime: 专注于拿下那个大铁骷髅头，而不是它的四肢。不要试图跑出它旋转的四肢！睁大你的眼睛，学会分析它的行动。
+		WOF: 那东西的嘴几乎免疫伤害，所以你必须瞄准它们的眼睛，而且同一时间两个眼睛中只有一个能受到伤害。哪个东西？你知道的，那个东西！
+		Deviantt: 下一个是我！确保你能躲开我向你丢出的任何攻击。用方块挡住或者转身别看我就能使石化失效！
+		Skeletron: 地牢之主可以操纵它的宝宝来攻击！它使用哪种攻击取决于它的头是否在旋转。在即将被杀死时它会疯狂的旋转，所以当你快杀死它时准备好开跑！
+		QueenBee: 蜂后会召唤它的后代作为后援。它们存在时她更难被伤害，所以先灭了它们。对了，它的蜂群不能打到她的正上方和下方！
+		Brain: 注意灵液如何移动，不要惊慌失措！当大脑变得疯狂时，它每几秒钟就会让你感到困惑。四个环出现时你会感到困惑，一个环出现后它会消失并冲刺！
+		Eater: 世界吞噬怪吐出越多魔唾液，就会有越多虫子会向你冲来。它的头部现在非常结实，不要让它们堆积太多！
+		GoblinsCrimson: 当你打破第二颗猩红心脏时要小心！这也许会引来哥布林，所以在你打破前请做好应对的准备。
+		GoblinsCorruption: 当你打破第二颗暗影珠时要小心！这也许会引来哥布林，所以在你打破前请做好应对的准备。
+		EOC: 那个大眼珠子有一点月亮之力，但是其实全都是花里胡哨！只要注意关注那些可能会打到你的弹幕就行了。
+		Slime: 马上要和史莱姆王战斗了吗？造一两个速建平台也许会有帮助，并且注意从天而降的史莱姆。不要待在它的上方，也不要离它太远，不然它会狂暴的！
+		// Other
+		Auras: 看起来每个人这几天都在学习如何发出光环。如果你细看那些粒子，你可以看出它会在圈内还是圈外生效！
+		Debuffs: 可能有上千件物品来免疫这些减益。可惜你并没有一千只手来把它们一次全带上！
+		SoulToggle: 不要忘记你可以开关你的魂石饰品效果！它们都在你物品栏右下角的小扳手里。列表最底部的那些小按钮包含了一套推荐的低卡顿预设！
+		LifeCrystals: 我没有更多的生命水晶给你了，但我想我大哥在那只肥胖的史莱姆王里留了一些。如果你击败了它，他也许会分享这些水晶！
+		Fish: 小心那些鱼！鲨鱼会在你离开它们时离开你，但食人鱼一旦闻到血腥味就会立刻变得狂野。它们可以跳出水面来抓你！
+		Underwater: 水让你陷入了困境？就我而言，从来没遇到过这个问题……你试过在水里而不是空气里呼吸吗？
+		Underworld: 较我上次参观，地狱变得更热了。不过，我听说黑曜石骷髅头是个防止被烧死的好东西！
+		SpaceSuffocation: 想来一场憋气大赛吗？太空的真空环境会是个完美的场地。不，我不会通过呼吸水而非空气或者使用潜水装置来作弊！
+		UndergroundShadowHands: 怕黑？不怕？现在你该怕了！我听说过一些奇怪的暗影之手在黑暗的地下抓人……远离黑暗，它们就抓不到你了！
+		UndergroundHallow: 你这副样子真滑稽……地下神圣让你眼花缭乱？呆在较暗的区域就能减弱它的影响！
+		LifeFruit: 你要是问我的话，世纪之花实在是太放纵自己了。叶绿矿和生命果并不是一套那么好的饮食！为什么你不帮帮她减肥？
+		CactusDamage: 那些仙人掌会很扎人。感到刺痛吗？试试用仙人掌魔石的魔力来保护你，看看效果如何！
+		RainLightning: 小心雨天的闪电。你最好带把雨伞，避免被雨淋得浑身湿透！
 	}
 
 	WoTGDialogue: {
@@ -278,7 +301,7 @@ Deviantt: {
 		// RiftEclipse3: "[{0} hums to herself, unconcerned with her surroundings.]"
 		// RiftEclipse4: Y'know, I wonder how this will affect the trout population.
 		// RiftEclipseAlien: I think I read an unfiction project like this once. Where are the aliens? {0}
-		// RiftEclipseAlienExtension: Oh... you already fought them!
+		// RiftEclipseAlienExtension: WHAT DO YOU MEAN YOU ALREADY FOUGHT THEM??
 		// Solyn: That other magical girl? Oh, you mean the star one? What about her? You better not be spending any of my future gold coi- I Mean Your Hard Earned Money over there.
 	}
 

@@ -14,10 +14,11 @@ public static class FargoNet
     {
         NetMessage.SendData(dataType, dataA, dataB, NetworkText.FromLiteral(text), playerID, dataC, dataD, dataE, clientType);
     }
-    public static void RequestEnchantedTreeStuff(int player)
+    public static void RequestEnchantedTreeStuff(int player, bool fruits = false)
     {
         ModPacket packet = Instance.GetPacket();
         packet.Write((byte)PacketID.RequestEnchantedTreeStuff);
+        packet.Write(fruits);
         packet.Write((byte)player);
         packet.Send();
     }
@@ -45,11 +46,11 @@ public static class FargoNet
         packet.Send(toPlayer);
 
     }
-    public static void SendEnchantedTreesListPacket(int toPlayer = -1)
+    public static void SendEnchantedTreesListPacket(int toPlayer = -1, bool requestFruitsAfter = false)
     {
         ModPacket packet = Instance.GetPacket();
         packet.Write((byte)PacketID.SyncTreeEntities);
-
+        packet.Write(requestFruitsAfter);
         packet.Write(EnchantedTreeSheet.EnchantedTrees.Count);
         foreach (Point16 vec in EnchantedTreeSheet.EnchantedTrees)
         {

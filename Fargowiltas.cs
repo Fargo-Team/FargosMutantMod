@@ -654,10 +654,15 @@ public class Fargowiltas : Mod
                 case PacketID.SyncTreeEntities:
                     {
                         EnchantedTreeSheet.EnchantedTrees = [];
+                        bool requestfruits = reader.ReadBoolean(); 
                         int arrayLength = reader.ReadInt32();
                         for (int m = 0; m < arrayLength; m++)
                         {
                             EnchantedTreeSheet.EnchantedTrees.Add(new Point16(reader.ReadInt32(), reader.ReadInt32()));
+                        }
+                        if (Main.netMode != NetmodeID.Server && requestfruits)
+                        {
+                            FargoNet.RequestEnchantedTreeStuff(Main.myPlayer, true);
                         }
                         if (Main.netMode == NetmodeID.Server)
                         {
@@ -668,9 +673,15 @@ public class Fargowiltas : Mod
                 case PacketID.RequestEnchantedTreeStuff:
                     if (Main.netMode == NetmodeID.Server)
                     {
+                        bool fruits = reader.ReadBoolean();
                         int plr = reader.ReadByte();
-                        FargoNet.SendEnchantedTreesListPacket(plr);
-                        FargoNet.SendEnchantedTreeFruitPacket(plr);
+                        if (fruits)
+                            for (int i = 0; i < EnchantedTreeSheet.EnchantedTrees.Count; i++)
+                            {
+                                FargoNet.SendEnchantedTreeFruitPacket(i, plr);
+                            }
+                        else
+                            FargoNet.SendEnchantedTreesListPacket(plr, true);
                     }
                     break;
                 case PacketID.SyncPotionToggles: // Sync potion toggles

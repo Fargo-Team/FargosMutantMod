@@ -8,8 +8,8 @@ OmnistationSheet.MapEntry: 万能增益站
 OmnistationSheet2.MapEntry: 万能增益站
 RegalStatueSheet.MapEntry: 帝王雕像
 SemistationSheet.MapEntry: 多功能增益站
-// SpacePylonTile.MapEntry: Space Pylon
+SpacePylonTile.MapEntry: 太空晶塔
 PurityTotemSheet.MapEntry: 纯净图腾
-// EnchantedTreeSheet.MapEntry: Enchanted Tree
-// ChestWizardSheet.MapEntry: Chest Wizard
-// LuminiteOmniforgeTile.MapEntry: Luminite Omniforge
+EnchantedTreeSheet.MapEntry: 附魔树
+ChestWizardSheet.MapEntry: 箱子巫师
+LuminiteOmniforgeTile.MapEntry: 夜明万能熔炉

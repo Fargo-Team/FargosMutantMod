@@ -4,20 +4,20 @@ CaughtNPC: 被抓捕的城镇NPC
 CaughtSlime: 被抓捕的城镇史莱姆
 ArmoredBonesBanner: 装甲骷髅旗帜
 FoodT2: 二级饱食食物
-// FoodT3: Exquisitely Stuffing Food
+FoodT3: 三级饱食食物
 GemRobe: 宝石长袍
-// WoodenPlatform: Wooden Platform
-// WoodCrate: Wooden Crate
-// IronCrate: Iron Crate
-// GoldCrate: Golden Crate
-// JungleCrate: Jungle Crate
-// SkyCrate: Sky Crate
-// CorruptCrate: Corrupt Crate
-// CrimsonCrate: Crimson Crate
-// HallowedCrate: Hallowed Crate
-// DungeonCrate: Dungeon Crate
-// FrozenCrate: Frozen Crate
-// SandCrate: Oasis Crate
-// LavaCrate: Obsidian Crate
-// OceanCrate: Ocean Crate
+WoodenPlatform: 木平台
+WoodCrate: 木匣
+IronCrate: 铁匣
+GoldCrate: 金匣
+JungleCrate: 丛林匣
+SkyCrate: 天空匣
+CorruptCrate: 腐化匣
+CrimsonCrate: 猩红匣
+HallowedCrate: 神圣匣
+DungeonCrate: 地牢匣
+FrozenCrate: 冰冻匣
+SandCrate: 绿洲匣
+LavaCrate: 黑曜石匣
+OceanCrate: 海洋匣
 Or: 或

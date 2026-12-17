@@ -194,6 +194,7 @@ Deviantt: {
 	NPCName13: Tewi
 	*/
 	Bestiary: Oferece invocadores de monstros e (caso ela queira) uma ajudinha. Essa criatura animada e energética gosta de dinheiro quase tanto quanto violência. Só um pouquinho deformada.
+	// BestiarySoulsEnabled: Being the weakest of the siblings, she still has a long way to go. She landed on the world of Terraria after getting her family's spaceship stolen by Eridanus. Help her beat that guy up and retrieve her home!
 
 	TownNPCMood: {
 		Content: Estou me sentindo bem!
@@ -202,12 +203,12 @@ Deviantt: {
 		FarFromHome: Eu acho que a minha casa era pra lá... A não ser que você esteja me levando pra algum lugar?
 		DislikeCrowded: Quanto mais, melhor, mas eu tô começando a sentir um pouco apertada.
 		HateCrowded: Eu não consigo esticar minhas pernas e relaxar sem acertar alguém...
-		LikeBiome: Ha ha ha, Algo sobre a {BiomeName} me faz incontrolávelmente por alguma razão!
 		LoveBiome: As estrelas acim são tão bonitas, eu amo observar elas!
+		LikeBiome: Ha ha ha, Algo sobre a {BiomeName} me faz incontrolávelmente por alguma razão!
 		DislikeBiome: Podemos ir para algum lugar mais quente que esse?
 		HateBiome: Eu quero viver em outro lugar! Isso é horrível, eu tô suando uma chuva!
-		LikeNPC: "{NPCName} é o meu maior-mas-não-o-maior irmão. Ele é bem legal!"
 		LoveNPC: "{NPCName} está aqui! Ele é o meu irmão mais velho, ele não é o mais maneiro?!"
+		LikeNPC: "{NPCName} é o meu maior-mas-não-o-maior irmão. Ele é bem legal!"
 		DislikeNPC: Eu não aguento garotas como a {NPCName}, parece que ela só tá aqui pra uma certa audiência.
 		HateNPC: Só entre nós. Você já considerou jogar o {NPCName} de volta pra onde você achou ele?
 		LikeNPC_Princess: Eu tenho que visitar a {NPCName} de novo, ela é uma garota que me entende!
@@ -223,76 +224,52 @@ Deviantt: {
 		NTBHOO: " HOO"
 		NTBHEH: " HEH"
 		NTBHAH: " HAH"
-		EridanusArmor: UWAH! Por favor não me machuque... pera, é só você. Não me assusta assim! E por que essa COISA tá te seguindo?!
+		// Armors
 		NekomiArmor: Ooh, é o meu casaco! O que acha? Confortável e bom pra jogar, né? Talvez você até derrote um chefe sem levar dano!
+		// StyxArmor: Woah, congrats! I'm sure my brother loves your outfit!
+		EridanusArmor: UWAH! Por favor não me machuque... pera, é só você. Não me assusta assim! E por que essa COISA tá te seguindo?!
+		// EternalArmor: The power around you... It really is inspiring!
+		// Defeat
 		Defeat: Bom trabalho ganhando uma de mim! Tomara que eu não tenha feito você suar muito. Continue evoluindo - Eu quero ver o quão longe você chega!
+		// DefeatNohit: You dodged me beautifully! You sure you don't want me to go harder?
+		// EternityDefeat: That was a good performance! Hope you enjoy my rewards!
+		// EternityNohit: What a beautiful show! I think you're ready for my true power!
+		// MasochistDefeat: That was so fun! Glad to be able to stretch my wings properly!
+		// MasochistNohit: Incredible! Incredible!!! I wish I could be stronger to match you!
+		// world progressoin
+		// DownedDevi: Feel free to see me next time you want to put on a show. I might not even charge you!
+		// DownedWOF: I heard the ancient spirits of light and dark have been released. Do you think they wanna hang out?
+		// DownedEridanus: Thank you, thank you, THANK YOU for taking that jerkwad down a peg! I do still need to make money, but I promise I'd be offering you a discount on all wares and tickets if I didn't!
+		// DownedAbom: Man, I can't believe you beat my big brother before I did! Not that I'm mad or anything, that's actually really cool. Keep it up!
+		// DownedMutant: Hey, now that you're the strongest person around here, mind selling me your name and likeness? ...what? Am I writing a play about your journey? Oh, that's a way better idea!
+		// other
+		BloodMoon: Os efeitos da lua de sangue? Eu não sou humana mais, então eu não ligo!
+		// Hardmode: I don't know what that meaty Hell guy ever did to you, but killing it released a bunch of cool monsters for me to find, so thanks!
+		EternityMode: Abrace o sofrimento... E enquanto isso, abrace outra compra!
+		// MasochistMode1: Embrace eterni- hey, that doesn't work anymore! Guys, we need something new!
+		// MasochistMode2: The world may be dangerous, but I'm still not giving you a discount!
+		// Matthew: Thank you for taking good care of Matthew, I'll let you know when I need him for a performance!
+		// npcs
+		Mutant1: Você pode pedir pro {0} colocar algumas roupas?
+		// Abominationn1: My big bro keeps trying to get me to perform classic plays, but he just doesn't get my vision for them. Like, why wouldn't Romeo and Juliet just kill each other's families? It's so simple!
+		// Abominationn2: You know, it took months for me and Abom to decide who got to sell the weather event enemy summons.
+		// LumberJack1: What's that? You want to fight {0}? ...even I know better than to try.
+		// LumberJack2: "{0} gave me an apple the other day… it was fun watching it decompose over the course of four hours!"
+		// Clothier: "{0} may be boring and old, but he sure knows how to sew a mean costume."
+		// Generic1: If you ever come up with a morally grey get-rich-quick scheme, I'm all ears...
+		// Generic2: Can't talk, it's tech week!
+		// Generic3: No, I'm totally not throwing potions while you're not looking!
+		// Generic4: Did you know? The only real music genres are anime and videogame OSTs!
+		// Generic5: Don't you know? The only real music genres are death metal and artcore!
+		// Generic6: I'm morally bankrupt? No, the bank loves me!
+		// Generic7: The more rare things you kill, the more stuff I sell! Simple, right?
+		// Generic8: Rip and tear and buy from me for more things to rip and tear!
+		// Generic9: One day, I'll sell a summon for myself! ...Just kidding, that'd be Mutant's thing.
+		// Generic10: Me and my brother have an extra letter at the end of our names. Only my oldest sibling doesn't, since they're the strongest!
+		// Generic11: Have you met my hat?
+		// Generic12: Everything shall bow before the showmaster! ...after you make this purchase.
 		Stinky: Uau, Você tá com cheiro horrível. Quando foi a última vez que você tomou banho, fedorento?
 		LoveStruck: Você tá mostrando muitos corações perto de mim! Desculpa, nossa conexão tá só no nível {0} por enquanto!
-		BloodMoon: Os efeitos da lua de sangue? Eu não sou humana mais, então eu não ligo!
-		HM: Pensamento aleatório. Se eu coloco você num triturador de carne e tudo que sobra são duas tinturas... Eu provavelmente ficaria rica! Não que eu faria isso, com você, especificamente, quer dizer... deixa pra lá!
-		Mutant1: Você pode pedir pro {0} colocar algumas roupas?
-		Mutant2: Um dia, eu vou vender uma invocação pra mim mesma! ... Tô brincando. Esse é o trabalho do {0}.
-		Lumber: o quê? Você quer lutar contra o {0}? ...até eu sei pra não tentar.
-		EternityMode: Abrace o sofrimento... E enquanto isso, abrace outra compra!
-		// Normal
-		Formattable1: "{0}! Eu acabei de ver algum roedor! Você não tem uma infestação de hamsters, né? NÉ!?"
-		Normal1: Não, eu com certeza não estou jogando poções de amor em você enquanto você não olha! Um, Quer dizer... ah, compra algo logo!
-		Normal2: Você sabia? Os únicos gêneros musicas de verdade são death metal e artcore.
-		Normal3: Eu sou falida moralmente? Não, eu tô muito bem economicamente.
-		Normal4: Talvez eu consiga comprar um corpo mais alto se você continuar comprando!
-		// Normal4: I might be able to afford a taller body if you keep buying!
-		Normal5: Meu tamanho te engana! Eu posso ter 137 cm, mas eu tenho 240 cm quando eu fico em cima do meu dinheiro!
-		// Normal5: My size deceives you! I may be 4'6'' but I'm 7'11'' when I stand on my money!
-		Normal6: Você é o Terrariano? Honestamente, eu estava esperando alguém mais... alto.
-		Normal7: Não olha pra mim desse jeito! A única coisa que eu divergi foi da minha humanidade.
-		Normal8: Rasgar e dilacer e comprar de mim mais coisas para rasgar e dilacerar!
-		Normal9: Não é a altura que importa, mas sim seu imposto de renda!
-		Normal10: Pera aí. Você tem certeza que essa casa não é o que eles chamam de 'prisão'?
-		Normal11: Deviantt acordou! Rápido, dê todo o seu dinheiro pra ela se acalmar!
-		Normal12: Um dia, eu vou vender uma invocação pra mim mesma! ... Tô brincando.
-		Normal13: Hmm, Eu consigo sentir! Você matou muitos, mas não o suficiente!
-		Normal14: Por que a letra extra, você se pergunta? Apenas o irmão mais forte pode remover a letra dele!
-	}
-
-	HelpDialogue: {
-		// About Bosses & Events
-		DownedMutant: O quê foi isso? Você quer lutar comigo pra valer? ...nah, eu não consigo lutar bem sozinha.
-		DownedAbom: Hey, você tá quase no final! Já tem todos os seus acessórios de Alma prontos? O que foi? Você quer lutar contra o meu irmão mais velho? ...ele tem que ter um motivo pra lutar.
-		DownedEridanus: Pronto pra lutar contra o meu irmão? Lembre-se de como você aprender a aprender, Continue focado, preocure padrões, e não entre em pânico. Boa sorte!
-		PostML: Quer criar Forças, mas faltam Encantamentos? Crie o Símbolo dos Campeões e eles te darão o que você quer, mas você tem que provar o seu poder.
-		MoonLord: Só um tipo específico de arma funciona contra cada pilar. E pra aquele cara da lua, as fraquezas dele continuam mudando.
-		Cultist: Alguns inimigos poderosos como aquele cara do calabouço podem criar suas próprias arenas. Você não será capaz de escapar, então faça uso bom do espaço que você tem.
-		Fishron: Você já derrotou aquele peixe porco dragão? Ele reduz a sua vida máxima um pouco sempre que te acerta. Ele também é forte o suficiente para quebrar suas defesas em um golpe. Se você tivesse algum Revestimento Reforçado pra ajudar com isso...
-		Betsy: Agora é uma boa hora pra derrotar a Betsy! Não se preocupe. Se você chegar na última onda e perder, você não vai ter que tentar o evento inteiro de novo. Cuidado pra não dar bobeira antes disso, e cuidados com os efeitos negativos dela!
-		Golem: Aquele tempo? Chegue no altar para recuperar o controle sobre fios! O golem fica bravo se você sair, então é melhor ficar lá mesmo. Plataformas não funcionam, mas uma bomba de instatuação lagharta pode ajudar a limpar espaço!
-		Plantera: Aquela planta gigante inflige um veneno especial que faz ela ficar enfurecida se ela colocar o suficiente em você. Ela também tem um anel de folhas de cristal, mas lacaios passam por ele.
-		Destroyer: Aquela minhoca de metal tem algumas melhorias, mas suas sondas foram enfraquecidas para compensar. Ele vai começar a atirar projéteis teleguiados e voar. Quando ele gira em volta de você, não tente escapar!
-		Twins: Eu vi aquele olho metálico girando enquanto atira um laser gigante outro dia. Ah, e mesmo que você mate eles, eles só morrem se os dois forem mortos!
-		Prime: Foque em derrubar aquela caveria metálica, não os braços. Não tente ultrapassar seus braços enquanto giram! Mantenha seus olhos abertos e aprenda a reconhecer o que casa coisa é.
-		WOF: A boca daquela coisa é praticamente imune a danos, então você tem que mirar no olho. Apenas um deles é vulnerável de uma vez. Que coisa? Você sabe, aquela coisa!
-		Deviantt: A próxima sou eu! Tente identificar qual ataque eu estou prestes a fazer. Bloqueios e virar pro outro lado podem nulificar Petrificação!
-		Skeletron: O mestre do calabouço usa seus bebês para atacar! O ataque que ele usa depende se ele tá girando ou não. Ele também vai tentar uma última investida, então esteja preparado para correr quando ele estiver prestes a morrer!
-		QueenBee: A Rainha Abelha irá invocar suas descendentes como reforços. Ela é mais difícil de machucar quando elas estão vivas, então as ataque antes. Ah, e o seu enxame não consegue acertar logo acima ou abaixo dela!
-		Brain: Foque em como o Ichor se move e não seja sobrecarregado! Quando o cérebro fica bravo, ele irá te confundir por alguns segundos. Quatro anéis para te confundir, uma anel para quando a confusão acaba!
-		Eater: Quanto mais o devorador se separa, mais minhocas vão te atacar de uma vez. A cabeça é resistente, mas não deixe eles formarem muitos!
-		GoblinsCrimson: Cuidado ao quebrar o seu segundo Coração do Carmim! Isso pode atrair os Goblins, então se prepare antes de fazer isso.
-		GoblinsCorruption: Cuidado ao quebrar o seu segundo Orbe Sombrio! Isso pode atrair os Goblins, então se prepare antes de fazer isso.
-		EOC: Aquele olho gigante tem o poder da lua, mas é muito chamativo para o seu próprio bem! Aprenda a focar apenas nos pontos que podem te machucar.
-		Slime: Vai lutar contra aquela geleia rei no futuro? Criar uma Mini Instaponte ou duas pode ajudar, e cuidado com a chuva de geleias. Não corra para muito longe do seu alcance ou ele enfurecerá!
-		// Other
-		Auras: Parece que todo mundo tá aprendendo a projetar auras esses dias. Se você olhar pras partículas, você pode ver se vai te afetar de perto ou à distância!
-		Debuffs: Provavelmente existem milhares de itens que te protegem desses efeitos negativos. É uma pena que você não tem milhares de mãos para carregar todos eles de uma vez!
-		SoulToggle: Não se esqueça que você pode desabilitar seus efeitos! Eles estão todos naquele botão de chave inglesa abaixo do seu inventário. Aqueles pequenos botões no fundo da lista incluem um conjunto recomendado para reduzir lag!
-		LifeCrystals: Eu não tenho nenhum cristal de vida para você, mas eu acho que meu irmão mais velho deixou alguns no rei geleia gordo. Talvez ele comparilhe se você espancar ele!
-		Fish: Cuidado com os peixes! Tubarões vão te deixar quieto se você não mexer com eles, mas piranhas ficam loucas quando cheiram sangue. Elas podem pular pra fora da água pra te pegar!
-		Underwater: A água tá te atrapalhando? Nunca tive problema com ela, pessoalmente... Você já tentou respirar água ao invés de ar?
-		Underworld: O submundo ficou bem mais quente desde a última vez que eu visitei. Eu ouvi dizer que uma caveira de obsidiana te ajuda a não queimar até a morte!
-		SpaceSuffocation: Quer ter uma competição de segurar o fôlego? O espaço seria perfeito. Não, eu não vou trapacear respirando água ao invés de ar, ou usando equipamento de mergulho!
-		UndergroundShadowHands: Tem medo do escuro? Não? Você deveria ter! Eu ouvi um rumor de um monstro que pega pessoas no subterrâneo... assustador. Fique longe da escuridão!
-		UndergroundHallow: Essa é uma cara engraçada que você tá fazendo... o consagrado subterrâneo está te cegando? Permaneça em áreas mais escuras para mitigar os efeitos!
-		LifeFruit: Se você me perguntar, a Plantera realmente tá largada. Uma dieta de Clorofita e Fruta da vida não é TÃO saudável! Por que você não ajuda ela a emagrecer?
-		CactusDamage: Esses cactus podem ser bem pontudos! Se sentindo picado? Tente se encantar com essência de cactus e tente de novo!
-		RainLightning: Cuidado com os trovões ao chover. É bom ter um guarda-chuva para que você não fique exposto e todo molhado!
 	}
 
 	WoTGDialogue: {
@@ -301,7 +278,7 @@ Deviantt: {
 		// RiftEclipse3: "[{0} hums to herself, unconcerned with her surroundings.]"
 		// RiftEclipse4: Y'know, I wonder how this will affect the trout population.
 		// RiftEclipseAlien: I think I read an unfiction project like this once. Where are the aliens? {0}
-		// RiftEclipseAlienExtension: WHAT DO YOU MEAN YOU ALREADY FOUGHT THEM??
+		// RiftEclipseAlienExtension: Oh... you already fought them!
 		// Solyn: That other magical girl? Oh, you mean the star one? What about her? You better not be spending any of my future gold coi- I Mean Your Hard Earned Money over there.
 	}
 

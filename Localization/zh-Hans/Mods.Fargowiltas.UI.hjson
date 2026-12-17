@@ -12,59 +12,59 @@ StatSheet: {
 	PermaUpgrade: 永久升级
 	// combat
 	Combat: 战斗
-	ArmorPenetration: "护甲穿透：{0}"
-	Life: "生命值上限：{0}"
-	LifeRegen: "生命再生：{0}/秒"
-	Defense: "防御力：{0}"
-	KnockbackImmunity: "击退免疫：{0}"
-	Aggro: "仇恨：{0}"
-	DamageReduction: "伤害减免：{0}%"
+	ArmorPenetration: 护甲穿透：{0}
+	Life: 生命值上限：{0}
+	LifeRegen: 生命再生：{0}/秒
+	Defense: 防御力：{0}
+	KnockbackImmunity: 击退免疫：{0}
+	Aggro: 仇恨：{0}
+	DamageReduction: 伤害减免：{0}%
 	// movement
 	Movement: 移动
-	MovementSpeed: "移动速度：{0}%"
-	MaxSpeed: "最大速度：{0} mph"
-	Acceleration: "加速度：{0}%"
-	Deceleration: "减速度：{0}%"
-	WingTime: "飞行时间：{0}"
+	MovementSpeed: 移动速度：{0}%
+	MaxSpeed: 最大速度：{0} mph
+	Acceleration: 加速度：{0}%
+	Deceleration: 减速度：{0}%
+	WingTime: 飞行时间：{0}
 	WingTimeMoreThan60Sec: 无限
 	WingTimeActual: "{0}秒"
-	WingMaxSpeed: "最大飞行速度：{0} mph"
-	WingAscentModifier: "翅膀上升修正：{0}"
+	WingMaxSpeed: 最大飞行速度：{0} mph
+	WingAscentModifier: 翅膀上升修正：{0}
 	// utility
 	Utility: 辅助
-	Luck: "运气：{0}"
-	BattleCry: "号角效果：{0}"
-	FishingQuests: "已完成渔夫任务：{0}"
-	MiningSpeed: "挖掘速度：{0}%"
-	ExtraPlacementRange: "额外放置范围：{0}"
-	PlacementSpeed: "放置速度：{0}%"
-	SpawnRate: "生成率：{0}%"
-	MaxSpawns: "最大生成数量：{0}"
+	Luck: 运气：{0}
+	BattleCry: 号角效果：{0}
+	FishingQuests: 已完成渔夫任务：{0}
+	MiningSpeed: 挖掘速度：{0}%
+	ExtraPlacementRange: 额外放置范围：{0}
+	PlacementSpeed: 放置速度：{0}%
+	SpawnRate: 生成率：{0}%
+	MaxSpawns: 最大生成数量：{0}
 	// melee
 	Melee: 近战
-	MeleeDamage: "近战伤害：{0}%"
-	MeleeCritical: "近战暴击率：{0}%"
-	MeleeSpeed: "近战攻速：{0}%"
-	MeleeSize: "近战武器大小：{0}%"
+	MeleeDamage: 近战伤害：{0}%
+	MeleeCritical: 近战暴击率：{0}%
+	MeleeSpeed: 近战攻速：{0}%
+	MeleeSize: 近战武器大小：{0}%
 	// ranged
 	Ranged: 远程
-	RangedDamage: "远程伤害：{0}%"
-	RangedCritical: "远程暴击率：{0}%"
+	RangedDamage: 远程伤害：{0}%
+	RangedCritical: 远程暴击率：{0}%
 	// magic
 	Magic: 魔法
-	MagicDamage: "魔法伤害：{0}%"
-	MagicCritical: "魔法暴击率：{0}%"
-	Mana: "魔力值上限：{0}"
-	ManaRegen: "魔力再生：{0}/秒"
-	ManaCostReduction: "魔力消耗降低：{0}%"
+	MagicDamage: 魔法伤害：{0}%
+	MagicCritical: 魔法暴击率：{0}%
+	Mana: 魔力值上限：{0}
+	ManaRegen: 魔力再生：{0}/秒
+	ManaCostReduction: 魔力消耗降低：{0}%
 	//summon
 	Summon: 召唤
-	SummonDamage: "召唤伤害：{0}%"
+	SummonDamage: 召唤伤害：{0}%
 	StatFraction: "{0}/{1}"
-	Minions: "仆从：{0}"
-	Sentries: "哨兵：{0}"
-	WhipSpeed: "鞭子速度：{0}%"
-	WhipLength: "鞭子长度：{0}%"
+	Minions: 仆从：{0}
+	Sentries: 哨兵：{0}
+	WhipSpeed: 鞭子速度：{0}%
+	WhipLength: 鞭子长度：{0}%
 	// pin
 	PinTooltip: 按住Alt单击以固定到信息显示
 	UnpinTooltip: 按住Alt单击以取消固定
@@ -136,7 +136,7 @@ LumberJack: {
 	CritterTitle: 可获得的小动物
 	Purchase: 购买
 	ItemHoverTitle: 可能掉落：
-	ItemHoverRoll: "战利品表将抽取{0}次"
+	ItemHoverRoll: 战利品表将抽取{0}次
 	MissingPylon: 你必须建造更多晶塔！
 	Buy: 购买树木宝藏
 }
@@ -144,20 +144,20 @@ LumberJack: {
 SearchText: 搜索……
 // Battle & Calming are in Items.BattleCry
 BattleCryNone: 关闭
-SavedToSlot: "已保存切换设置到自定义方案{0}！"
-NoTogglesFound: "在自定义方案{0}中未找到任何切换设置。"
+SavedToSlot: 已保存切换设置到自定义方案{0}！
+NoTogglesFound: 在自定义方案{0}中未找到任何切换设置。
 TurnAllTogglesOff: 关闭所有切换项
 TurnAllTogglesOn: 开启所有切换项
 SomeEffectsPreset: 部分效果预设
 MinimalEffectsPreset: 最少效果预设
-CustomPreset: "自定义预设{0}（右键单击保存）"
+CustomPreset: 自定义预设{0}（右键单击保存）
 DisplayAll: 显示全部
 DisplayEquipped: 显示已激活
 NoToggles: 未装备任何可切换的效果！
 // Reforge UI
 InsertText: 将物品放在此处进行重铸
 ReforgeCost: 重铸费用
-AutoStatus: "自动："
+AutoStatus: 自动：
 ClearPrefixes: 单击停用
 PlacementRange: 放置范围：
 ChizardItemInsert: 将物品存入附近箱子
@@ -167,11 +167,11 @@ PotionCooler: {
 	Maxed: 这种药水的效果已达上限！
 	Enabled: "[c/9999FF:{0}] 效果当前为[c/77FF77:已启用]。"
 	Disabled: "[c/9999FF:{0}] 效果当前为[c/FF7777:已禁用]。"
-	Progress: "进度（{0}%）"
-	MaxEffect: "堆叠达到上限时，提供[c/9999FF:{0}]效果。"
+	Progress: 进度（{0}%）
+	MaxEffect: 堆叠达到上限时，提供[c/9999FF:{0}]效果。
 	FlaskWarn: "[c/FFFF99:警告：]同时只能激活一种药剂瓶！（当前激活：{0}）"
 	Store: 存放
-	Completion: "还需{0}个即可完成"
+	Completion: 还需{0}个即可完成
 	EnableAll: 全部启用
 	DisableAll: 全部禁用
 }

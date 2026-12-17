@@ -31,9 +31,9 @@ IceGolemDown: 困难模式下击败冰雪巨人后
 SandDown: 困难模式下击败沙尘精后
 DevilDown: 困难模式下击败红魔鬼后
 BloodFishDown: 击败游荡眼球怪鱼或僵尸人鱼后
-// BloodFish2Down: After defeating a Hemogoblin Shark or Blood Eel, In hardmode
+BloodFish2Down: 困难模式下击败血红哥布林鲨或血鳗后
 BloodNautDown: 困难模式下击败恐惧鹦鹉螺后
-// SummonerDown: After defeating a Goblin Warlock and the Goblin Army, In hardmode
+SummonerDown: 困难模式下击败哥布林术士和哥布林军队后
 PirateDown: 困难模式下在海盗入侵中击败海盗船长后
 NailheadDown: 在所有机械Boss被击败后击败钉头
 MothronDown: 在所有机械Boss被击败后击败蛾怪
@@ -50,7 +50,7 @@ Angler15: 完成15个渔夫任务
 Angler20: 完成20个渔夫任务
 Angler25: 完成25个渔夫任务
 Angler30: 完成30个渔夫任务
-// InRockOrDirtLayerHeight: While underground, Not in Dungeon or Desert biome
+InRockOrDirtLayerHeight: 身处地下，但不在地牢或沙漠生物群落时
 Seeds: 在背包里有一把使用种子作为弹药的武器
 RedHusk: 获得一个红外壳后
 OrangeBloodroot: 获得一个橙血根草后
@@ -65,6 +65,6 @@ PurpleMucos: 获得一个紫粘液后
 VioletHusk: 获得一个蓝紫外壳后
 PinkPricklyPear: 获得一个粉仙人掌果后
 BlackInk: 获得一个黑墨水后
-// OwnsRegionalWood: After having picked up the regional wood
-// BloodEelDown: Mods.Fargowiltas.Conditions.BloodEelDown
-// BloodGoblinDown: Mods.Fargowiltas.Conditions.BloodGoblinDown
+OwnsRegionalWood: 拾取过当地木材后
+BloodEelDown: 击败血鳗后
+BloodGoblinDown: 击败血红哥布林鲨后

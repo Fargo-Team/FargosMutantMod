@@ -2,125 +2,125 @@ FargoServerConfig: {
 	DisplayName: 服务器端配置
 
 	Headers: {
-		// Gameplay: Gameplay Changes
-		// Content: New Content
-		// WorldStates: World States
+		Gameplay: 游戏性改动
+		Content: 新增内容
+		WorldStates: 世界状态
 		StatMultipliers: 数据倍率
 		Misc: 杂项
 	}
 
 	UnlimitedAmmo: {
 		Label: "[i:771] 在困难模式中，背包中的某种弹药堆叠多于3996时不消耗"
-		// Tooltip: Ammunition is not consumed if you have a stack of at least 3996, in Hardmode.
+		Tooltip: 困难模式下，若某种弹药堆叠数量不少于3996，则不消耗。
 	}
 
 	UnlimitedConsumableWeapons: {
 		Label: "[i:42] 在困难模式中，某种消耗品武器堆叠多于3996时不消耗"
-		// Tooltip: All consumable weapons are not consumed if you have a stack of at least 3996, in Hardmode.
+		Tooltip: 困难模式下，若某种消耗品武器堆叠数量不少于3996，则不消耗。
 	}
 
 	PotionCooler: {
-		// Label: "[i:Fargowiltas/PotionCooler] Potion Cooler"
-		// Tooltip: Enables the Potion Cooler that stores potions to provide infinite buffs to all players.
+		Label: "[i:Fargowiltas/PotionCooler] 药水冷藏箱"
+		Tooltip: 启用可存放药水的药水冷藏箱，为所有玩家提供无限增益。
 	}
 
 	UnlimitedPotionBuffs: {
-		// Label: "[i:292] Unlimited Potions at High Stack"
-		// Tooltip: Whether potions with buff durations of at least 2 minutes should be granted infinitely when at high stack, when carried or stored in the Potion Cooler.
+		Label: "[i:292] 高堆叠时无限药水"
+		Tooltip: 当药水的增益持续时间至少为2分钟，且在高堆叠状态下携带或存放在药水冷藏箱中时，是否无限提供其增益。
 	}
 
 	UnlimitedPotionBuffsAmount: {
-		// Label: "[i:292] Unlimited Potion Stack"
-		// Tooltip: Stack size of potions that must be carried or stored in the Potion Cooler to grant infinite buffs.
+		Label: "[i:292] 无限药水堆叠数量"
+		Tooltip: 携带或存放在药水冷藏箱中的药水需要达到多少堆叠数量才能提供无限增益。
 	}
 
 	EasySummons: {
-		// Label: "[i:Fargowiltas/SuspiciousSkull] Improved Boss Summons"
-		// Tooltip: Boss and event summon items ignore requirements and set the time to meet their requirements.
+		Label: "[i:Fargowiltas/SuspiciousSkull] 便捷Boss召唤"
+		Tooltip: Boss和事件召唤物品会忽略使用条件，并将时间调整至满足其条件。
 	}
 
 	BossZen: {
-		// Label: "[i:3117] Disable Enemy Spawns During Boss Fights"
-		// Tooltip: Enemy spawns are completely suppressed while a boss is active.
+		Label: "[i:3117] Boss战时禁止敌怪生成"
+		Tooltip: Boss存活期间完全抑制敌怪生成。
 	}
 
 	AnglerQuestInstantReset: {
-		// Label: "[i:2374] Angler Quest Instant Refresh"
-		// Tooltip: Angler quests instantly refresh when you complete an Angler quest.
+		Label: "[i:2374] 渔夫任务立即刷新"
+		Tooltip: 完成渔夫任务时，渔夫任务会立即刷新。
 	}
 
 	ExtraLures: {
 		Label: "[i:2373] 钓鱼竿有额外鱼线"
-		// Tooltip: Some higher tier Fishing Rods grant extra lures.
+		Tooltip: 部分高级钓鱼竿会提供额外鱼线。
 	}
 
 	FasterLavaFishing: {
 		Label: "[i:4881] 岩浆中钓鱼速度加快"
-		// Tooltip: Increases the speed of fishing in Lava liquid.
+		Tooltip: 提高在岩浆中钓鱼的速度。
 	}
 
 	Fountains: {
 		Label: "[i:909] 喷泉改变生物群落"
-		// Tooltip: Fountains cause the nearby area to count as their associated biome.
+		Tooltip: 喷泉会使附近区域被视为其对应的生物群落。
 	}
 
 	PermanentStationsNearby: {
 		Label: "[i:3198] 自动获得附近的永久性增益站效果"
-		// Tooltip: Stations (like Bewitching Table or Sharpening Station) automatically grant their infinite buffs to nearby players.
+		Tooltip: 施法桌、利器站等增益站会自动为附近玩家提供其无限增益。
 	}
 
 	TorchGodEX: {
 		Label: "[i:5043] 火把神的恩宠自动替换放置的火把和已放置的火把"
-		// Tooltip: Obeys true torch luck, which may differ from Torch God's Favor. For example, swaps to Bone Torches to increase luck where other torches are not applicable.
+		Tooltip: 遵循真实的火把运气，这可能与火把神的恩宠有所不同。例如，当其他火把不适用时，会替换为骨火把以提高运气。
 	}
 
 	BannerRecipes: {
 		Label: "[i:1683] 旗帜合成表"
-		// Tooltip: Adds recipes to convert banners into rare items dropped by the banner's enemy. Prevents statue spawned enemies from incrementing banner counts.
+		Tooltip: 添加将旗帜转化为该旗帜对应敌怪掉落的稀有物品的配方。同时阻止雕像生成的敌怪增加旗帜计数。
 	}
 
 	ContainerRecipes: {
-		// Label: "[i:WoodenCrate] Container Recipes"
-		// Tooltip: Adds recipes to convert Crates, Treasure Bags, Herb Bags, and other containers to various items that can drop from them.
+		Label: "[i:WoodenCrate] 容器配方"
+		Tooltip: 添加将板条箱、宝藏袋、草药袋及其他容器转化为其中可掉落的各种物品的配方。
 	}
 
 	MiscRecipes: {
-		// Label: "[i:Wood] Miscellaneous Recipes"
-		// Tooltip: Adds various miscellaneous recipes.
+		Label: "[i:Wood] 杂项配方"
+		Tooltip: 添加各种杂项配方。
 	}
 
 	NPCSales: {
-		// Label: "[i:267] Extra Town NPC Sales"
-		// Tooltip: Adds extra item sales to various NPCs.
+		Label: "[i:267] 城镇NPC额外售卖"
+		Tooltip: 为各种NPC添加额外的物品售卖。
 	}
 
 	CatchNPCs: {
 		Label: "[i:267] 可以抓城镇NPC"
-		// Tooltip: Adds the ability to catch NPCs with a Bug Net, move them around in your inventory, and place them down wherever you want.
+		Tooltip: 添加用捕虫网捕捉NPC的能力，让你可以把他们放进物品栏中移动，并放置到任意想要的位置。
 	}
 
 	Mutant: {
-		// Label: "[h:Fargowiltas/Mutant] [c/ffffff:{$Mods.Fargowiltas.NPCs.Mutant.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+		Label: "[h:Fargowiltas/Mutant] [c/ffffff:{$Mods.Fargowiltas.NPCs.Mutant.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
 		Tooltip: ""
 	}
 
 	Abom: {
-		// Label: "[h:Fargowiltas/Abominationn] [c/ffffff:{$Mods.Fargowiltas.NPCs.Abominationn.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+		Label: "[h:Fargowiltas/Abominationn] [c/ffffff:{$Mods.Fargowiltas.NPCs.Abominationn.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
 		Tooltip: ""
 	}
 
 	Devi: {
-		// Label: "[s:Fargowiltas/Deviantt_Head_Hatless] [c/ffffff:{$Mods.Fargowiltas.NPCs.Deviantt.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+		Label: "[s:Fargowiltas/Deviantt_Head_Hatless] [c/ffffff:{$Mods.Fargowiltas.NPCs.Deviantt.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
 		Tooltip: ""
 	}
 
 	Lumber: {
-		// Label: "[h:Fargowiltas/LumberJack] [c/ffffff:{$Mods.Fargowiltas.NPCs.LumberJack.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+		Label: "[h:Fargowiltas/LumberJack] [c/ffffff:{$Mods.Fargowiltas.NPCs.LumberJack.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
 		Tooltip: ""
 	}
 
 	Squirrel: {
-		// Label: "[h:Fargowiltas/Squirrel] [c/ffffff:{$Mods.Fargowiltas.NPCs.Squirrel.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+		Label: "[h:Fargowiltas/Squirrel] [c/ffffff:{$Mods.Fargowiltas.NPCs.Squirrel.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
 		Tooltip: ""
 	}
 
@@ -163,43 +163,43 @@ FargoServerConfig: {
 	}
 
 	BossApplyToAllWhenAlive: {
-		// Label: "[i:SuspiciousLookingEye] Boss Multipliers Apply Universally"
+		Label: "[i:SuspiciousLookingEye] Boss倍率全局生效"
 		Tooltip: Boss生命值和伤害倍率除了对Boss生效外，也对Boss存活时的所有敌怪生效
 	}
 
 	PiggyBankAcc: {
-		// Label: "[i:87] Information and Construction Item Effects Work in Piggy Bank"
-		// Tooltip: Allows items such as PDA components, Paint Sprayer, and Encumbering Stone to provide their effects while in the Piggy Bank.
+		Label: "[i:87] 信息与建筑类物品效果在猪猪存钱罐中生效"
+		Tooltip: 允许诸如PDA组件、喷漆器和负重石等物品在猪猪存钱罐中时也提供效果。
 	}
 
 	ModdedPiggyBankAcc: {
-		// Label: "[i:87] Modded Item Inventory Effects Work in Piggy Bank"
-		// Tooltip: Allows modded item effects provided while in the inventory to also work while in the Piggy Bank.
+		Label: "[i:87] 模组物品栏效果在猪猪存钱罐中生效"
+		Tooltip: 允许在物品栏中生效的模组物品效果在猪猪存钱罐中同样生效。
 	}
 
 	StalkerMoneyTrough: {
 		Label: "[i:3213] 钱币槽跟随玩家"
-		// Tooltip: The Money Trough follows you around in the world.
+		Tooltip: 钱币槽会在世界中跟随你。
 	}
 
 	RottenEggs: {
 		Label: "[i:1809] 强力臭蛋（秒杀城镇NPC）"
-		// Tooltip: Drastically increases the damage that Rotten Eggs deal to NPCs.
+		Tooltip: 大幅提高臭蛋对NPC造成的伤害。
 	}
 
 	SaferBoundNPCs: {
-		// Label: "[i:1274] Rescuable Town NPCs Take No Damage"
-		// Tooltip: Prevents rescuable Town NPCs from being damaged and killed by enemies.
+		Label: "[i:1274] 可救援的城镇NPC不受伤害"
+		Tooltip: 防止可救援的城镇NPC被敌怪伤害和杀死。
 	}
 
 	ExtractSpeed: {
 		Label: "[i:997] 增加提炼机速度"
-		// Tooltip: Drastically increases the use speed of items on the Extractinator.
+		Tooltip: 大幅提高在提炼机上使用物品的速度。
 	}
 
 	PylonsIgnoreEvents: {
 		Label: "[i:4876] 事件期间可以使用晶塔"
-		// Tooltip: Allows using Pylons even if an Event is active.
+		Tooltip: 即使事件正在进行，也允许使用晶塔。
 	}
 
 	SafeTerraformers: {
@@ -217,23 +217,23 @@ FargoServerConfig: {
 	}
 
 	ExtraBuffSlots: {
-		// Label: "[i:IronskinPotion] Extra Buff Slots"
-		// Tooltip: Grants 22 additional buff slots for all players.
+		Label: "[i:IronskinPotion] 额外增益栏位"
+		Tooltip: 为所有玩家额外提供22个增益栏位。
 	}
 
 	AnglerQuestPity: {
-		// Label: "[i:AnglerTackleBag] Angler Quest Pity"
-		// Tooltip: Makes the Angler give his important items at certain quests if he hasn't rewarded them yet.
+		Label: "[i:AnglerTackleBag] 渔夫任务保底"
+		Tooltip: 如果渔夫尚未奖励过他的重要物品，会在完成特定任务时给予这些物品。
 	}
 
 	InstantItems: {
-		// Label: "[i:Dynamite] Instant Items"
-		// Tooltip: Enables/disables Instant items, such as the Instahouse, Instabridge, and Instavator.
+		Label: "[i:Dynamite] 即时物品"
+		Tooltip: 启用/禁用即时物品，例如快速房屋、速建平台和地狱直通车。
 	}
 
 	FasterBedSpeed: {
-		// Label: "[i:Bed] Faster Bed Speed"
-		// Tooltip: Changes how much sleeping in bed speeds up the game.
+		Label: "[i:Bed] 更快的床加速"
+		Tooltip: 调整在床上睡觉时加快游戏时间流逝的幅度。
 	}
 }
 
@@ -241,109 +241,109 @@ FargoClientConfig: {
 	DisplayName: 客户端配置
 
 	AutoReforge: {
-		// Label: "[s:Fargowiltas/Reforge] Automatic Reforge"
-		// Tooltip: Modifies the Goblin Tinkerer's reforge menu to include the ability to automatically reforge until a desired prefix is rolled.
+		Label: "[s:Fargowiltas/Reforge] 自动重铸"
+		Tooltip: 修改哥布林工匠的重铸菜单，添加自动重铸功能，直到出现所需的前缀为止。
 	}
 
 	ExpandedTooltips: {
-		// Label: "[i:171] Tooltips Indicating Mutant Mod Changes"
-		/* Tooltip:
+		Label: "[i:171] 显示突变体模组改动提示"
+		Tooltip:
 			'''
-			Adds tooltip lines to items which gain new or modified effects from Fargo's Mutant.
-			Also adds tooltip lines to items which are sold by a Town NPC.
-			''' */
+			为获得本模组新增或修改效果的物品添加提示行。
+			同时为城镇NPC出售的物品添加提示行。
+			'''
 	}
 
 	ExactTooltips: {
-		// Label: "[i:171] Tooltips Display Exact Item Speed and Knockback"
-		/* Tooltip:
+		Label: "[i:171] 显示物品的精确速度与击退"
+		Tooltip:
 			'''
-			Weapon tooltips will display their exact item speed and knockback in parentheses.
-			Note that item speed is listed in use time, meaning bigger number = slower.
-			''' */
+			武器提示将显示其精确的物品速度与击退，并括在括号中。
+			注意：物品速度以使用时间表示，数值越大代表越慢。
+			'''
 	}
 
 	DoubleTapDashDisabled: {
-		// Label: "[i:3097] Disable Double-Tap for Dashes"
+		Label: "[i:3097] 禁用双击冲刺"
 		Tooltip: 禁用后双击方向键无法再触发冲刺。无论此配置开或关，单独设置的冲刺键都不会受到影响。
 	}
 
 	DoubleTapSetBonusDisabled: {
-		// Label: "[i:3776] Disable Double-Tap for Set Bonuses"
+		Label: "[i:3776] 禁用双击触发套装奖励"
 		Tooltip: 禁用后双击下键无法再触发套装或饰品效果。无论此配置开或关，单独设置的饰品/套装奖励键都不会受到影响。
 	}
 
 	DebuffOpacity: {
 		Label: "[i:1612] 头顶显示减益的最大不透明度"
-		// Tooltip: Controls the opacity of the Debuff Display.
+		Tooltip: 控制减益显示的不透明度。
 	}
 
 	DebuffFaderRatio: {
 		Label: "[i:1612] 头顶显示减益随时间衰减的强度"
-		/* Tooltip:
+		Tooltip:
 			'''
-			Controls the opacity of the Debuff Display's fade as a debuff expires.
-			Set to 0 to disable fading entirely.
-			''' */
+			控制减益即将结束时减益显示淡出的不透明度。
+			设为0可完全禁用淡出效果。
+			'''
 	}
 
 	HideTogglerWhenInventoryIsClosed: {
-		// Label: "[s:Fargowiltas/SoulToggler] Only Show Toggler Menu When Inventory is Open"
-		// Tooltip: Automatically hides the toggle menu when the inventory is closed.
+		Label: "[s:Fargowiltas/SoulToggler] 仅在打开物品栏时显示切换菜单"
+		Tooltip: 关闭物品栏时自动隐藏切换菜单。
 	}
 
 	ToggleSearchReset: {
-		// Label: "[s:Fargowiltas/SoulToggler] Toggle Menu Resets Search Bar When Closed"
-		// Tooltip: Toggle whether the toggle menu's search bar persists or is reset when closed.
+		Label: "[s:Fargowiltas/SoulToggler] 关闭时重置切换菜单搜索栏"
+		Tooltip: 切换关闭菜单时搜索栏是保留还是重置。
 	}
 
 	TransparentFriendlyProjectiles: {
 		Label: "[i:1309] 友好弹幕不透明度"
-		// Tooltip: Use with vanilla setting for Quality at Medium or Low for best results.
+		Tooltip: 与游戏原版设置中的“画质”搭配，设为中或低时效果最佳。
 	}
 
 	MultiplayerDeathSpectate: {
-		// Label: "[i:3230] Multiplayer Death Spectate"
-		/* Tooltip:
+		Label: "[i:3230] 多人模式死亡观战"
+		Tooltip:
 			'''
-			Allows for dead players to spectate other players in multiplayer.
-			Using left-click and right-click will cycle between active players to spectate.
-			''' */
+			允许多名死亡玩家在多人模式中观战其他玩家。
+			使用鼠标左键和右键可在存活的玩家之间切换观战目标。
+			'''
 	}
 
 	DisableAllScopeView: {
-		// Label: "[i:RifleScope][i:SniperRifle] Toggle All Scoped Binocular Views"
-		// Tooltip: Allows toggling Scoped Binocular Views.
+		Label: "[i:RifleScope][i:SniperRifle] 切换所有瞄准镜双目视图"
+		Tooltip: 允许切换瞄准镜双目视图。
 	}
 
 	Headers: {
-		// UserInterface: User Interface
-		// Misc: Miscellaneous
+		UserInterface: 用户界面
+		Misc: 杂项
 	}
 
 	AnimatedRecipeGroups: {
-		// Label: "[i:9] Animated Recipe Groups"
-		// Tooltip: Whether recipe group sprites should flip through the viable items in the recipe group when displayed.
+		Label: "[i:9] 动态合成组图标"
+		Tooltip: 显示配方组时，其图标是否在组内可用物品之间轮播。
 	}
 
 	HideUnlimitedBuffs: {
-		// Label: "[i:292] Hide Unlimited Buffs in Tray"
-		// Tooltip: Buff effects which are granted infinitely are not displayed in the buff tray below the hotbar.
+		Label: "[i:292] 在增益栏中隐藏无限增益"
+		Tooltip: 无限提供的增益效果不会显示在快捷栏下方的增益图标栏中。
 	}
 
 	NoTransparentPets: {
-		// Label: "[i:2019] No Transparent Pets"
-		// Tooltip: If true, pets become exempt from friendly projectile transparency.
+		Label: "[i:2019] 宠物不透明"
+		Tooltip: 若启用，宠物将不受友方弹幕透明效果影响。
 	}
 
 	DebuffDisplayMode: {
-		// Label: "[i:1612] Debuff Display Mode"
-		// Tooltip: ""
+		Label: "[i:1612] 减益显示模式"
+		Tooltip: ""
 	}
 
 	DebuffDisplayPosition: {
-		// Label: "[i:1612] Debuff Display Position"
-		// Tooltip: ""
+		Label: "[i:1612] 减益显示位置"
+		Tooltip: ""
 	}
 }
 
@@ -352,94 +352,94 @@ SeasonSelections: {
 
 	Normal: {
 		Label: 正常
-		// Tooltip: ""
+		Tooltip: ""
 	}
 
 	AlwaysOn: {
 		Label: 常开
-		// Tooltip: ""
+		Tooltip: ""
 	}
 
 	AlwaysOff: {
 		Label: 常关
-		// Tooltip: ""
+		Tooltip: ""
 	}
 }
 
 Common.CanSpawn: 可以生成
 
 ScopedBinocularViews: {
-	// Tooltip: Scoped Binocular Views
+	Tooltip: 瞄准镜双目视图
 
 	AllDisabled: {
-		// Label: All Disabled
-		// Tooltip: Disables the Rifle Scope and Sniper Rifle binocular views
+		Label: 全部禁用
+		Tooltip: 禁用步枪瞄准镜和狙击步枪的双目视图
 	}
 
 	RifleScopeAccessoryDisabled: {
-		// Label: Rifle Scope
-		// Tooltip: Disables the Rifle Scope binocular view
+		Label: 步枪瞄准镜
+		Tooltip: 禁用步枪瞄准镜的双目视图
 	}
 
 	SniperRifleScopeDisabled: {
-		// Label: Sniper Rifle
-		// Tooltip: Disables the Sniper Rifle binocular view
+		Label: 狙击步枪
+		Tooltip: 禁用狙击步枪的双目视图
 	}
 
 	AllEnabled: {
-		// Label: All Enabled
-		// Tooltip: Does not change scoped binocular view behaviour
+		Label: 全部启用
+		Tooltip: 不改变瞄准镜双目视图的行为
 	}
 }
 
 UnlimitedBuffSelections: {
-	// Tooltip: ""
+	Tooltip: ""
 
 	On: {
-		// Label: Always
-		// Tooltip: ""
+		Label: 始终
+		Tooltip: ""
 	}
 
 	BossOnly: {
-		// Label: During bossfights
-		// Tooltip: Only enabled while any boss is alive
+		Label: Boss战期间
+		Tooltip: 仅在任何Boss存活时启用
 	}
 
 	Off: {
-		// Label: Off
-		// Tooltip: ""
+		Label: 关闭
+		Tooltip: ""
 	}
 }
 
 DebuffDisplayMode: {
-	// Tooltip: Whether Debuffs should be displayed near the player
+	Tooltip: 是否在玩家附近显示减益
 
 	Disabled: {
-		// Label: Disabled
-		// Tooltip: Debuffs will not be displayed near the player
+		Label: 禁用
+		Tooltip: 减益不会显示在玩家附近
 	}
 
 	Icon: {
-		// Label: Icon Only
-		// Tooltip: Debuffs will be displayed near the player
+		Label: 仅图标
+		Tooltip: 减益会显示在玩家附近
 	}
 
 	IconTimer: {
-		// Label: Icon and Timer
-		// Tooltip: Debuffs will be displayed near the player and feature a timer
+		Label: 图标与计时
+		Tooltip: 减益会显示在玩家附近并带有计时器
 	}
 }
 
 DebuffDisplayPosition: {
-	// Tooltip: Dictates where the Debuff Display is positioned
+	Tooltip: 决定减益显示的位置
 
 	Top: {
-		// Label: Top
-		// Tooltip: Debuffs are displayed above the player
+		Label: 顶部
+		Tooltip: 减益显示在玩家上方
 	}
 
 	Bottom: {
-		// Label: Bottom
-		// Tooltip: Debuffs are displayed below the player
+		Label: 底部
+		Tooltip: 减益显示在玩家下方
 	}
 }

@@ -1,4 +1,4 @@
 Sandstorm: {
-	// Keyword: Sandstorm
-	// Description: Summonable via [i:Fargowiltas/ForbiddenScarab] sold by [h:Fargowiltas/Abominationn]
+	Keyword: 沙尘暴
+	Description: 可通过 [i:Fargowiltas/ForbiddenScarab] 召唤，该物品由 [h:Fargowiltas/Abominationn] 出售
 }

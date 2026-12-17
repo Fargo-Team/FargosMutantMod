@@ -1090,17 +1090,17 @@ WoodenToken: {
 }
 
 AbominationnBody: {
-	DisplayName: Тело Отвратта
+	DisplayName: Отвратительный плащ
 	Tooltip: ""
 }
 
 AbominationnMask: {
-	DisplayName: Маска Отвратта
+	DisplayName: Отвратительная шляпа
 	Tooltip: ""
 }
 
 AbominationnPants: {
-	DisplayName: Штаны Отвратта
+	DisplayName: Отвратительные штаны
 	Tooltip: ""
 }
 
@@ -1125,7 +1125,7 @@ LumberHat: {
 }
 
 LumberjackBody: {
-	DisplayName: Тело древопила
+	DisplayName: Рубашка древопила
 	Tooltip: ""
 }
 

@@ -35,7 +35,6 @@ public class ElementalAssembler : ModItem
     {
         CreateRecipe()
             .AddIngredient<GizmoParts>(5)
-            .AddIngredient(ItemID.Bone, 5)
             .AddIngredient(ItemID.AlchemyTable)
             .AddIngredient(ItemID.TinkerersWorkshop)
             .AddIngredient(ItemID.ImbuingStation)

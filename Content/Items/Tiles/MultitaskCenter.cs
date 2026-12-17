@@ -35,7 +35,6 @@ public class MultitaskCenter : ModItem
     {
         CreateRecipe()
             .AddIngredient<GizmoParts>(5)
-            .AddRecipeGroup(RecipeGroupID.IronBar, 5)
             .AddIngredient(ItemID.WorkBench)
             .AddIngredient(ItemID.HeavyWorkBench)
             .AddIngredient(ItemID.Furnace)

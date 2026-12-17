@@ -845,14 +845,6 @@ public class FargoGlobalNPC : GlobalNPC
         }
     }
 
-    public override void ModifyHitByProjectile(NPC npc, Projectile projectile, ref NPC.HitModifiers modifiers)
-    {
-        if (FargoServerConfig.Instance.RottenEggs && projectile.type == ProjectileID.RottenEgg && npc.townNPC)
-        {
-            modifiers.FinalDamage *= 20;
-        }
-    }
-
     public override void OnChatButtonClicked(NPC npc, bool firstButton)
     {
         // No angler check enables luiafk compatibility

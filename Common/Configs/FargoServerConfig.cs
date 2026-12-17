@@ -152,9 +152,6 @@ public sealed class FargoServerConfig : ModConfig
     public bool StalkerMoneyTrough;
 
     [DefaultValue(true)]
-    public bool RottenEggs;
-
-    [DefaultValue(true)]
     public bool SaferBoundNPCs;
 
     [DefaultValue(true)]

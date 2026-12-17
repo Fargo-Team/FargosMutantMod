@@ -174,11 +174,6 @@ FargoServerConfig: {
 		Tooltip: The Money Trough follows you around in the world.
 	}
 
-	RottenEggs: {
-		Label: "[i:1809] Powerful Rotten Eggs"
-		Tooltip: Drastically increases the damage that Rotten Eggs deal to NPCs.
-	}
-
 	SaferBoundNPCs: {
 		Label: "[i:1274] Rescuable Town NPCs Take No Damage"
 		Tooltip: Prevents rescuable Town NPCs from being damaged and killed by enemies.

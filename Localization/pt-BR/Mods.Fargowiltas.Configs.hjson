@@ -174,11 +174,6 @@ FargoServerConfig: {
 		Tooltip: ""
 	}
 
-	RottenEggs: {
-		Label: "[i:1809] Ovos podres poderosos"
-		Tooltip: ""
-	}
-
 	SaferBoundNPCs: {
 		Label: "[i:1274] NPCs de cidade resgatáveis não recebem danos"
 		Tooltip: ""

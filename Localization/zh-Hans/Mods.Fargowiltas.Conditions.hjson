@@ -33,7 +33,7 @@ DevilDown: 困难模式下击败红魔鬼后
 BloodFishDown: 击败游荡眼球怪鱼或僵尸人鱼后
 // BloodFish2Down: After defeating a Hemogoblin Shark or Blood Eel, In hardmode
 BloodNautDown: 困难模式下击败恐惧鹦鹉螺后
-SummonerDown: 困难模式下在哥布林入侵中击败哥布林术士后
+// SummonerDown: After defeating a Goblin Warlock and the Goblin Army, In hardmode
 PirateDown: 困难模式下在海盗入侵中击败海盗船长后
 NailheadDown: 在所有机械Boss被击败后击败钉头
 MothronDown: 在所有机械Boss被击败后击败蛾怪
@@ -50,7 +50,7 @@ Angler15: 完成15个渔夫任务
 Angler20: 完成20个渔夫任务
 Angler25: 完成25个渔夫任务
 Angler30: 完成30个渔夫任务
-InRockOrDirtLayerHeight: 在地下时
+// InRockOrDirtLayerHeight: While underground, Not in Dungeon or Desert biome
 Seeds: 在背包里有一把使用种子作为弹药的武器
 RedHusk: 获得一个红外壳后
 OrangeBloodroot: 获得一个橙血根草后

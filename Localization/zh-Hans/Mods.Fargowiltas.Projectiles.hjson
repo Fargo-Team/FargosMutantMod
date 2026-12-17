@@ -38,9 +38,9 @@ SandNukeProj.DisplayName: 沙漠领域
 SandNukeSupremeProj.DisplayName: 沙漠维度
 SnowNukeProj.DisplayName: 冰雪领域
 SnowNukeSupremeProj.DisplayName: 冰雪维度
-WorldTokenProj.DisplayName: 世界令牌
-InstaPondProj.DisplayName: 快速湖泊
-MiniDirtInstabridgeProj.DisplayName: 迷你泥土平台
+// WorldTokenProj.DisplayName: World Token
+// InstaPondProj.DisplayName: Insta Pond
+// MiniDirtInstabridgeProj.DisplayName: Mini Dirt Instabridge
 CoolCrab.DisplayName: 时髦螃蟹
 // LumberJaxeProjectile.DisplayName: Lumber Jaxe
 // BridgeAtomizerProj.DisplayName: Bridge Atomizer

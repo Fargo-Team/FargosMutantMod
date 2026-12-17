@@ -15,6 +15,7 @@ Abominationn: {
 	NPCName12: Betson
 	*/
 	Bestiary: Consegue controlar o clima e para invasões, mas ele é preguiçoso e as suas armas estão fundidas com suas mãos. Que bom que ele não precisa de comer e as portas se abrem magicamente quando ele está perto.
+	// BestiarySoulsEnabled: Being the second strongest of the siblings, very few combatants match him in power, yet he remains leagues behind Mutant's strength. He tends to fight off Eridanus, but decided to let Deviantt handle it this time.
 
 	TownNPCMood: {
 		Content: Estou Contento.
@@ -23,58 +24,143 @@ Abominationn: {
 		FarFromHome: Eu voaria de volta pra minha casa, mas eu não quero ser observado.
 		DislikeCrowded: Tem muitos humanos perto, eles ficam cutucando o meu rosto.
 		HateCrowded: Você sabe o quão díficil é carregar uma foice e não cortar alguém com tanta gente perto?
-		LikeBiome: Eu gosto de {BiomeName}, as correntes são relaxantes e eu tô aprendendo a pescar recentemente.
 		LoveBiome: Eu amo o espaço, é nostálgico e quieto.
+		// LoveBiomePreEridanus: I wanna go home, I already no-hit every boss on your planet. When are you going to beat that space guy?
+		// LoveBiomePostEridanus: I can see my ship from here! Good job on taking care of that space guy, it made my sister happy. I think I'll hang out here for a while longer.
+		LikeBiome: Eu gosto de {BiomeName}, as correntes são relaxantes e eu tô aprendendo a pescar recentemente.
 		DislikeBiome: Muitos inimigos fracos vivem na {BiomeName}.
 		HateBiome: Eu odeio a {BiomeName} muito.
-		LikeNPC: "{NPCName} é a minha irmã... ela é um pouco barulhenta, mas tudo bem."
 		LoveNPC: "{NPCName} é o meu irmão... eu já lutei contra mais chefes que ele, mas ele é forte."
+		LikeNPC: "{NPCName} é a minha irmã... ela é um pouco barulhenta, mas tudo bem."
 		DislikeNPC: eu não gosto da {NPCName}.
 		HateNPC: "{NPCName} estraga a glória do combate, não quero ficar perto dela."
+		// LikeNPC_Princess: "{NPCName} is okay."
+		// Princess_LovesNPC: "{NPCName} tells great stories about his battles!"
+		// LoveNPC_Fargowiltas/Mutant: My sibling Mutant and I have fought many battles together. They might take it slow these days, but they still pack a punch like you wouldn't believe. One day, I'll beat them in one of our duels!
+		// LoveNPC_Fargowiltas/Deviantt: My sister Deviantt only joined the family relatively recently. She might seem weak, but I have high hopes that her potential may surpass even mine. You best treat her nice.
+		// LikeNPC_Cyborg: "{NPCName} is useful, he supplies me with a bunch of rockets I can shoot at people."
+		// LikeNPC_SantaClaus: Santa! Now there's a man who understands the power of holidays! Shame he wastes his potential on gifts, though.
+		// LikeNPC_Pirate: "{NPCName} understands how to lead an invasion, he makes for a good challenge."
+		// LikeNPC_Bartender: Just as I thought this world was getting boring, {NPCName} shows up and brings hell with him! He's the Old One that commands the army, right?
+		// LikeNPC_Steampunker: "{NPCName} is cool. She knows about cars, and gave me some pointers for how to upgrade my arm."
+		// LikeNPC_SurlySlime: I feel kinship towards Surly Slime. Blood moon fishing AND a cute stylish hat? ...Don't you dare tell my siblings.
+		// DislikeNPC_PartyGirl: "{NPCName} kept insisting that parties are a real event, and even had me participate in one. She made me take my hat off, and there weren't even any enemies."
+		// DislikeNPC_Princess: Why does everyone like {NPCName}? I've beaten way more events than her.
+		// DislikeNPC_Angler: I've lost count of how many quests I've done for {NPCName}, I wish he would just give me what I need without the hassle!
+		// HateNPC_Nurse: That {NPCName} goes against everything I stand for. She ruins any good challenge! I better not see you go near her.
+		// HateNPC_Mechanic: "{NPCName} keeps saying that her teleporters would make my life easier. Some people will never get it, huh?"
+		// HateNPC_GoblinTinkerer: I despise {NPCName}! All of my shop's earnings have gone towards his services, and he never gets me what I need. He even broke my Styx Gazer once!
 		LikeNPC_Princess: "{NPCName} é okay."
+		// set to LikesNPC in 1.4.5
 		Princess_LovesNPC: "{NPCName} conta grandes histórias de suas batalhas!"
+		// Cyborg_LikesNPC: The entity “Abominationn” has proved a valuable customer. Conclusion: Anyone with a cannon arm is cool.
+		// Angler_DislikesNPC: I really don't get that pumpkin guy's deal! He does all my quests, but he's so scary and rude about it!
 	}
 
 	Chat: {
+		// Armors
+		// NekomiArmor: You don't wear that armor well.
+		// EridanusArmor: Oh yeah, Eridanus. I beat him too. What, you didn't know? Maybe start paying attention.
+		StyxArmor: Que armadura nostáliga você está vestindo. Eu estava chateado antes, mas você merece o meu conjunto antigo... e você lutou bem. Quer uma revanche mais tarde?
+		// EternalArmor: I have an armor like that too. Mutant gave it to me because, unlike some people, I have a family who loves me. Not so proud now, huh?
 		// Special
 		Defeat: ...não ouse falar com ninguém sobre isso. Foi sorte e eu nem tava tentando de verdade.
-		MutantShimmer: Ele virou um esquilo. Coisa mais engraçada que eu já vi.
-		StyxArmor: Que armadura nostáliga você está vestindo. Eu estava chateado antes, mas você merece o meu conjunto antigo... e você lutou bem. Quer uma revanche mais tarde?
+		// DefeatNohit: Wow, seriously? Just raise the damn difficulty already.
+		// EternityDefeat: I'm going easy on you. You'll fold when I really get serious.
+		// EternityNohit: ...Look, my equipment was malfunctioning.
+		// MasochistDefeat: ...Well, you still got hit {0} times, so who really won here?
+		// MasochistNohit: …$!@# you.
+		// world changes
+		// DownedDevi: You fought my sister? That better have been her idea.
+		// DownedWOF: Your planet has gotten a lot more interesting ever since you beat the flesh thing.
+		// DownedML: Heard you killed Cthulhu. I don't know who started that rumor, that was a totally different guy you beat.
+		// DownedEridanus: You beat the cosmos guy, huh? Took you long enough.
+		// DownedAbom: You know, you only beat me because I was doing a challenge during our fight. ...No, you can't know what kind.
+		// DownedMutant: What? You beat my older sibling? ...Tryhard.
+		// EternityMode: What, trying to embrace eternity? Yeah, I'll believe it when I see it.
+		// MasochistMode: You look like the kind to appreciate a good challenge.
+		// events
+		// FrostMoon: Do you even know how many points you're losing out on by talking to me right now?
+		// BloodMoon: Oh, there's a blood moon? I didn't notice. Barely even counts as an event.
+		// PumpkinMoon: Now this is my kind of weather.
+		// FrostLegion: The frost legion is still around? I kinda forgot they existed.
+		// GoblinArmy: Goblins are invading? I call dibs on killing the reforges guy.
+		// OOA: Hell are you talking to me for? I'm not gonna help to protect that crystal.
+		// PirateInvasion: You wouldn't pirate a car.
+		// Pillars: Heads up, you're probably going to die to an ancient eldritch horror after this.
+		// Martian: My spaceship is way cooler than any of these martian ones.
+		// Party: You're here to crash the party, right? Just leave it to me.
+		// PartyWithoutPartyGirl: Can you really call this an event? Nothing's even trying to kill me! Except boredom, I guess.
 		Graveyard: Todos esses túmulos espalhados por aí realmente são seus?
-		Mechanic: Você pode pedir pra {0} parar de tocar no meu braço laser? por favor.
-		// Normal
-		Formattable1: De onde eu consegui a minha foice? {0}
-		Formatter1PHM: Me pergunte mais tarde.
-		Formatter1HM: Você vai descobrir.
-		Normal1: EU POSSO MATAR TUDO! NADA PODE ME PA- *tosse* *tosse* ...você pode me dar um xarope vick? Minha garganta tá seca...
-		Normal2: Eu já derrotei TUDO nesta terra! O que é um Besta-diário? Ah, aquilo... eu nunca contei.
-		Normal3: Você já teve uma arma presa ao seu braço? Não te ajuda muito.
-		Normal4: Quem é Coo-Tu-Lu? Nenhuma ideia de quem você tá falando.
-		Normal5: Você queria poder se vestir como eu? Ha! Na verdade... é, você pode.
-		Normal6: Você já leu os clássicos? Eu amo as lutas.
-		Normal7: Eu sou um poeta mundialmente reconhecido, você já leu minha peça sobre a desgraça certa?
-		Normal8: Você já leu o Rei de Amarelo? Eu amei quando o [REDACTED]... quis dizer quando o [DATA EXPUNGED]... tá deixa pra lá
-		Normal9: Gosta das minhas asas? Valeu, a coisa de onde eu peguei elas não gostou muito disso.
-		Normal10: Heroísmo não tem lugar nesse mundo, então bora jogar ping pong.
-		Normal11: Por que que você tá me olhando desse jeito? Seu senso de beleza não vai te ganhar nenhum prêmio também.
-		Normal12: Não, você não pode pegar o meu chapéu.
-		Normal13: Abrace o sofrimento... ...como assim já está em uso?
-		Normal14: Porque que eles chamam de "Casa de Folhas" se você não pode nem sair? Eles são estúpidos?
-		Normal15: Realmente é um crime se todo mundo faz? Mudando de assunto -  hoje é noite de filmes!
-		Normal16: Infligir sofrimento nos outros é maneiro e tals, mas você já pescou um bagre de 3 quilos?
-		Normal17: Irony is the best kind of humor, isn't that ironic?
-		Normal18: Eu gosto do Gato... como assim quem é Gato?
-		Normal19: Olhe a Wiki se você precisar de qualquer coisa, a estrela está lentamente melhorando ela.
-		Normal20: Eu escutei histórias de um lendário mergulhador... de qualquer forma o que foi aquilo sobre uma água-viva gigante?
-		Normal21: Eventos Sobrecarregados...? Eles são bem legais.
-		Normal22: Não é como se eu não gostasse da sua compania, mas você pode comprar algo?
+		// Generic1: Still throwing yourself into danger until you brute force it, I see...
+		// Generic2: You're lucky I'm on your side.
+		// Generic3: You ever read the ancient classics? I love all the fighting in them.
+		// Generic4: Have you ever read The King in Yellow? I loved it when [REDACTED]... I meant when [DATA EXPUNGED]... Fine, forget it.
+		// Generic5: Nietzsche wrote about this.
+		// Generic6: No, you can't have my hat.
+		// Generic7: No, you can't have my Shadow Mantle.
+		// Generic8: Inflicting suffering upon others is cool and all, but have you ever caught a big nautilus?
+		// Generic9: Stick around long enough and you'll find out...holidays are full of surprises.
+		// Generic10: I hate the extra letter thing, but I guess it does push me to become stronger.
+		// Generic11: You don't need defense if you don't get hit.
+		// Generic12: You interrupted my reading.
+		// Generic13: You wanna know the hardest challenge of all? Society.
+		// Generic14: You know, you actually need a very high IQ to understand the Goblin Army.
+		// Generic15: Where I come from, it's actually a sign of immense disrespect to talk to someone without buying their summons.
+		// Generic16: Go away, you're messing up my low% social interaction challenge.
+		// Generic17: I bet I can hold more items than you.
+		// NoDeaths: You haven't died yet. I'm right here if you wanna change that.
+		// YesDeaths: You've died {0} times, and I'm alive, I'm pretty sure that makes me better than you.
+		// PostAbomDeaths: You've died {0} times, and I didn't die when you beat me, I'm pretty sure that still makes me better than you.
+		// npcs
+		// Mutant1: My sibling always tells me that I can't get stronger through gear alone. They just don't get it…
+		// Mutant2: Some people say that my sibling is hard to look at. I've started to just make their eyeballs explode when they say that.
+		// Deviantt1: My sister keeps yapping my ear off about how beautiful romance is. I really don't get the hype.
+		// Deviantt2: One good part of being in this planet, lots of gear and weird freaks for my sister to find.
+		// Golfer: Golf is a fake sport with no skill that I would never normally endorse, but I'm gonna need you to get me one of those golf carts, alright?
+		// Matthew: Why are you wearing my sister's item? What's it called again, Hatthew?
 		// Cancel Event
-		Canceled: Hocus pocus, o evento acabou.
-		CancelCD: Eu não tô com muita vontade agora, volte em {0} segundos.
-		NoEvent: Eu não acho que tenha um evento acontecendo.
-		// PillarFail: I'm not getting rid of those pillars, that's for you to do.
-		// PillarFail2: Hocus pocus, the event is over. Those pillars are staying though.
-		// PillarFailCD: I'm not feeling it right now, come back in {0} seconds. Still not getting rid of those pillars, by the way.
+		// Canceled1: Hocus pocus, the event is over.
+		// Canceled2: Alright, pack it up.
+		// Canceled3: Yeah, I was getting pretty sick of that.
+		// Canceled4: Coward.
+		// Canceled5: Alakazam. No more event for you.
+		// Canceled6: What, you done already?
+		// Canceled7: C'mon, seriously? Live a little.
+		// Canceled8: Sure, whatever. No more of that.
+		// Canceled9: "'Kay, done."
+		// Canceled10: Wow, can't believe you're already giving up.
+		// Canceled11: I'll cancel the event, but I still get to call you lame for it.
+		// Canceled12: What, too hard for you?
+		// Canceled13: I should really be charging for this. I mean, it's super easy, but still.
+		// Canceled14: Guess we aren't doing that anymore.
+		// No event
+		// NoEvent1: What are you asking me to cancel? Your life?
+		// NoEvent2: Look around, buddy.
+		// NoEvent3: Well, I guess technically I did.
+		// NoEvent4: Hey, dingus, there's no event.
+		// NoEvent5: How about you come back when something's actually happening?
+		// NoEvent6: Quit wasting my time.
+		// Pillar fail
+		// PillarFail1: I'm not getting rid of those pillars, that's for you to do.
+		// PillarFail2: I mean, I obviously could get rid of the pillars, but I don't really feel like it.
+		// PillarFail3: Nah, go fix your own problems.
+		// PillarFail4: Hey, you brought this upon yourself.
+		// PillarFail5: What, the pillars? Not happening.
+		// PillarCancel1: Hocus pocus, the event is over. Those pillars are staying though.
+		// PillarCancel2: Alright, pack it up. Not the pillars, those are staying.
+		// PillarCancel3: Yeah, I was getting pretty sick of that. I wanna keep the pillars, though.
+		// PillarCancel4: Coward. At least go deal with the pillars yourself.
+		// PillarCancel5: Alakazam. No more event for you. Plenty more pillars for you, though.
+		// PillarCancel6: What, you done already? Not with those pillars, you aren't.
+		// PillarCancel7: C'mon, seriously? Live a little. And while you're at it, get rid of those pillars yourself.
+		// PillarCancel8: Sure, whatever. No more of that. More of the pillars, though, I'm keeping those.
+		// PillarCancel9: "'Kay, done. The pillars are staying, though."
+		// PillarCancel10: Wow, can't believe you're already giving up. Too bad I'm not letting you do the same with these pillars.
+		// PillarCancel11: I'll cancel the event, but I still get to call you lame for it. Maybe you'll stop being lame if you do the pillars. I'll leave them up for you. You're welcome.
+		// PillarCancel12: What, too hard for you? Hopefully you can at least take the pillars, because those are staying.
+		// PillarCancel13: I should really be charging for this. I mean, it's super easy, but still. You can't pay for the pillars, though, I'm not getting rid of them.
+		// PillarCancel14: Guess we aren't doing that anymore. I'm keeping the pillars, though.
 	}
 
 	WoTGDialogue: {
@@ -331,7 +417,7 @@ Mutant: {
 	NPCName13: Polly
 	*/
 	Bestiary: Chamado de irmão por seus irmãos, mas se recusa a confirmar seu gênero. Mais interessado em assistir lutas e pequenos animais do que falar sobre o seu passado. Parece estar procurando alguém forte...
-	// BestiarySoulsEnabled: The eldest and strongest of the three siblings. After having achieved Eternity, they’ve started to take it slow and appreciate the small things in life. Not interested in fighting anymore, unless someone strong enough showed up…
+	// BestiarySoulsEnabled: The eldest and strongest of the three siblings. After having achieved Eternity, they've started to take it slow and appreciate the small things in life. Not interested in fighting anymore, unless someone strong enough showed up…
 
 	TownNPCMood: {
 		Content: Obrigado pela casa, eu acho.
@@ -343,7 +429,7 @@ Mutant: {
 		HateCrowded: Se mais um humano nessa cidade apertada esbarrar no meu cérebro de novo... deixa pra lá.
 		LikeBiome: Nós sempre começamos na {BiomeName}, é um bom lugar.
 		LoveBiome: Viver aqui é confortável, mas quando você vai encontrar meu templo?
-		// LoveBiomeSoulsEnabled: This is nice. If I look carefully, I can see my temple from here. Can’t wait to get back to doing absolutely nothing.
+		// LoveBiomeSoulsEnabled: This is nice. If I look carefully, I can see my temple from here. Can't wait to get back to doing absolutely nothing.
 		DislikeBiome: É pro {BiomeName} me impressionar? porque não tá dando certo, nem a fada grande.
 		HateBiome: Você quer que eu cobre mais caro? Me fazer viver na {BiomeName} significa que eu vou cobrar mais caro.
 		//... temp until 1.4.5
@@ -351,47 +437,49 @@ Mutant: {
 		// unused
 		DislikeNPC: Por que o {NPCName} está aqui? Está bem, eu, é só não olhar ele no olho e ele não pode te assustar...
 		LikeNPC: Eu esqueci quando a {NPCName} se juntou a família, mas ela merece o seu lugar.
-		// Despite being a newer member of the family, our bond has already become something special. I have high hopes that she’ll be able to match me in combat one day.
+		// Despite being a newer member of the family, our bond has already become something special. I have high hopes that she'll be able to match me in combat one day.
 		LoveNPC: "{NPCName} e eu lutamos em muitas batalhas, pena que não existam mais oportunidades de lutar de novo."
-		// Don’t let the ragabash scare you, he’s pretty caring when you get to know him!
-		// LoveNPC_Fargowiltas/Deviantt: My sister Devi might seem weak, but you’d be surprised what she’s capable of! Despite being a newer member of the family, our bond has already become something special. I have high hopes that she’ll be able to match me in combat one day.
-		// LoveNPC_Fargowiltas/Abominationn: My brother Abom is important to me, we’ve bested many challengers together across the years, and he’s the only one that can keep up with me in battle these days. Don’t let the ragabash scare you, he’s pretty caring when you get to know him!
+		// Don't let the ragabash scare you, he's pretty caring when you get to know him!
+		// LoveNPC_Fargowiltas/Deviantt: My sister Devi might seem weak, but you'd be surprised what she's capable of! Despite being a newer member of the family, our bond has already become something special. I have high hopes that she'll be able to match me in combat one day.
+		// LoveNPC_Fargowiltas/Abominationn: My brother Abom is important to me, we've bested many challengers together across the years, and he's the only one that can keep up with me in battle these days. Don't let the ragabash scare you, he's pretty caring when you get to know him!
 		LikeNPC_Princess: "{NPCName} parece amigável."
-		// LikeNPC_Cyborg: "{NPCName} understands two things most people don’t. One is the struggles of upkeeping mechanical parts. The second is that it’s cool to be blue."
-		// LikeNPC_Clothier: "{NPCName} handled powers akin to mine, it’s impressive. And he gave me a chocolate orange!"
-		Princess_LovesNPC: "{NPCName} tem alguns items incríveis, eles são ótimos para conhecer novos amigos!"
+		// LikeNPC_Cyborg: "{NPCName} understands two things most people don't. One is the struggles of upkeeping mechanical parts. The second is that it's cool to be blue."
+		// LikeNPC_Clothier: "{NPCName} handled powers akin to mine, it's impressive. And he gave me a chocolate orange!"
 		// DislikeNPC_Fargowiltas/LumberJack: W-why is {NPCName} here!? It's okay, Mutant, just don't look him in the eyes and he can't scare you…
-		// DislikeNPC_Dryad: I thought I’d get along better with {NPCName}, but she just keeps trying to powder me. Very rude.
+		// DislikeNPC_Dryad: I thought I'd get along better with {NPCName}, but she just keeps trying to powder me. Very rude.
+		// set to LikesNPC in 1.4.5
+		Princess_LovesNPC: "{NPCName} tem alguns items incríveis, eles são ótimos para conhecer novos amigos!"
+		// Clothier_LovesNPC: That Mutant has the markings of someone who's faced hell and came back stronger for it. They're a kindred spirit in that way.
 	}
 
 	Chat: {
 		// Armors
-		// NekomiArmor: That armor is cute, almost obnoxiously so. You got it from my sister, didn’t you?
+		// NekomiArmor: That armor is cute, almost obnoxiously so. You got it from my sister, didn't you?
 		// EridanusArmor: Have I seen that armor somewhere before?
 		// StyxArmor: Almost mistook you for my brother.
 		// EternalArmor: That armor, it suits you better than it suits me.
 		// Defeats or progression events
 		Defeat: Bom trabalho em me derrotar, eu acho. Eu ainda estou com vontade de esticar minhas asas... Por que nós não lutamos de verdade da próxima vez?
-		// DefeatNohit: Good work! You dodged very well. I’d be very interested to see what you are actually capable of...
+		// DefeatNohit: Good work! You dodged very well. I'd be very interested to see what you are actually capable of...
 		EternityDefeat: Parabéns. Você realmente abraçou a Eternidade... pelo menos, eu acho que você conseguiu? E agora? Ascender desse plano da existência? Lutar contra uma entidade transcendente que se parece com um gato? Destruir o mundo? Todo o poder está em suas mãos agora.
 		// bro i dont know how to grab the player steam name im just going to use PlayerName for now
-		// EternityNohit: Congratulations! Be proud of how you handled yourself. Not everyone can do what you just did, and I’m sure you’ve gone on an incredible journey to get here. So, hold your head up high.
+		// EternityNohit: Congratulations! Be proud of how you handled yourself. Not everyone can do what you just did, and I'm sure you've gone on an incredible journey to get here. So, hold your head up high.
 		// , {PlayerName}.
-		// MasochistDefeat: CONGRATULATIONS! I didn’t even hold back, that was the most fun I’ve ever had! You’ve come a long way, I’m proud of you. I must thank you for giving me the opportunity for so much fun, I will not forget your victory. Know that all beings will forever acknowledge your eternity.
-		// MasochistNohit: ...Truly, I have not felt this shaken since… I don’t know when. What incredible power! You must have worked a thousand lives to get here. Incredible...
-		// DownedDevi: How’d my sister do? Did she do well?... Thank you.
-		// DownedWOF: After you killed that flesh thing, I saw a bunch of funny little spirits take shape. Unfortunately, they’re all still pretty weak.
-		// DownedMLSoulsEnabled: Hey, you’re pretty close to the finish line. If you get some forces and souls then you’ll probably be able to beat…what was his name? Erinodas?
-		// DownedEridanus: Thank you for beating Ero… Erd… the Champion of the Cosmos. He may not be strong, but a smile on Devi’s face is worth a thousand victories.
+		// MasochistDefeat: CONGRATULATIONS! I didn't even hold back, that was the most fun I've ever had! You've come a long way, I'm proud of you. I must thank you for giving me the opportunity for so much fun, I will not forget your victory. Know that all beings will forever acknowledge your eternity.
+		// MasochistNohit: ...Truly, I have not felt this shaken since… I don't know when. What incredible power! You must have worked a thousand lives to get here. Incredible...
+		// DownedDevi: How'd my sister do? Did she do well?... Thank you.
+		// DownedWOF: After you killed that flesh thing, I saw a bunch of funny little spirits take shape. Unfortunately, they're all still pretty weak.
+		// DownedMLSoulsEnabled: Hey, you're pretty close to the finish line. If you get some forces and souls then you'll probably be able to beat…what was his name? Erinodas?
+		// DownedEridanus: Thank you for beating Ero… Erd… the Champion of the Cosmos. He may not be strong, but a smile on Devi's face is worth a thousand victories.
 		// DownedAbom: What's that? You want to fight me? ...well, you might actually be strong enough now.
-		// DownedMutant: What's that? You want to fight again? Sure, it was fun. Don’t tell my brother though, he’ll get jealous.
+		// DownedMutant: What's that? You want to fight again? Sure, it was fun. Don't tell my brother though, he'll get jealous.
 		// random
 		SoulsModDisabled: O que foi? Você quer lutar comigo? ...você não merece, seu rato.
-		// EternityMode: Embracing eternity, huh? That’s a good start, keep it up.
-		// MasochistMode: You really want to experience unimaginable torment? That’s cool, me too.
-		// SellingSummon: Selling a summon for myself? If I fight you, then there’ll be no one to buy my things.
-		// SellingSummonSoulsPreMutant: Selling a summon for myself? That’d be weird.
-		// SellingSummonSoulsPostMutant: I still think it’s weird to sell a summon for myself.
+		// EternityMode: Embracing eternity, huh? That's a good start, keep it up.
+		// MasochistMode: You really want to experience unimaginable torment? That's cool, me too.
+		// SellingSummon: Selling a summon for myself? If I fight you, then there'll be no one to buy my things.
+		// SellingSummonSoulsPreMutant: Selling a summon for myself? That'd be weird.
+		// SellingSummonSoulsPostMutant: I still think it's weird to sell a summon for myself.
 		// events
 		PumpkinMoon: Está um pouquinho sinistro hoje, não?
 		FrostMoon: Eu pediria um casaco, mas eu não acho que você tem algum do meu tamanho.
@@ -406,49 +494,45 @@ Mutant: {
 		WitchDoctor: Por favor peça pro {0} parar com esse negócio 'místico', quer dizer, qual é! Eu entendo, você faz água com corante ou algo assim.
 		Stylist: "{0} uma vez me deu uma peruca... eu fico horrível com cabelo longo."
 		Truffle: Aquele cogumelo mutado parece ser o meu tipo de pessoa.
-		// ShimmeredTruffle: I like talking to the mushroom fella, few people understand what it’s like to have one big eye!
+		// ShimmeredTruffle: I like talking to the mushroom fella, few people understand what it's like to have one big eye!
 		TaxCollector: "{0} fica me pedindo dinheiro, mas ele não aceita minhas invocações!"
 		Guide: Alguma ideia porque o {0} sempre fica se tremendo de medo quando eu me aproximo dele?
 		PartyGirl: Cara, o confete da {0} sempre fica preso nas minhas asas.
 		Demolitionist: Eu estou surpreso que o {0} não explodiu um buraco no chão ainda... pensando bem, isso parece legal.
 		Tavernkeep: "{0} continua sugerindo que eu beba cerveja, mas algo me diz que ele não gostaria de me ver bêbado de verdade."
 		DyeTrader: "{0} quer ver como eu fico usando azul... eu não sei o que pensar."
-		// Abominationn1: I heard you know my brother now. He can be hard to get along with, but I think you’ll manage.
-		// Abominationn2: Have you ever read “Dictionary”? I usually can’t get into Abom’s book recommendations, but this one really has me hooked.
-		// Deviantt1: You’ve met my sister, right? Do you know if she ever beat that…Eridan fellow? Whatever his name was.
-		// Deviantt2: What? Devi’s shop is too expensive? Come on, she has to fund those shows of hers somehow. And hat food is expensive.
-		// Undirect Mutant dialogue. (unused currently)
-		
-		// PrincessMutant: Mutant keeps telling me all about these really cool battles, they’re so strong!
-		// ClothierMutant: That Mutant has the markings of someone who's faced hell and came back stronger for it. They're a kindred spirit in that way.
+		// Abominationn1: I heard you know my brother now. He can be hard to get along with, but I think you'll manage.
+		// Abominationn2: Have you ever read “Dictionary”? I usually can't get into Abom's book recommendations, but this one really has me hooked.
+		// Deviantt1: You've met my sister, right? Do you know if she ever beat that…Eridan fellow? Whatever his name was.
+		// Deviantt2: What? Devi's shop is too expensive? Come on, she has to fund those shows of hers somehow. And hat food is expensive.
 		// Normal
-		// Generic1: I’ve been thinking… how come I stand out on this planet when there’s creatures like “Bunnies” roaming around?
+		// Generic1: I've been thinking… how come I stand out on this planet when there's creatures like “Bunnies” roaming around?
 		// Generic2: The stronger you get, the more stuff I give you. Makes sense, right?
 		// Generic3: There's something all of you have that I don't... Death perception, I think it's called?
-		// Generic4: My siblings get to wear stylish clothes, but I can’t find any that fit me...
-		// Generic5: Huh? You want to know how my siblings and I could possibly be related? Well, it’s more of a found family kind of thing.
+		// Generic4: My siblings get to wear stylish clothes, but I can't find any that fit me...
+		// Generic5: Huh? You want to know how my siblings and I could possibly be related? Well, it's more of a found family kind of thing.
 		// Generic6: I used to have a cute little blue doll. I lost it somewhere, though.
 		// Generic7: You ever wonder where monsters get their gold from?
-		// Generic8: What? You want my help? Nah, you’ve got it.
-		// Generic9: It feels like it’s been an eternity since I’ve had someone worthy to fight.
+		// Generic8: What? You want my help? Nah, you've got it.
+		// Generic9: It feels like it's been an eternity since I've had someone worthy to fight.
 		// Generic10: My favorite kind of music is the beautiful sounds of nature. Some people mute it, though.
 		// Generic11: Did you beat the moon guy yet? What was his name, cathulu?
-		// Generic12: I’d give you this stuff for free, but someone has to feed my siblings’ spending habits.
+		// Generic12: I'd give you this stuff for free, but someone has to feed my siblings' spending habits.
 		// Generic13: I try to understand the books Abom tells me about, but sometimes I wonder if these are even real.
 		// Generic14: Your urge to get stronger… that's what I like seeing in people.
 		// Generic15: I made up the extra letter rule to motivate my siblings. It was only afterwards that I realised you would pronounce their names the same anyway.
-		// Bed: Good thing I don’t have a bed, I’d stay in it all day.
-		// BedSoulsEnabled: I miss my bed. Why’d you have to kill it? Oh well, I’ll get another one when the weather is right.
+		// Bed: Good thing I don't have a bed, I'd stay in it all day.
+		// BedSoulsEnabled: I miss my bed. Why'd you have to kill it? Oh well, I'll get another one when the weather is right.
 		// Unfamiliar1: Well, hey there, uh… you. I forgot, did you have a name?
-		// Unfamiliar2: ...oh, hi. I didn’t notice you.
+		// Unfamiliar2: ...oh, hi. I didn't notice you.
 		// Unfamiliar3: Sorry, have we met?
 		// Hardmode1: You know, I may have forgotten your name, but at least be happy I remembered you!
 		// Hardmode2: I see a bit of potential in you. Completely untapped, but still.
-		// Hardmode3: Say, didn’t you kill the Wall of Flesh? Maybe I’m thinking of someone else.
-		// PostPlant1: Hello there, um… well at least I’m TRYING to remember your name.
-		// PostPlant2: I’ve got my eye on you. You aren’t very impressive now, but I can see you getting somewhere.
-		// PostPlantSouls: Remind me to ask you for a favor if you get stronger. There’s someone I’d like to see you take on.
-		// Matthew: I see you’ve met Matt. He’s a pleasant sight, we’ve been able to bond over having one big eye.
+		// Hardmode3: Say, didn't you kill the Wall of Flesh? Maybe I'm thinking of someone else.
+		// PostPlant1: Hello there, um… well at least I'm TRYING to remember your name.
+		// PostPlant2: I've got my eye on you. You aren't very impressive now, but I can see you getting somewhere.
+		// PostPlantSouls: Remind me to ask you for a favor if you get stronger. There's someone I'd like to see you take on.
+		// Matthew: I see you've met Matt. He's a pleasant sight, we've been able to bond over having one big eye.
 	}
 
 	WoTGDialogue: {
@@ -479,6 +563,7 @@ Squirrel: {
 	// NPCName6: Furgo
 	// NPCName7: Squeaks
 	Bestiary: Essa criatura estilosa vende imitações de itens valiosos que ele vê em seu inventário. Não divulga como ele consegue esses itens, porque não consegue falar.
+	// BestiarySoulsEnabled: Recognisable by his iconic hat, this squirrel singlehandedly created Squirreltech. Though it may look shoddy, it's convenience cannot be understated, especially after recent advancements thanks to a mysterious benefactor.
 
 	TownNPCMood: {
 		Content: *guincho contente*
@@ -496,7 +581,9 @@ Squirrel: {
 		DislikeNPC: *guincho bravo sobre {NPCName}*
 		HateNPC: *guincho muito bravo sobre {NPCName}*
 		LikeNPC_Princess: *guincho feliz sobre a {NPCName}*
+		// set to LikesNPC in 1.4.5
 		Princess_LovesNPC: "{NPCName} é muito adorável!"
+		// BestiaryGirl_LikesNPC: Can I keep {NPCName} the Squirrel? Like, forever and ever, please?
 	}
 
 	Chat: {

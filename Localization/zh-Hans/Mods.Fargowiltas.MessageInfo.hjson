@@ -3,8 +3,8 @@ Common: {
 	Period: 。
 }
 
-// SpacePylonNotNearSiblings: That pylon needs the mutated siblings to function.
-// NearbySpacePylonNotNearSiblings: The nearby pylon needs the mutated siblings to function.
+SpacePylonNotNearSiblings: 那座晶塔需要变异的血亲才能运作。
+NearbySpacePylonNotNearSiblings: 附近的那座晶塔需要变异的血亲才能运作。
 NewItemUnlocked: "{0}解锁了新商品！"
 HaveAwoken: "{0}已苏醒！"
 // Cancel Event

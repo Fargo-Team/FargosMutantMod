@@ -4,12 +4,12 @@ CrimsonNukeProj.DisplayName: 猩红领域
 CrimsonNukeSupremeProj.DisplayName: 猩红维度
 Explosion.DisplayName: 爆裂物破片
 AltarExterminatorProj.DisplayName: 祭坛终结者
-// AutoHouseProj.DisplayName: Auto House Proj
+AutoHouseProj.DisplayName: 快速房屋弹幕
 DoubleObsInstaBridgeProj.DisplayName: 双重黑曜石速建平台
 GraveBuster.DisplayName: 墓碑克星
 HalfInstaProj.DisplayName: 半程地狱直通车
 InstabridgeProj.DisplayName: 速建平台
-// InstaHouseVisual.DisplayName: Insta House Visual
+InstaHouseVisual.DisplayName: 快速房屋特效
 InstaProj.DisplayName: 速建者
 InstatrackProj.DisplayName: 速建轨道
 LihzahrdInstactuationBombProj.DisplayName: 丛林蜥蜴炸弹
@@ -39,16 +39,16 @@ SandNukeSupremeProj.DisplayName: 沙漠维度
 SnowNukeProj.DisplayName: 冰雪领域
 SnowNukeSupremeProj.DisplayName: 冰雪维度
 WorldTokenProj.DisplayName: 世界令牌
-InstaPondProj.DisplayName: 快速湖泊
-MiniDirtInstabridgeProj.DisplayName: 迷你泥土平台
+InstaPondProj.DisplayName: 速建水池
+MiniDirtInstabridgeProj.DisplayName: 迷你土块速建平台
 CoolCrab.DisplayName: 时髦螃蟹
-// LumberJaxeProjectile.DisplayName: Lumber Jaxe
-// BridgeAtomizerProj.DisplayName: Bridge Atomizer
-// AbominationnRocket.DisplayName: Styx Rocket
-// CityBusterBomb.DisplayName: City Buster
-// GalacticReformerBomb.DisplayName: Galactic Reformer
-// UniversalCollapseBomb.DisplayName: Universal Collapse
-// HerbFertilizerProjectile.DisplayName: Herb Fertilizer Projectile
-// MiniObsInstabridgeProj.DisplayName: Mini Obsidian Instabridge
-// MiniObsInstaBridgeProj.DisplayName: Mini Obsidian Insta Bridge
-// ObsidianWreckingBallProj.DisplayName: Obsidian Wrecking Ball
+LumberJaxeProjectile.DisplayName: 伐木斧
+BridgeAtomizerProj.DisplayName: 桥梁分解器
+AbominationnRocket.DisplayName: 冥河火箭
+CityBusterBomb.DisplayName: 城市克星
+GalacticReformerBomb.DisplayName: 银河重构器
+UniversalCollapseBomb.DisplayName: 宇宙坍缩
+HerbFertilizerProjectile.DisplayName: 草药肥料弹幕
+MiniObsInstabridgeProj.DisplayName: 迷你黑曜石速建平台
+MiniObsInstaBridgeProj.DisplayName: 迷你黑曜石速建平台
+ObsidianWreckingBallProj.DisplayName: 黑曜石破坏球

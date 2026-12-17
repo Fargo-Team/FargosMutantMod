@@ -667,7 +667,7 @@ EnergizerBetsy: {
 	DisplayName: 翼龙强化剂
 	Tooltip:
 		'''
-		击败十轮[i:Fargowiltas/OverloadBetsy]龙蛋盒后获得
+		使用10个龙蛋盒后形成
 		“你感觉你已经等了三千年”
 		'''
 }
@@ -676,7 +676,7 @@ EnergizerBrain: {
 	DisplayName: 大脑强化剂
 	Tooltip:
 		'''
-		击败十轮[i:Fargowiltas/OverloadBrain]头脑风暴后获得
+		使用10个头脑风暴后形成
 		“你仍然觉得自己很傻”
 		'''
 }
@@ -685,7 +685,7 @@ EnergizerCultist: {
 	DisplayName: 教徒强化剂
 	Tooltip:
 		'''
-		击败十轮[i:Fargowiltas/OverloadCultist]狂热者暴动后获得
+		使用10个狂热者暴动后形成
 		“你可能疯了”
 		'''
 }
@@ -694,7 +694,7 @@ EnergizerDarkMage: {
 	DisplayName: 神秘强化剂
 	Tooltip:
 		'''
-		击败十轮[i:Fargowiltas/OverloadDarkMage]绝对禁忌之书后获得
+		使用10本绝对禁忌之书后形成
 		“你感觉你已经等了一千年”
 		'''
 }
@@ -703,7 +703,7 @@ EnergizerDeer: {
 	DisplayName: 巨鹿强化剂
 	Tooltip:
 		'''
-		击败十轮[i:Fargowiltas/OverloadDeer]融合巨鹿后获得
+		使用10个融合巨鹿后形成
 		“它使你饥饿”
 		'''
 }
@@ -712,8 +712,8 @@ EnergizerDestroy: {
 	DisplayName: 毁灭强化剂
 	Tooltip:
 		'''
-		击败十轮[i:Fargowiltas/OverloadDestroyer]地震触发器后获得
-		“它让你有了一种想毁灭东西的冲动”
+		使用10个地震触发器后形成
+		“它让你想揍几个小孩一顿”
 		'''
 }
 
@@ -721,7 +721,7 @@ EnergizerDG: {
 	DisplayName: 骸骨强化剂
 	Tooltip:
 		'''
-		击败十轮白天的[i:Fargowiltas/OverloadSkele]骷髅项链后获得
+		使用10条骷髅项链后形成
 		“让你想起一头卑鄙的母牛”
 		'''
 }
@@ -730,7 +730,7 @@ EnergizerEmpress: {
 	DisplayName: 仙灵强化剂
 	Tooltip:
 		'''
-		击败十轮[i:Fargowiltas/OverloadEmpress]草蛉罐后获得
+		使用10个草蛉罐后形成
 		“观察它的时候佩戴护目镜”
 		'''
 }
@@ -739,7 +739,7 @@ EnergizerEye: {
 	DisplayName: 视觉强化剂
 	Tooltip:
 		'''
-		击败十轮[i:Fargowiltas/OverloadEye]融合眼球后获得
+		使用10个融合眼球后形成
 		“它似乎在看着你”
 		'''
 }
@@ -748,7 +748,7 @@ EnergizerFish: {
 	DisplayName: 猪鲨强化剂
 	Tooltip:
 		'''
-		击败十轮[i:Fargowiltas/OverloadFish]松露虫堆后获得
+		使用10个松露虫堆后形成
 		“你很满意”
 		'''
 }
@@ -757,8 +757,8 @@ EnergizerGolem: {
 	DisplayName: 蜥蜴强化剂
 	Tooltip:
 		'''
-		击败十轮[i:Fargowiltas/OverloadGolem]符文能量电池后获得
-		“你希望它拼写为‘TechDirito’”
+		使用10个符文能量电池后形成
+		“你希望它拼写成‘蜥蜴’”
 		'''
 }
 
@@ -766,7 +766,7 @@ EnergizerMoon: {
 	DisplayName: 月球强化剂
 	Tooltip:
 		'''
-		击败十轮[i:Fargowiltas/OverloadMoon]符文铭文后形成
+		使用10个符文铭文后形成
 		“你在享受奶酪”
 		'''
 }
@@ -775,7 +775,7 @@ EnergizerPlant: {
 	DisplayName: 绿叶强化剂
 	Tooltip:
 		'''
-		击败十轮[i:Fargowiltas/OverloadPlant]丛林之心后获得
+		使用10个丛林之心后形成
 		“变成一片叶子？听起来很不错”
 		'''
 }
@@ -784,7 +784,7 @@ EnergizerPrime: {
 	DisplayName: 统帅强化剂
 	Tooltip:
 		'''
-		击败十轮[i:Fargowiltas/OverloadPrime]统帅控制芯片后获得
+		使用10个统帅控制芯片后形成
 		“感觉就像一个全新的自己”
 		'''
 }
@@ -793,7 +793,7 @@ EnergizerQueenSlime: {
 	DisplayName: 结晶强化剂
 	Tooltip:
 		'''
-		使用10个过载果冻后形成
+		使用10个过载凝胶后形成
 		“摸起来黏糊糊的”
 		'''
 }
@@ -802,7 +802,7 @@ EnergizerSkele: {
 	DisplayName: 头骨强化剂
 	Tooltip:
 		'''
-		击败十轮[i:Fargowiltas/OverloadSkele]骷髅项链后获得
+		使用10条骷髅项链后形成
 		“让你想起一头牛”
 		'''
 }
@@ -829,7 +829,7 @@ EnergizerWall: {
 	DisplayName: 血肉强化剂
 	Tooltip:
 		'''
-		击败十轮[i:Fargowiltas/OverloadWall]人偶包后获得
+		使用10个人偶包后形成
 		“你感到幽闭恐惧”
 		'''
 }
@@ -874,7 +874,7 @@ OverloadDeer: {
 }
 
 OverloadDestroyer: {
-	DisplayName: 机械巨蛇
+	DisplayName: 机械巨蟒
 	Tooltip: 召唤一个充满活力的毁灭者
 }
 
@@ -936,7 +936,7 @@ OverloadPrime: {
 }
 
 OverloadQueenSlime: {
-	DisplayName: 过载果冻
+	DisplayName: 过载凝胶
 	Tooltip: 召唤一个充满活力的史莱姆皇后
 }
 
@@ -1038,7 +1038,7 @@ Omnistation: {
 		'''
 		可无限次重复使用
 		拥有所有原版增益站的效果
-		在附近时大幅提高运气，并提供“糖分冲刺”效果
+		在附近时大幅提高运气，并提供“糖果冲刺”效果
 		'''
 }
 
@@ -1048,7 +1048,7 @@ Omnistation2: {
 		'''
 		可无限次重复使用
 		拥有所有原版增益站的效果
-		在附近时大幅提高运气，并提供“糖分冲刺”效果
+		在附近时大幅提高运气，并提供“糖果冲刺”效果
 		'''
 }
 
@@ -1091,7 +1091,7 @@ WoodenToken: {
 }
 
 AbominationnBody: {
-	DisplayName: 憎恶大衣
+	DisplayName: 憎恶上衣
 	Tooltip: ""
 }
 
@@ -1455,7 +1455,7 @@ WormSnack: {
 }
 
 EnchantedTree: {
-	DisplayName: 附魔树
+	DisplayName: 魔石合成树
 	Tooltip:
 		'''
 		可复制某些复杂的物品和组件
@@ -1482,7 +1482,7 @@ ChestWizard: {
 	Ruminate: "[c/FF3399:按住左Shift查看更多细节]"
 	Rumination:
 		'''
-		右键点击该图格以使用
+		右键点击放置的箱子巫师以使用
 		使用搜索栏查找物品
 		选中物品即可取出
 		右键点击搜索栏可重置文本
@@ -1516,8 +1516,8 @@ PotionCooler: {
 	Tooltip:
 		'''
 		放在物品栏中即可生效
-		使用<right>打开
-		手持药水时在物品栏中使用<right>，可直接将其存入冷藏箱
+		按<right>打开
+		手持药水时在物品栏中按<right>，可直接将其存入冷藏箱
 		存放药水并为你提供其增益效果
 		存放其中的药水由所有玩家共享
 		开关状态不在玩家之间共享
@@ -1535,7 +1535,7 @@ PotionCoolerInactive: {
 	Tooltip:
 		'''
 		放在物品栏中即可生效
-		效果当前未激活，使用<right>重新激活
+		效果当前未激活，按<right>重新激活
 		存放药水并为你提供其增益效果
 		“开一瓶冰镇的来喝！”
 		'''
@@ -1544,7 +1544,7 @@ PotionCoolerInactive: {
 LucyTheAxe.Eaten: 等等，不要。等等……不要！！！
 
 GalacticReformer: {
-	DisplayName: 银河重塑器
+	DisplayName: 银河重构器
 	Tooltip:
 		'''
 		摧毁一片巨大区域内的物块
@@ -1577,7 +1577,7 @@ MiniObsidianInstaBridge: {
 	DisplayName: 迷你黑曜石速建平台
 	Tooltip:
 		'''
-		在光标位置生成一座黑曜石平台长桥
+		在光标位置生成一座黑曜石平台桥
 		不会破坏任何物块，碰到实心物块时停止
 		'''
 }

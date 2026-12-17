@@ -11,12 +11,12 @@ FargoServerConfig: {
 
 	UnlimitedAmmo: {
 		Label: "[i:771] 在困难模式中，背包中的某种弹药堆叠多于3996时不消耗"
-		Tooltip: 困难模式下，若某种弹药堆叠数量不少于3996，则不消耗。
+		Tooltip: 困难模式下，弹药堆叠数量不少于3996时不消耗。
 	}
 
 	UnlimitedConsumableWeapons: {
 		Label: "[i:42] 在困难模式中，某种消耗品武器堆叠多于3996时不消耗"
-		Tooltip: 困难模式下，若某种消耗品武器堆叠数量不少于3996，则不消耗。
+		Tooltip: 困难模式下，消耗品武器堆叠数量不少于3996时不消耗。
 	}
 
 	PotionCooler: {
@@ -61,7 +61,7 @@ FargoServerConfig: {
 
 	Fountains: {
 		Label: "[i:909] 喷泉改变生物群落"
-		Tooltip: 喷泉会使附近区域被视为其对应的生物群落。
+		Tooltip: 喷泉会使附近区域视为其对应的生物群落。
 	}
 
 	PermanentStationsNearby: {
@@ -76,12 +76,12 @@ FargoServerConfig: {
 
 	BannerRecipes: {
 		Label: "[i:1683] 旗帜合成表"
-		Tooltip: 添加将旗帜转化为该旗帜对应敌怪掉落的稀有物品的配方。同时阻止雕像生成的敌怪增加旗帜计数。
+		Tooltip: 添加将旗帜转化为该旗帜对应敌怪掉落的稀有物品的配方。阻止雕像生成的敌怪增加旗帜计数。
 	}
 
 	ContainerRecipes: {
-		Label: "[i:WoodenCrate] 容器配方"
-		Tooltip: 添加将板条箱、宝藏袋、草药袋及其他容器转化为其中可掉落的各种物品的配方。
+		Label: "[i:WoodenCrate] 宝匣配方"
+		Tooltip: 添加将宝匣、宝藏袋、草药袋及其他容器转化为其中可掉落的各种物品的配方。
 	}
 
 	MiscRecipes: {
@@ -169,7 +169,7 @@ FargoServerConfig: {
 
 	PiggyBankAcc: {
 		Label: "[i:87] 信息与建筑类物品效果在猪猪存钱罐中生效"
-		Tooltip: 允许诸如PDA组件、喷漆器和负重石等物品在猪猪存钱罐中时也提供效果。
+		Tooltip: 允许诸如个人数字助手组件、喷漆器和负重石等物品在猪猪存钱罐中时也提供效果。
 	}
 
 	ModdedPiggyBankAcc: {
@@ -188,8 +188,8 @@ FargoServerConfig: {
 	}
 
 	SaferBoundNPCs: {
-		Label: "[i:1274] 可救援的城镇NPC不受伤害"
-		Tooltip: 防止可救援的城镇NPC被敌怪伤害和杀死。
+		Label: "[i:1274] 可解救的城镇NPC不受伤害"
+		Tooltip: 防止可解救的城镇NPC被敌怪伤害和杀死。
 	}
 
 	ExtractSpeed: {
@@ -199,7 +199,7 @@ FargoServerConfig: {
 
 	PylonsIgnoreEvents: {
 		Label: "[i:4876] 事件期间可以使用晶塔"
-		Tooltip: 即使事件正在进行，也允许使用晶塔。
+		Tooltip: 允许事件正在进行时使用晶塔。
 	}
 
 	SafeTerraformers: {
@@ -227,8 +227,8 @@ FargoServerConfig: {
 	}
 
 	InstantItems: {
-		Label: "[i:Dynamite] 即时物品"
-		Tooltip: 启用/禁用即时物品，例如快速房屋、速建平台和地狱直通车。
+		Label: "[i:Dynamite] 快速物品"
+		Tooltip: 启用/禁用快速物品，例如快速房屋、速建平台和地狱直通车。
 	}
 
 	FasterBedSpeed: {
@@ -246,7 +246,7 @@ FargoClientConfig: {
 	}
 
 	ExpandedTooltips: {
-		Label: "[i:171] 显示突变体模组改动提示"
+		Label: "[i:171] 显示Mutant模组改动提示"
 		Tooltip:
 			'''
 			为获得本模组新增或修改效果的物品添加提示行。
@@ -288,13 +288,13 @@ FargoClientConfig: {
 	}
 
 	HideTogglerWhenInventoryIsClosed: {
-		Label: "[s:Fargowiltas/SoulToggler] 仅在打开物品栏时显示切换菜单"
-		Tooltip: 关闭物品栏时自动隐藏切换菜单。
+		Label: "[s:Fargowiltas/SoulToggler] 只在开启物品栏时，才会显示饰品效果菜单"
+		Tooltip: 如果开启，饰品效果菜单会在你关闭物品栏时自动隐藏。
 	}
 
 	ToggleSearchReset: {
-		Label: "[s:Fargowiltas/SoulToggler] 关闭时重置切换菜单搜索栏"
-		Tooltip: 切换关闭菜单时搜索栏是保留还是重置。
+		Label: "[s:Fargowiltas/SoulToggler] 饰品效果菜单关闭时重置搜索栏"
+		Tooltip: 切换饰品效果菜单关闭时，搜索栏是保留还是重置。
 	}
 
 	TransparentFriendlyProjectiles: {
@@ -306,14 +306,14 @@ FargoClientConfig: {
 		Label: "[i:3230] 多人模式死亡观战"
 		Tooltip:
 			'''
-			允许多名死亡玩家在多人模式中观战其他玩家。
+			允许死亡玩家在多人模式中观战其他玩家。
 			使用鼠标左键和右键可在存活的玩家之间切换观战目标。
 			'''
 	}
 
 	DisableAllScopeView: {
-		Label: "[i:RifleScope][i:SniperRifle] 切换所有瞄准镜双目视图"
-		Tooltip: 允许切换瞄准镜双目视图。
+		Label: "[i:RifleScope][i:SniperRifle] 切换所有瞄准镜的望远镜效果"
+		Tooltip: 允许切换瞄准镜的望远镜效果。
 	}
 
 	Headers: {
@@ -322,8 +322,8 @@ FargoClientConfig: {
 	}
 
 	AnimatedRecipeGroups: {
-		Label: "[i:9] 动态合成组图标"
-		Tooltip: 显示配方组时，其图标是否在组内可用物品之间轮播。
+		Label: "[i:9] 合成配方替代材料轮换显示"
+		Tooltip: 显示合成配方中的可替换材料时，其中图标是否在可用物品之间轮播。
 	}
 
 	HideUnlimitedBuffs: {
@@ -369,26 +369,26 @@ SeasonSelections: {
 Common.CanSpawn: 可以生成
 
 ScopedBinocularViews: {
-	Tooltip: 瞄准镜双目视图
+	Tooltip: 瞄准镜望远镜效果
 
 	AllDisabled: {
 		Label: 全部禁用
-		Tooltip: 禁用步枪瞄准镜和狙击步枪的双目视图
+		Tooltip: 禁用步枪瞄准镜和狙击步枪的望远镜效果
 	}
 
 	RifleScopeAccessoryDisabled: {
 		Label: 步枪瞄准镜
-		Tooltip: 禁用步枪瞄准镜的双目视图
+		Tooltip: 禁用步枪瞄准镜的望远镜效果
 	}
 
 	SniperRifleScopeDisabled: {
 		Label: 狙击步枪
-		Tooltip: 禁用狙击步枪的双目视图
+		Tooltip: 禁用狙击步枪的望远镜效果
 	}
 
 	AllEnabled: {
 		Label: 全部启用
-		Tooltip: 不改变瞄准镜双目视图的行为
+		Tooltip: 不改变瞄准镜望远镜效果的行为
 	}
 }
 
@@ -402,7 +402,7 @@ UnlimitedBuffSelections: {
 
 	BossOnly: {
 		Label: Boss战期间
-		Tooltip: 仅在任何Boss存活时启用
+		Tooltip: 仅在任意Boss存活时启用
 	}
 
 	Off: {
@@ -412,21 +412,21 @@ UnlimitedBuffSelections: {
 }
 
 DebuffDisplayMode: {
-	Tooltip: 是否在玩家附近显示减益
+	Tooltip: 是否在玩家旁边显示减益
 
 	Disabled: {
 		Label: 禁用
-		Tooltip: 减益不会显示在玩家附近
+		Tooltip: 减益不会显示在玩家旁边
 	}
 
 	Icon: {
 		Label: 仅图标
-		Tooltip: 减益会显示在玩家附近
+		Tooltip: 减益会显示在玩家旁边
 	}
 
 	IconTimer: {
 		Label: 图标与计时
-		Tooltip: 减益会显示在玩家附近并带有计时器
+		Tooltip: 减益会显示在玩家旁边并带有计时器
 	}
 }
 
@@ -435,11 +435,11 @@ DebuffDisplayPosition: {
 
 	Top: {
 		Label: 顶部
-		Tooltip: 减益显示在玩家上方
+		Tooltip: 减益显示在玩家头顶
 	}
 
 	Bottom: {
 		Label: 底部
-		Tooltip: 减益显示在玩家下方
+		Tooltip: 减益显示在玩家脚下
 	}
 }

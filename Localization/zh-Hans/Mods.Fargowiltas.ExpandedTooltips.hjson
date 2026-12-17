@@ -26,11 +26,11 @@ SacrificablePlural: 还可以喂给松鼠{0}次
 Sacrificable: 还可以喂给松鼠1次
 SacrificeEvent: 喂给松鼠以触发特殊事件
 SacrificeEventPlural: 喂给松鼠{0}个以触发特殊事件
-EnchantedTreeDupable: 可通过附魔树复制
-ScopeViewToggle: 双目视野已禁用
-Shimmerable: 可用微光转化为
-ShimmerableFrom: 可用微光转化自
-ShimmerableBoth: 可用微光相互转化
+EnchantedTreeDupable: 可通过魔石合成树复制
+ScopeViewToggle: 望远镜效果已禁用
+Shimmerable: 可在微光中转化为
+ShimmerableFrom: 可在微光中由以下物品转化：
+ShimmerableBoth: 可在微光中相互转化
 TreeTreasure: 可从伐木工的树木宝藏中获得
 FasterBedSpeed: 完全入睡后额外将时间加快{0}倍
 PermanentEffectNearbyPickup: 获取后，放置时永久为附近玩家提供{0}增益

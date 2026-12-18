@@ -1139,17 +1139,17 @@ LumberjackPants: {
 }
 
 MutantBody: {
-	DisplayName: Mutant Body
+	DisplayName: Ancient Mutant Body
 	Tooltip: ""
 }
 
 MutantMask: {
-	DisplayName: Mutant Mask
+	DisplayName: Ancient Mutant Mask
 	Tooltip: ""
 }
 
 MutantPants: {
-	DisplayName: Mutant Pants
+	DisplayName: Ancient Mutant Pants
 	Tooltip: ""
 }
 

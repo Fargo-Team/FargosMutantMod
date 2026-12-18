@@ -175,8 +175,8 @@ FargoServerConfig: {
 	}
 
 	RottenEggs: {
-		Label: "[i:1809] Powerful Rotten Eggs"
-		Tooltip: Drastically increases the damage that Rotten Eggs deal to NPCs.
+		Label: "[i:RottenEgg] Powerful Rotten Eggs and Flymeal"
+		Tooltip: Drastically increases the damage that Rotten Eggs and Flymeal deal to NPCs.
 	}
 
 	SaferBoundNPCs: {

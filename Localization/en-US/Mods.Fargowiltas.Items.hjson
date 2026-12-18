@@ -132,7 +132,7 @@ BattleCry: {
 		'''
 		Left click to toggle increased spawn rates
 		Right click to toggle decreased spawn rates
-		Increased effect outside of events
+		Decreased effect during events
 		Does not stack with [i:BattlePotion][i:CalmingPotion][i:WaterCandle][i:PeaceCandle][i:Fargowiltas/WarHorn]
 		May also be toggled between modes by right clicking the item in the inventory
 		'''
@@ -1139,17 +1139,17 @@ LumberjackPants: {
 }
 
 MutantBody: {
-	DisplayName: Mutant Body
+	DisplayName: Ancient Mutant Body
 	Tooltip: ""
 }
 
 MutantMask: {
-	DisplayName: Mutant Mask
+	DisplayName: Ancient Mutant Mask
 	Tooltip: ""
 }
 
 MutantPants: {
-	DisplayName: Mutant Pants
+	DisplayName: Ancient Mutant Pants
 	Tooltip: ""
 }
 
@@ -1164,7 +1164,7 @@ LumberJaxe: {
 
 Abominationn: {
 	DisplayName: Abominationn
-	Tooltip: "'I sure wish I was a boss.'"
+	Tooltip: "'Still throwing yourself into danger until you brute force it, I see...'"
 }
 
 Angler: {
@@ -1194,7 +1194,7 @@ Demolitionist: {
 
 Deviantt: {
 	DisplayName: Deviantt
-	Tooltip: "'Embrace suffering... and while you're at it, embrace another purchase!'"
+	Tooltip: "'I'm morally bankrupt? No, the bank loves me!'"
 }
 
 Dryad: {
@@ -1239,7 +1239,7 @@ Merchant: {
 
 Mutant: {
 	DisplayName: Mutant
-	Tooltip: "'You're lucky I'm on your side.'"
+	Tooltip: "'Your urge to get stronger… that's what I like seeing in people.'"
 }
 
 Nurse: {

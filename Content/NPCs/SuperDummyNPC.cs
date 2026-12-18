@@ -50,6 +50,16 @@ public class SuperDummyNPC : ModNPC
         {
             NPC.active = false;
         }
+
+        if (Main.rand.NextBool(20))
+        {
+            switch (Main.rand.Next(15, 18))
+            {
+                case 15: NPC.HitSound = SoundID.NPCHit15; break;
+                case 16: NPC.HitSound = SoundID.NPCHit16; break;
+                case 17: NPC.HitSound = SoundID.NPCHit17; break;
+            }
+        }
     }
 
     public override void HitEffect(NPC.HitInfo hit)

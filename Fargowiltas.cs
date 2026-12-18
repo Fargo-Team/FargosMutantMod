@@ -705,12 +705,13 @@ public class Fargowiltas : Mod
                     break;
                 case PacketID.BetsySummon:
                     {
+                        int plr = reader.ReadInt32();
+                        Point standPos = new(reader.ReadInt32(), reader.ReadInt32());
                         if (Main.netMode == NetmodeID.Server)
                         {
                             FargowiltasDetours.BetsyEggUsed = true;
                             Item egg = new(ModContent.ItemType<BetsyEgg>());
-                            Player player = Main.player[reader.ReadInt32()];
-                            Point standPos = new(reader.ReadInt32(), reader.ReadInt32());
+                            Player player = Main.player[plr];
                             DD2Event.SummonCrystal(standPos.X, standPos.Y, player.whoAmI);
                             DD2Event.TimeLeftBetweenWaves = 0;
                             NPC.waveNumber = 6;

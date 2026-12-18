@@ -1094,12 +1094,12 @@ AbominationnBody: {
 }
 
 AbominationnMask: {
-	DisplayName: Abominable Hat
+	DisplayName: Abominable Fedora
 	Tooltip: ""
 }
 
 AbominationnPants: {
-	DisplayName: Abominable Pants
+	DisplayName: Abominable Boots
 	Tooltip: ""
 }
 

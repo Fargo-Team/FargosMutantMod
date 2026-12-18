@@ -10,7 +10,7 @@ WormDown: После победы над гигантским червём ил�
 PinkyDown: После победы над Пинки
 ScoutDown: После победы над гоблином-разведчиком
 DoctorDown: После победы над доктором Бонсом
-MinerDown: После победы над мёртвым шахтёром
+MinerDown: После победы над скелетом-шахтёром
 TimDown: После победы над Тимом
 GnomeDown: После победы над гномом
 GoldSlimeDown: После победы над золотым слизнем
@@ -63,8 +63,6 @@ SkyBlueFlower: После того, как вы подобрали небесн�
 BlueBerries: После того, как вы подобрали синие ягоды
 PurpleMucos: После того, как вы подобрали пурпурную слизь
 VioletHusk: После того, как вы подобрали фиолетовый хитин
-PinkPricklyPear: После того, как вы подобрали розовую колючую грушу
+PinkPricklyPear: После того, как вы подобрали розовую опунцию
 BlackInk: После того, как вы подобрали чернила
 OwnsRegionalWood: После того, как вы подобрали этот тип древесины
-// BloodEelDown: Mods.Fargowiltas.Conditions.BloodEelDown
-// BloodGoblinDown: Mods.Fargowiltas.Conditions.BloodGoblinDown

@@ -4,7 +4,7 @@ Common: {
 }
 
 SpacePylonNotNearSiblings: Этому пилон нужны мутировавшие собратья, чтобы работать.
-NearbySpacePylonNotNearSiblings: Пилон поблизости нужны мутировавшие собратья, чтобы работать.
+NearbySpacePylonNotNearSiblings: Пилону поблизости нужны мутировавшие собратья, чтобы работать.
 NewItemUnlocked: Новый предмет доступен в магазине у: {0}!
 HaveAwoken: "{0} пробуждается!"
 // Cancel Event
@@ -32,7 +32,7 @@ OverloadBrain: Галактический разум спускается с н�
 OverloadCultist: Оглущающие молитвы заполняют ваши уши!
 OverloadDarkMage: Чувство, будто вы разозлили библиотекаря!
 OverloadDeer: Постоянство начинает брать верх!
-OverloadDestroyer: Планета трясётся от самого ядра!
+OverloadDestroyer: Земля трясётся с математической точностью!
 OverloadEmpress: «Пулевой рай» спускается на землю!
 OverloadEye: Неисчисляемые уставившиеся глаза сливаются воедино!
 OverloadFish: Океан содрогается в ужасе!
@@ -45,6 +45,6 @@ OverloadSkele: Великий грохот костей доносится из 
 OverloadSlimeCrown: Добро пожаловать в истинный дождь слизней!
 OverloadTwins: Эти глаза переполняются решимостью!
 OverloadWall: Крепость из плоти восстаёт из глубин!
-OverloadWorm: Земля трясётся с математической точностью!
+OverloadWorm: Планета трясётся от самого ядра!
 // Swarm Misc
 SwarmDefeated: Перегруженный босс побеждён!

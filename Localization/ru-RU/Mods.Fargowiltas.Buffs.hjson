@@ -9,7 +9,7 @@ Semistation: {
 }
 
 WoodDrop: {
-	DisplayName: Выпадение древесины
+	DisplayName: Выпадение дерева
 	Description: Mods.Fargowiltas.BuffDescription.WoodDrop
 }
 

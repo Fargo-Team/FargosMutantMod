@@ -1139,17 +1139,17 @@ LumberjackPants: {
 }
 
 MutantBody: {
-	DisplayName: Тело Мутанта
+	DisplayName: Древнее тело Мутанта
 	Tooltip: ""
 }
 
 MutantMask: {
-	DisplayName: Маска Мутанта
+	DisplayName: Древняя маска Мутанта
 	Tooltip: ""
 }
 
 MutantPants: {
-	DisplayName: Штаны Мутанта
+	DisplayName: Древние штаны Мутанта
 	Tooltip: ""
 }
 

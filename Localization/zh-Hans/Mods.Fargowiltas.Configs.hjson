@@ -182,6 +182,11 @@ FargoServerConfig: {
 		Tooltip: 钱币槽会在世界中跟随你。
 	}
 
+	RottenEggs: {
+		Label: "[i:1809] 强力臭蛋（秒杀城镇NPC）"
+		Tooltip: 大幅提高臭蛋对NPC造成的伤害。
+	}
+
 	SaferBoundNPCs: {
 		Label: "[i:1274] 可解救的城镇NPC不受伤害"
 		Tooltip: 防止可解救的城镇NPC被敌怪伤害和杀死。

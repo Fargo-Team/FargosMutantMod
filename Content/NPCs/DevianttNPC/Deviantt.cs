@@ -546,7 +546,8 @@ public class Deviantt : ModNPC
         SpriteEffects effects = SpriteEffects.None;
 
         Vector2 position = NPC.Center - screenPos + new Vector2(-4 * NPC.direction, NPC.gfxOffY - 5);
-        if ((bool?)Fargowiltas.SoulsMod?.Call("GiftsReceived") == false && !NPC.IsABestiaryIconDummy)
+        
+        if ((bool?)Fargowiltas.SoulsMod?.Call("CanReceiveGift") == true && !NPC.IsABestiaryIconDummy)
         {
             Color color26 = Main.DiscoColor;
             color26.A = 0;
@@ -555,6 +556,7 @@ public class Deviantt : ModNPC
             scale *= NPC.scale;
             sb.Draw(texture, position, new Microsoft.Xna.Framework.Rectangle?(rectangle), color26, NPC.rotation, origin2, scale, effects, 0);
         }
+        
 
         //if (NPC.IsShimmerVariant)
         //    offset = -3;

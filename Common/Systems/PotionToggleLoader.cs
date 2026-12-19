@@ -1,4 +1,5 @@
-﻿using Fargowiltas.Content.Items.Summons;
+﻿using Fargowiltas.Content.Items.Misc;
+using Fargowiltas.Content.Items.Summons;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -23,7 +24,7 @@ public class PotionToggleLoader : ModSystem
         for (int i = 0; i < ContentSamples.ItemsByType.Count; i++)
         {
             Item item = ContentSamples.ItemsByType[i];
-            if (item.buffTime >= 60 * 60 * 2 && item.ModItem is not BaseSpawnBooster)
+            if (!PotionCooler.CannotGoInPotionCooler(item))
             {
                 RegisterToggle(new PotionToggle(i, item.buffType));
             }

@@ -260,7 +260,7 @@ public class FargoGlobalItem : GlobalItem
             bool infInventory = FargoServerConfig.Instance.UnlimitedPotionBuffs is UnlimitedBuffSelections.On || (FargoServerConfig.Instance.UnlimitedPotionBuffs is UnlimitedBuffSelections.BossOnly && FargoUtils.AnyBossAlive());
             if ((infInventory || FargoServerConfig.Instance.PotionCooler) && item.maxStack > 1)
             {
-                if (item.buffType != 0 && item.buffTime >= 60 * 60 * 2)
+                if (!PotionCooler.CannotGoInPotionCooler(item))
                 {
                     line = new TooltipLine(Mod, "TooltipUnlim", $"[s:Fargowiltas/InfinitePotions] [c/AAAAAA:{Language.GetTextValue($"Mods.Fargowiltas.ExpandedTooltips.UnlimitedBuff30", FargoServerConfig.Instance.UnlimitedPotionBuffsAmount)}]");
                     tooltips.Add(line);

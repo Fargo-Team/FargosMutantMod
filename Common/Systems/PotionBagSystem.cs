@@ -1,4 +1,5 @@
 ﻿using Fargowiltas.Common.Configs;
+using Fargowiltas.Content.Items.Misc;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
@@ -200,7 +201,7 @@ public class PotionBagSystem : ModSystem
             !FargoUtils.AnyBossAlive()))
             return;
 
-        if (count >= MaxPotions && item.buffType != 0 && item.buffTime >= 60 * 60 * 2)
+        if (count >= MaxPotions && !PotionCooler.CannotGoInPotionCooler(item))
         {
             player.FargoMutant().ActivePotions.Add(item.buffType);
 

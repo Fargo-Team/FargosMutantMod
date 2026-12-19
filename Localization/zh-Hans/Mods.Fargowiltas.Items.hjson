@@ -131,11 +131,11 @@ BattleCry: {
 	DisplayName: 战斗号角
 	Tooltip:
 		'''
-		左键单击切换提高生成率
-		右键单击切换降低生成率
-		在事件之外效果更强
+		左键单击切换是否提高敌怪生成率
+		右键单击切换是否降低敌怪生成率
+		事件期间效果减弱
 		无法与以下物品叠加：[i:BattlePotion][i:CalmingPotion][i:WaterCandle][i:PeaceCandle][i:Fargowiltas/WarHorn]
-		也可以在物品栏中右键单击该物品来切换模式
+		也可在物品栏中右键单击该物品切换模式
 		'''
 	Battle: 战争
 	Calming: 镇静
@@ -1101,7 +1101,7 @@ AbominationnMask: {
 }
 
 AbominationnPants: {
-	DisplayName: 憎恶长裤
+	DisplayName: 憎恶靴子
 	Tooltip: ""
 }
 
@@ -1141,17 +1141,17 @@ LumberjackPants: {
 }
 
 MutantBody: {
-	DisplayName: 突变躯体
+	DisplayName: 远古突变躯体
 	Tooltip: ""
 }
 
 MutantMask: {
-	DisplayName: 突变面具
+	DisplayName: 远古突变面具
 	Tooltip: ""
 }
 
 MutantPants: {
-	DisplayName: 突变裤
+	DisplayName: 远古突变裤
 	Tooltip: ""
 }
 
@@ -1166,7 +1166,7 @@ LumberJaxe: {
 
 Abominationn: {
 	DisplayName: 憎恶
-	Tooltip: “我当然希望我是一个Boss……”
+	Tooltip: “看来你还是老样子，哪儿危险就往哪儿冲，非得硬闯过去才罢休……”
 }
 
 Angler: {
@@ -1196,7 +1196,7 @@ Demolitionist: {
 
 Deviantt: {
 	DisplayName: 戴薇安
-	Tooltip: “感受痛苦吧……受虐时别忘了来我这买新东西！”
+	Tooltip: “你说我道德破产？怎么可能，银行可喜欢我了！”
 }
 
 Dryad: {
@@ -1241,7 +1241,7 @@ Merchant: {
 
 Mutant: {
 	DisplayName: 突变体
-	Tooltip: “你很幸运，我站在你这边。”
+	Tooltip: “你这股想变强的劲头……我最欣赏的就是这一点。”
 }
 
 Nurse: {

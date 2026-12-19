@@ -183,8 +183,8 @@ FargoServerConfig: {
 	}
 
 	RottenEggs: {
-		Label: "[i:1809] 强力臭蛋（秒杀城镇NPC）"
-		Tooltip: 大幅提高臭蛋对NPC造成的伤害。
+		Label: "[i:1809] 强力臭蛋（秒杀城镇NPC）和飞虫剑"
+		Tooltip: 大幅提高臭蛋和飞虫剑对NPC造成的伤害。
 	}
 
 	SaferBoundNPCs: {

@@ -540,7 +540,7 @@ public class FargoPlayer : ModPlayer
                 Player.buffImmune[potToggle.BuffID] = true;
             }*/
         }
-        if (PotionCooler)
+        //if (PotionCooler)
             PotionBagSystem.ApplyCoolerBuffs(Player);
     }
     public override void DrawEffects(PlayerDrawSet drawInfo, ref float r, ref float g, ref float b, ref float a, ref bool fullBright)

@@ -654,10 +654,15 @@ public class Fargowiltas : Mod
                 case PacketID.SyncTreeEntities:
                     {
                         EnchantedTreeSheet.EnchantedTrees = [];
+                        bool requestfruits = reader.ReadBoolean(); 
                         int arrayLength = reader.ReadInt32();
                         for (int m = 0; m < arrayLength; m++)
                         {
                             EnchantedTreeSheet.EnchantedTrees.Add(new Point16(reader.ReadInt32(), reader.ReadInt32()));
+                        }
+                        if (Main.netMode != NetmodeID.Server && requestfruits)
+                        {
+                            FargoNet.RequestEnchantedTreeStuff(Main.myPlayer, true);
                         }
                         if (Main.netMode == NetmodeID.Server)
                         {
@@ -668,9 +673,15 @@ public class Fargowiltas : Mod
                 case PacketID.RequestEnchantedTreeStuff:
                     if (Main.netMode == NetmodeID.Server)
                     {
+                        bool fruits = reader.ReadBoolean();
                         int plr = reader.ReadByte();
-                        FargoNet.SendEnchantedTreesListPacket(plr);
-                        FargoNet.SendEnchantedTreeFruitPacket(plr);
+                        if (fruits)
+                            for (int i = 0; i < EnchantedTreeSheet.EnchantedTrees.Count; i++)
+                            {
+                                FargoNet.SendEnchantedTreeFruitPacket(i, plr);
+                            }
+                        else
+                            FargoNet.SendEnchantedTreesListPacket(plr, true);
                     }
                     break;
                 case PacketID.SyncPotionToggles: // Sync potion toggles
@@ -694,12 +705,13 @@ public class Fargowiltas : Mod
                     break;
                 case PacketID.BetsySummon:
                     {
+                        int plr = reader.ReadInt32();
+                        Point standPos = new(reader.ReadInt32(), reader.ReadInt32());
                         if (Main.netMode == NetmodeID.Server)
                         {
                             FargowiltasDetours.BetsyEggUsed = true;
                             Item egg = new(ModContent.ItemType<BetsyEgg>());
-                            Player player = Main.player[reader.ReadInt32()];
-                            Point standPos = new(reader.ReadInt32(), reader.ReadInt32());
+                            Player player = Main.player[plr];
                             DD2Event.SummonCrystal(standPos.X, standPos.Y, player.whoAmI);
                             DD2Event.TimeLeftBetweenWaves = 0;
                             NPC.waveNumber = 6;
@@ -1019,144 +1031,139 @@ public class Fargowiltas : Mod
     private static readonly List<Vector2>? dD2Event_deadGoblinSpots = typeof(DD2Event).GetField("_deadGoblinSpots", FargoUtils.UniversalBindingFlags).GetValue(null) as List<Vector2>;
     internal static bool TryClearEvents(out bool didClearSomething)
     {
-        bool canClearEvent = FargoWorld.AbomClearCD <= 0;
         didClearSomething = false;
-        if (canClearEvent)
+        if (Main.invasionType != 0)
         {
-            FargoWorld.AbomClearCD = 7200;
-            if (Main.invasionType != 0)
-            {
-                didClearSomething = true;
-                Main.invasionType = 0;
-                FargoUtils.PrintLocalization("MessageInfo.CancelEvent", new Color(175, 75, 255));
-            }
+            didClearSomething = true;
+            Main.invasionType = 0;
+            FargoUtils.PrintLocalization("MessageInfo.CancelEvent", new Color(175, 75, 255));
+        }
 
-            if (Main.pumpkinMoon)
-            {
-                didClearSomething = true;
-                Main.pumpkinMoon = false;
-                FargoUtils.PrintLocalization("MessageInfo.CancelPumpkinMoon", new Color(175, 75, 255));
-            }
+        if (Main.pumpkinMoon)
+        {
+            didClearSomething = true;
+            Main.pumpkinMoon = false;
+            FargoUtils.PrintLocalization("MessageInfo.CancelPumpkinMoon", new Color(175, 75, 255));
+        }
 
-            if (Main.snowMoon)
-            {
-                didClearSomething = true;
-                Main.snowMoon = false;
-                FargoUtils.PrintLocalization("MessageInfo.CancelFrostMoon", new Color(175, 75, 255));
-            }
+        if (Main.snowMoon)
+        {
+            didClearSomething = true;
+            Main.snowMoon = false;
+            FargoUtils.PrintLocalization("MessageInfo.CancelFrostMoon", new Color(175, 75, 255));
+        }
 
-            if (Main.eclipse)
-            {
-                didClearSomething = true;
-                Main.eclipse = false;
-                FargoUtils.PrintLocalization("MessageInfo.CancelEclipse", new Color(175, 75, 255));
-            }
+        if (Main.eclipse)
+        {
+            didClearSomething = true;
+            Main.eclipse = false;
+            FargoUtils.PrintLocalization("MessageInfo.CancelEclipse", new Color(175, 75, 255));
+        }
 
-            if (Main.bloodMoon)
-            {
-                didClearSomething = true;
-                Main.bloodMoon = false;
-                FargoUtils.PrintLocalization("MessageInfo.CancelBloodMoon", new Color(175, 75, 255));
-            }
+        if (Main.bloodMoon)
+        {
+            didClearSomething = true;
+            Main.bloodMoon = false;
+            FargoUtils.PrintLocalization("MessageInfo.CancelBloodMoon", new Color(175, 75, 255));
+        }
 
-            if (Main.WindyEnoughForKiteDrops)
-            {
-                didClearSomething = true;
-                Main.windSpeedTarget = 0;
-                Main.windSpeedCurrent = 0;
-                FargoUtils.PrintLocalization("MessageInfo.CancelWindyDay", new Color(175, 75, 255));
-            }
+        if (Main.WindyEnoughForKiteDrops)
+        {
+            didClearSomething = true;
+            Main.windSpeedTarget = 0;
+            Main.windSpeedCurrent = 0;
+            FargoUtils.PrintLocalization("MessageInfo.CancelWindyDay", new Color(175, 75, 255));
+        }
 
-            if (Main.slimeRain)
-            {
-                didClearSomething = true;
-                Main.StopSlimeRain(false);
-                Main.slimeWarningDelay = 1;
-                Main.slimeWarningTime = 1;
-            }
+        if (Main.slimeRain)
+        {
+            didClearSomething = true;
+            Main.StopSlimeRain(false);
+            Main.slimeWarningDelay = 1;
+            Main.slimeWarningTime = 1;
+        }
 
-            if (BirthdayParty.PartyIsUp)
-            {
-                didClearSomething = true;
-                BirthdayParty.CheckNight();
-            }
+        if (BirthdayParty.PartyIsUp)
+        {
+            didClearSomething = true;
+            BirthdayParty.CheckNight();
+        }
 
-            if (DD2Event.Ongoing)
-            {
-                didClearSomething = true;
-                DD2Event.Ongoing = false;
-                dD2Event_deadGoblinSpots?.Clear();
-                if (Main.netMode != NetmodeID.MultiplayerClient)
-                {
-                    NPC.totalInvasionPoints = 0f;
-                    NPC.waveKills = 0f;
-                    NPC.waveNumber = 0;
-                    DD2Event.WipeEntities();
-                }
-                FargoUtils.PrintLocalization("MessageInfo.CancelOOA", new Color(175, 75, 255));
-            }
-
-            if (Sandstorm.Happening)
-            {
-                didClearSomething = true;
-                Sandstorm.Happening = false;
-                Sandstorm.TimeLeft = 0;
-                Sandstorm.IntendedSeverity = 0;
-                FargoUtils.PrintLocalization("MessageInfo.CancelSandstorm", new Color(175, 75, 255));
-            }
-
-            // Keep in mind, only tower strengths are netsynced. It is best this way to avoid unnecessary netpackets
-            if (NPC.downedTowers && NPC.LunarApocalypseIsUp)
-            {
-                didClearSomething = true;
-                NPC.LunarApocalypseIsUp =
-                    NPC.TowerActiveSolar =
-                    NPC.TowerActiveVortex =
-                    NPC.TowerActiveNebula =
-                    NPC.TowerActiveStardust = false;
-
-                NPC.ShieldStrengthTowerSolar =
-                    NPC.ShieldStrengthTowerVortex =
-                    NPC.ShieldStrengthTowerNebula =
-                    NPC.ShieldStrengthTowerStardust = 0;
-
-                if (Main.netMode == NetmodeID.Server)
-                    NetMessage.SendData(MessageID.UpdateTowerShieldStrengths);
-
-                // Purge all towers
-                foreach (NPC n in Main.ActiveNPCs)
-                {
-                    if (n.type is NPCID.LunarTowerNebula or NPCID.LunarTowerSolar or NPCID.LunarTowerStardust or NPCID.LunarTowerVortex)
-                    {
-                        // This makes them automatically deactivate and netsync in AI
-                        n.ai[0] = 3f;
-                        n.ai[1] = 59f;
-                    }
-                }
-                FargoUtils.PrintLocalization("MessageInfo.CancelLunarEvent", new Color(175, 75, 255));
-            }
-            if (Main.IsItRaining || Main.IsItStorming)
-            {
-                didClearSomething = true;
-                Main.cloudAlpha = 0;
-                Main.StopRain();
-                if (Main.maxRaining != Main.oldMaxRaining)
-                {
-                    Main.oldMaxRaining = Main.maxRaining;
-                }
-                FargoUtils.PrintLocalization("MessageInfo.CancelRain", new Color(175, 75, 255));
-            }
-
-            foreach (Action action in ModEventActions)
-            {
-                action.Invoke();
-            }
+        if (DD2Event.Ongoing)
+        {
+            didClearSomething = true;
+            DD2Event.Ongoing = false;
+            dD2Event_deadGoblinSpots?.Clear();
             if (Main.netMode != NetmodeID.MultiplayerClient)
             {
-                NetMessage.SendData(MessageID.WorldData);
+                NPC.totalInvasionPoints = 0f;
+                NPC.waveKills = 0f;
+                NPC.waveNumber = 0;
+                DD2Event.WipeEntities();
             }
+            FargoUtils.PrintLocalization("MessageInfo.CancelOOA", new Color(175, 75, 255));
         }
-        return canClearEvent;
+
+        if (Sandstorm.Happening)
+        {
+            didClearSomething = true;
+            Sandstorm.Happening = false;
+            Sandstorm.TimeLeft = 0;
+            Sandstorm.IntendedSeverity = 0;
+            FargoUtils.PrintLocalization("MessageInfo.CancelSandstorm", new Color(175, 75, 255));
+        }
+
+        // Keep in mind, only tower strengths are netsynced. It is best this way to avoid unnecessary netpackets
+        if (NPC.downedTowers && NPC.LunarApocalypseIsUp)
+        {
+            didClearSomething = true;
+            NPC.LunarApocalypseIsUp =
+                NPC.TowerActiveSolar =
+                NPC.TowerActiveVortex =
+                NPC.TowerActiveNebula =
+                NPC.TowerActiveStardust = false;
+
+            NPC.ShieldStrengthTowerSolar =
+                NPC.ShieldStrengthTowerVortex =
+                NPC.ShieldStrengthTowerNebula =
+                NPC.ShieldStrengthTowerStardust = 0;
+
+            if (Main.netMode == NetmodeID.Server)
+                NetMessage.SendData(MessageID.UpdateTowerShieldStrengths);
+
+            // Purge all towers
+            foreach (NPC n in Main.ActiveNPCs)
+            {
+                if (n.type is NPCID.LunarTowerNebula or NPCID.LunarTowerSolar or NPCID.LunarTowerStardust or NPCID.LunarTowerVortex)
+                {
+                    // This makes them automatically deactivate and netsync in AI
+                    n.ai[0] = 3f;
+                    n.ai[1] = 59f;
+                }
+            }
+            FargoUtils.PrintLocalization("MessageInfo.CancelLunarEvent", new Color(175, 75, 255));
+        }
+        if (Main.IsItRaining || Main.IsItStorming)
+        {
+            didClearSomething = true;
+            Main.cloudAlpha = 0;
+            Main.StopRain();
+            if (Main.maxRaining != Main.oldMaxRaining)
+            {
+                Main.oldMaxRaining = Main.maxRaining;
+            }
+            FargoUtils.PrintLocalization("MessageInfo.CancelRain", new Color(175, 75, 255));
+        }
+
+        foreach (Action action in ModEventActions)
+        {
+            action.Invoke();
+        }
+        if (Main.netMode != NetmodeID.MultiplayerClient)
+        {
+            NetMessage.SendData(MessageID.WorldData);
+        }
+        return true;
     }
 
     // SpawnBoss(player, mod.NPCType("MyBoss"), true, 0, 0, "DerpyBoi 2", false);

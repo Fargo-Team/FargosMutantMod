@@ -3,52 +3,52 @@ Biome.Sky: 天空
 
 BuilderToggles: {
 	PlacementReachBuilderToggle: {
-		// FullViewText: Placement Range preview full view
-		// OutlineViewText: Placement Range preview outline
-		// DisabledText: Placement Range preview off
-		// NormalOpacityText: Right Click to cycle: Normal Opacity
-		// InverseOpacityText: Right Click to cycle: Inverse Opacity
+		FullViewText: 放置范围预览：完整视图
+		OutlineViewText: 放置范围预览：轮廓视图
+		DisabledText: 放置范围预览：关闭
+		NormalOpacityText: 右键单击切换：正常不透明度
+		InverseOpacityText: 右键单击切换：反色不透明度
 	}
 }
 
 InfoDisplays: {
 	PinnedStatDisplay0: {
-		// DisplayName: Pinned Stat Display0
-		// Empty: Empty Pin Slot
+		DisplayName: 已固定属性显示0
+		Empty: 空固定槽位
 	}
 
 	PinnedStatDisplay1: {
-		// DisplayName: Pinned Stat Display1
-		// Empty: Empty Pin Slot
+		DisplayName: 已固定属性显示1
+		Empty: 空固定槽位
 	}
 
 	PinnedStatDisplay2: {
-		// DisplayName: Pinned Stat Display2
-		// Empty: Empty Pin Slot
+		DisplayName: 已固定属性显示2
+		Empty: 空固定槽位
 	}
 
 	PinnedStatDisplay3: {
-		// DisplayName: Pinned Stat Display3
-		// Empty: Empty Pin Slot
+		DisplayName: 已固定属性显示3
+		Empty: 空固定槽位
 	}
 
 	PinnedStatDisplay4: {
-		// DisplayName: Pinned Stat Display4
-		// Empty: Empty Pin Slot
+		DisplayName: 已固定属性显示4
+		Empty: 空固定槽位
 	}
 
 	PinnedStatDisplay5: {
-		// DisplayName: Pinned Stat Display5
-		// Empty: Empty Pin Slot
+		DisplayName: 已固定属性显示5
+		Empty: 空固定槽位
 	}
 
 	PinnedStatDisplay6: {
-		// DisplayName: Pinned Stat Display6
-		// Empty: Empty Pin Slot
+		DisplayName: 已固定属性显示6
+		Empty: 空固定槽位
 	}
 
 	PinnedStatDisplay7: {
-		// DisplayName: Pinned Stat Display7
-		// Empty: Empty Pin Slot
+		DisplayName: 已固定属性显示7
+		Empty: 空固定槽位
 	}
 }

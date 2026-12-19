@@ -14,8 +14,8 @@ WoodDrop: {
 }
 
 BigSuckBuff: {
-	DisplayName: 超级黑洞
-	Description: 你正吞噬一切！
+	DisplayName: 黑洞
+	Description: 所有物品都会被吸入你的物品栏
 }
 
 CoolCrabBuff: {
@@ -24,169 +24,169 @@ CoolCrabBuff: {
 }
 
 WormSnackBuff: {
-	// DisplayName: Worm Snack
-	/* Description:
+	DisplayName: 蠕虫小吃
+	Description:
 		'''
-		Greatly increases Giant Worm spawn rates
-		Greatly increases Digger spawn rates in Hardmode
-		''' */
+		大幅提高巨型蠕虫的生成率
+		困难模式下大幅提高挖掘怪的生成率
+		'''
 }
 
 AmalgamatedSkullBuff: {
-	// DisplayName: Amalgamated Skull
-	// Description: Greatly increases dungeon skeleton gunner spawn rates
+	DisplayName: 聚合头骨
+	Description: 大幅提高地牢骷髅枪手的生成率
 }
 
 AmalgamatedSpiritBuff: {
-	// DisplayName: Amalgamated Spirit
-	// Description: Greatly increases dungeon skeleton mages spawn rates
+	DisplayName: 聚合灵魂
+	Description: 大幅提高地牢骷髅法师的生成率
 }
 
 AthenianIdolBuff: {
-	// DisplayName: Athenian Idol
-	// Description: Greatly increases Medusa spawn rates
+	DisplayName: 雅典神像
+	Description: 大幅提高美杜莎的生成率
 }
 
 AttractiveOreBuff: {
-	// DisplayName: Attractive Ore
-	// Description: Greatly increases Undead Miner spawn rates
+	DisplayName: 吸引人的矿物
+	Description: 大幅提高不死矿工的生成率
 }
 
 CloudSnackBuff: {
-	// DisplayName: Cloud Snack
-	// Description: Greatly increases Wyvern spawn rates
+	DisplayName: 白云棉花糖
+	Description: 大幅提高飞龙的生成率
 }
 
 ClownLicenseBuff: {
-	// DisplayName: Clown License
-	// Description: Greatly increases Clown spawn rates
+	DisplayName: 小丑资格证
+	Description: 大幅提高小丑的生成率
 }
 
 CoreoftheFrostCoreBuff: {
-	// DisplayName: Core of the Frost Core
-	// Description: Greatly increases Ice Golem spawn rates
+	DisplayName: 极寒核
+	Description: 大幅提高冰雪巨人的生成率
 }
 
 CorruptChestBuff: {
-	// DisplayName: Corrupt Chest
-	// Description: Causes Corrupt Mimics to spawn in the underground Corruption
+	DisplayName: 腐化宝箱
+	Description: 使腐化宝箱怪在地下的腐化之地生成
 }
 
 CrimsonChestBuff: {
-	// DisplayName: Crimson Chest
-	// Description: Causes Crimson Mimics to spawn in the underground Crimson
+	DisplayName: 猩红宝箱
+	Description: 使猩红宝箱怪在地下的猩红之地生成
 }
 
 DemonicPlushieBuff: {
-	// DisplayName: Demonic Plushie
-	// Description: Greatly increases Red Devil spawn rates
+	DisplayName: 恶魔玩具
+	Description: 大幅提高红魔鬼的生成率
 }
 
 DilutedRainbowMatterBuff: {
-	// DisplayName: Diluted Rainbow Matter
-	// Description: Greatly increases Rainbow Slime spawn rates
+	DisplayName: 稀释彩虹物质
+	Description: 大幅提高彩虹史莱姆的生成率
 }
 
 EggplantBuff: {
-	// DisplayName: Eggplant
-	// Description: Greatly increases Doctor Bones spawn rates
+	DisplayName: 茄子
+	Description: 大幅提高骷髅博士的生成率
 }
 
 ForbiddenForbiddenFragmentBuff: {
-	// DisplayName: Forbidden Forbidden Fragment
-	// Description: Greatly increases Sand Elemental spawn rates
+	DisplayName: 讳忌碎片
+	Description: 大幅提高沙尘精的生成率
 }
 
 GnomeHatBuff: {
-	// DisplayName: Gnome Hat
-	// Description: Greatly increases Gnome spawn rates
+	DisplayName: 侏儒帽
+	Description: 大幅提高侏儒的生成率
 }
 
 GoblinScrapBuff: {
-	// DisplayName: Goblin Scout Cookies
-	// Description: Greatly increases Goblin Scout spawn rates
+	DisplayName: 哥布林侦察兵曲奇
+	Description: 大幅提高哥布林侦察兵的生成率
 }
 
 GrandCrossBuff: {
-	// DisplayName: Grand Cross
-	// Description: Greatly increases Paladin spawn rates
+	DisplayName: 圣之十字
+	Description: 大幅提高圣骑士的生成率
 }
 
 HallowChestBuff: {
-	// DisplayName: Hallow Chest
-	// Description: Causes Hallowed Mimics to spawn in the underground Hallow
+	DisplayName: 神圣宝箱
+	Description: 使神圣宝箱怪在地下的神圣之地生成
 }
 
 HeartChocolateBuff: {
-	// DisplayName: Heart Chocolate
-	// Description: Greatly increases Lost Girl spawn rates
+	DisplayName: 心之巧克力
+	Description: 大幅提高迷失少女的生成率
 }
 
 HolyGrailBuff: {
-	// DisplayName: Holy Grail
-	// Description: Greatly increases Tim spawn rates
+	DisplayName: 圣杯
+	Description: 大幅提高蒂姆的生成率
 }
 
 JungleChestBuff: {
-	// DisplayName: Jungle Chest
-	// Description: Causes Jungle Mimics to spawn in the underground Jungle
+	DisplayName: 丛林宝箱
+	Description: 使丛林宝箱怪在地下的丛林生成
 }
 
 LeesHeadbandBuff: {
-	// DisplayName: Lees Headband
-	// Description: Greatly increases Bone Lee spawn rates
+	DisplayName: 李小龙头带
+	Description: 大幅提高骷髅李的生成率
 }
 
 MothLampBuff: {
-	// DisplayName: Moth Lamp
-	// Description: Greatly increases Moth spawn rates
+	DisplayName: 引蛾灯
+	Description: 大幅提高蛾的生成率
 }
 
 MothronEggBuff: {
-	// DisplayName: Mothron Egg
-	// Description: Greatly increases Mothron spawn rates
+	DisplayName: 蛾怪蛋
+	Description: 大幅提高蛾怪的生成率
 }
 
 PincushionBuff: {
-	// DisplayName: Pincushion
-	// Description: Greatly increases Nailhead spawn rates
+	DisplayName: 针垫
+	Description: 大幅提高钉头的生成率
 }
 
 PinkSlimeCrownBuff: {
-	// DisplayName: Pink Slime Tiara
-	// Description: Greatly increases Pinky spawn rates
+	DisplayName: 迷之粉色王冠
+	Description: 大幅提高粉史莱姆的生成率
 }
 
 PirateFlagBuff: {
-	// DisplayName: Pirate Flag
-	// Description: Greatly increases Pirate Captain spawn rates
+	DisplayName: 海盗旗
+	Description: 大幅提高海盗船长的生成率
 }
 
 RuneOrbBuff: {
-	// DisplayName: Rune Orb
-	// Description: Greatly increases Rune Wizard spawn rates
+	DisplayName: 符文宝珠
+	Description: 大幅提高符文巫师的生成率
 }
 
 ShadowflameIdolBuff: {
-	// DisplayName: Shadowflame Idol
-	// Description: Greatly increases Goblin Warlock spawn rates
+	DisplayName: 暗影焰神像
+	Description: 大幅提高哥布林术士的生成率
 }
 
 SlimyLockBoxBuff: {
-	// DisplayName: Slimy Lock
-	// Description: Greatly increases Dungeon Slime spawn rates
+	DisplayName: 黏黏的锁
+	Description: 大幅提高地牢史莱姆的生成率
 }
 
 SuspiciousLookingChestBuff: {
-	// DisplayName: Suspicious Looking Chest
-	/* Description:
+	DisplayName: 可疑的箱子
+	Description:
 		'''
-		Greatly increases Mimic spawn rates
-		Greatly increases Ice Mimic spawn rates when in the ice biome
-		''' */
+		大幅提高宝箱怪的生成率
+		身处冰雪生物群落时，大幅提高冰雪宝箱怪的生成率
+		'''
 }
 
 FairFightBuff: {
-	// DisplayName: Fair Fight
-	// Description: Energizer's power limits your mobility
+	DisplayName: 公平对决
+	Description: 强化剂的力量会限制你的机动性
 }

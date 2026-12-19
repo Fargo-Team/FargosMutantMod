@@ -62,15 +62,21 @@ public class Squirrel : ModNPC
         NPCID.Sets.NPCBestiaryDrawOffset.Add(Type, drawModifiers);
 
         NPC.Happiness.SetBiomeAffection<ForestBiome>(AffectionLevel.Love);
+        NPC.Happiness.SetBiomeAffection<SnowBiome>(AffectionLevel.Like);
         NPC.Happiness.SetBiomeAffection<OceanBiome>(AffectionLevel.Dislike);
         NPC.Happiness.SetBiomeAffection<DesertBiome>(AffectionLevel.Hate);
 
         NPC.Happiness.SetNPCAffection<LumberJack>(AffectionLevel.Love);
+
         NPC.Happiness.SetNPCAffection(NPCID.BestiaryGirl, AffectionLevel.Like);
         NPC.Happiness.SetNPCAffection(NPCID.GoblinTinkerer, AffectionLevel.Like);
         NPC.Happiness.SetNPCAffection(NPCID.Dryad, AffectionLevel.Like);
+
         NPC.Happiness.SetNPCAffection(NPCID.Merchant, AffectionLevel.Dislike);
         NPC.Happiness.SetNPCAffection(NPCID.ArmsDealer, AffectionLevel.Dislike);
+
+        //NPCHappiness.Get(NPCID.BestiaryGirl).SetNPCAffection(NPCType<Squirrel>(), AffectionLevel.Like);
+        //NPCHappiness.Get(NPCID.Princess).SetNPCAffection(NPCType<Squirrel>(), AffectionLevel.Like);
 
         NPCProfile = new Profiles.StackedNPCProfile(
             new Profiles.DefaultNPCProfile(Texture, NPCHeadLoader.GetHeadSlot(HeadTexture)) //, Texture + "_Party")
@@ -110,8 +116,8 @@ public class Squirrel : ModNPC
     public override void SetBestiary(BestiaryDatabase database, BestiaryEntry bestiaryEntry)
     {
         bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[] {
-            BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Surface,
-            new FlavorTextBestiaryInfoElement("Mods.Fargowiltas.NPCs.Squirrel.Bestiary")
+            BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Sky,
+            new FlavorTextBestiaryInfoElement(Fargowiltas.SoulsMod != null ? "Mods.Fargowiltas.NPCs.Squirrel.BestiarySoulsEnabled" : "Mods.Fargowiltas.NPCs.Squirrel.Bestiary")
         });
     }
 

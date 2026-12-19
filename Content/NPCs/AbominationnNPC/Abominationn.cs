@@ -16,10 +16,12 @@ using Terraria;
 using Terraria.Audio;
 using Terraria.GameContent;
 using Terraria.GameContent.Bestiary;
+using Terraria.GameContent.Events;
 using Terraria.GameContent.Personalities;
 using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
+using Terraria.Utilities;
 using static Fargowiltas.Fargowiltas;
 using static Terraria.ModLoader.ModContent;
 
@@ -28,8 +30,10 @@ namespace Fargowiltas.Content.NPCs.AbominationnNPC;
 [AutoloadHead]
 public class Abominationn : ModNPC
 {
-    private bool canSayDefeatQuote = true;
-    private bool canSayMutantShimmerQuote = false;
+    public static int defeatQuoteState = 0;
+
+    public static int bossHitCount = 0;
+
     private int defeatQuoteTimer = 900;
 
     private static int ShimmerHeadIndex;
@@ -70,19 +74,30 @@ public class Abominationn : ModNPC
         NPCID.Sets.NPCBestiaryDrawOffset.Add(Type, drawModifiers);
 
         NPC.Happiness.SetBiomeAffection<SkyBiome>(AffectionLevel.Love);
-        NPC.Happiness.SetBiomeAffection<OceanBiome>(AffectionLevel.Dislike);
+        NPC.Happiness.SetBiomeAffection<SnowBiome>(AffectionLevel.Dislike);
+        NPC.Happiness.SetBiomeAffection<OceanBiome>(AffectionLevel.Hate);
 
         NPC.Happiness.SetNPCAffection<Mutant>(AffectionLevel.Love);
-        NPC.Happiness.SetNPCAffection<Deviantt>(AffectionLevel.Love);
+
+        NPC.Happiness.SetNPCAffection<Deviantt>(AffectionLevel.Like); // set to love in 1.4.5
+        /*
         NPC.Happiness.SetNPCAffection(NPCID.Pirate, AffectionLevel.Like);
         NPC.Happiness.SetNPCAffection(NPCID.Steampunker, AffectionLevel.Like);
         NPC.Happiness.SetNPCAffection(NPCID.Cyborg, AffectionLevel.Like);
         NPC.Happiness.SetNPCAffection(NPCID.DD2Bartender, AffectionLevel.Like);
         NPC.Happiness.SetNPCAffection(NPCID.SantaClaus, AffectionLevel.Like);
+        */
         NPC.Happiness.SetNPCAffection(NPCID.Princess, AffectionLevel.Dislike);
-        NPC.Happiness.SetNPCAffection(NPCID.Angler, AffectionLevel.Dislike);
-        NPC.Happiness.SetNPCAffection(NPCID.Nurse, AffectionLevel.Hate);
-        NPC.Happiness.SetNPCAffection(NPCID.Mechanic, AffectionLevel.Hate);
+        //NPC.Happiness.SetNPCAffection(NPCID.PartyGirl, AffectionLevel.Dislike);
+        //NPC.Happiness.SetNPCAffection(NPCID.Angler, AffectionLevel.Dislike);
+
+        //NPC.Happiness.SetNPCAffection(NPCID.Nurse, AffectionLevel.Hate);
+        //NPC.Happiness.SetNPCAffection(NPCID.Mechanic, AffectionLevel.Hate);
+        NPC.Happiness.SetNPCAffection(NPCID.GoblinTinkerer, AffectionLevel.Hate);
+
+        //NPCHappiness.Get(NPCID.Princess).SetNPCAffection(NPCType<Abominationn>(), AffectionLevel.Like);
+        //NPCHappiness.Get(NPCID.Cyborg).SetNPCAffection(NPCType<Abominationn>(), AffectionLevel.Like);
+        //NPCHappiness.Get(NPCID.Angler).SetNPCAffection(NPCType<Abominationn>(), AffectionLevel.Dislike);
 
         NPC.AddDebuffImmunities(new List<int>()
         {
@@ -109,7 +124,7 @@ public class Abominationn : ModNPC
     {
         bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[] {
             BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Sky,
-            new FlavorTextBestiaryInfoElement("Mods.Fargowiltas.NPCs.Abominationn.Bestiary")
+            new FlavorTextBestiaryInfoElement(Fargowiltas.SoulsMod != null ? "Mods.Fargowiltas.NPCs.Abominationn.BestiarySoulsEnabled" : "Mods.Fargowiltas.NPCs.Abominationn.Bestiary")
         });
     }
 
@@ -156,19 +171,9 @@ public class Abominationn : ModNPC
         if (defeatQuoteTimer > 0)
             defeatQuoteTimer--;
         else
-            canSayDefeatQuote = false;
-        int mutant = NPC.FindFirstNPC(NPCType<Mutant>());
-        if (mutant != -1)
-        {
-            if (!Main.npc[mutant].IsShimmerVariant)
-            {
-                canSayMutantShimmerQuote = true;
-            }
-        }
+            defeatQuoteState = (int)DefeatQuote.None;
 
-        //Main.NewText(NPC.DistanceSQ(Main.LocalPlayer.Center));
         bool shouldBrandish = NPC.DistanceSQ(Main.LocalPlayer.Center) / 10 <= 2500;
-        //|| targetIndex != -1;
         if (shouldBrandish)
             shouldDrawStyxGazer = true;
         else
@@ -177,38 +182,10 @@ public class Abominationn : ModNPC
         if (shouldDrawStyxGazer && StyxFrame == 1 && Main.netMode != NetmodeID.Server)
             SoundEngine.PlaySound(StyxActivation with { Volume = 0.3f, PauseBehavior = PauseBehavior.PauseWithGame }, NPC.Center);
 
-
         Lighting.AddLight(NPC.Top, TorchID.Orange);
 
-        /*
-        //fetch the NPC that Abominationn is currently targeting
-        foreach (NPC npc in Main.ActiveNPCs)
-        {
-            if (!npc.active || npc.type == NPCID.TargetDummy || npc == null)
-                return;
-
-            if (npc.whoAmI == NPC.whoAmI)
-                return;
-
-            if (npc.friendly || npc.damage <= 0)
-                return;
-
-            if (npc.Distance(NPC.Center) >= NPCID.Sets.DangerDetectRange[Type])
-                return;
-
-            if (npc.Distance(NPC.Center) <= NPCID.Sets.DangerDetectRange[Type] + 200)
-                shouldBrandish = true;
-
-            //Main.NewText()
-            if (npc.CanBeChasedBy() && npc.Distance(NPC.Center) <= NPCID.Sets.DangerDetectRange[Type])
-            {
-                targetIndex = npc.whoAmI;
-                Main.NewText(npc.type);
-            }
-            else
-                targetIndex = -1;
-        }
-        */
+        if (StyxFrame > 0)
+            Lighting.AddLight(NPC.Center, TorchID.Yellow);
     }
 
     public override void ModifyTypeName(ref string typeName)
@@ -237,46 +214,137 @@ public class Abominationn : ModNPC
     public override string GetChat()
     {
         Mod souls = Fargowiltas.SoulsMod;
-        if (NPC.homeless && canSayDefeatQuote && (bool?)souls?.Call("DownedAbom") == true)
+        WeightedRandom<string> dialogue = new();
+        if (NPC.homeless && defeatQuoteState != (int)DefeatQuote.None && souls != null && (bool)souls.Call("DownedAbom"))
         {
-            canSayDefeatQuote = false;
-            return AbomChat("Defeat");
+            switch ((DefeatQuote)defeatQuoteState)
+            {
+                case DefeatQuote.Defeat: dialogue.Add(AbomChat("Defeat"), 100000); break;
+                case DefeatQuote.DefeatNohit: dialogue.Add(AbomChat("DefeatNohit"), 100000); break;
+                case DefeatQuote.Eternity: dialogue.Add(AbomChat("EternityDefeat"), 100000); break;
+                case DefeatQuote.EternityNohit: dialogue.Add(AbomChat("EternityNohit"), 100000); break;
+                case DefeatQuote.MasochistDefeat: dialogue.Add(AbomChat("MasochistDefeat", bossHitCount), 100000); break;
+                case DefeatQuote.MasochistNohit: dialogue.Add(AbomChat("MasochistNohit"), 100000); break;
+            }
+            defeatQuoteState = (int)DefeatQuote.None;
+            bossHitCount = 0;
         }
 
-        int mutant = NPC.FindFirstNPC(NPCType<Mutant>());
-        if (mutant != -1)
-        {
-            if (Main.npc[mutant].IsShimmerVariant)
-            {
-                if (canSayMutantShimmerQuote)
-                {
-                    canSayMutantShimmerQuote = false;
-                    return AbomChat("MutantShimmer");
-                }
+        foreach (var value in Language.FindAll(Lang.CreateDialogFilter("Mods.Fargowiltas.NPCs.Abominationn.Chat.Generic")).Select(item => item.Value).ToList())
+            dialogue.Add(value);
 
+        if (Main.hardMode)
+            dialogue.Add(AbomChat("DownedWOF"), 1.5f);   
+
+        if (NPC.downedMoonlord)
+            dialogue.Add(AbomChat("DownedML"), 2.5f);
+
+        if (souls != null)
+            SoulsModDialogues(dialogue, souls);
+
+        if (Main.LocalPlayer.ZoneGraveyard)
+            dialogue.Add(AbomChat("Graveyard"));
+
+        if (Main.bloodMoon)
+            dialogue.Add(AbomChat("BloodMoon"));
+
+        if (Main.snowMoon)
+            dialogue.Add(AbomChat("FrostMoon"));
+
+        if (Main.pumpkinMoon)
+            dialogue.Add(AbomChat("PumpkinMoon"));
+
+        if (DD2Event.Ongoing)
+            dialogue.Add(AbomChat("OOA"));
+
+        switch (Main.invasionType)
+        {
+            case InvasionID.GoblinArmy: dialogue.Add(AbomChat("GoblinArmy")); break;
+            case InvasionID.PirateInvasion: dialogue.Add(AbomChat("PirateInvasion")); break;
+            case InvasionID.MartianMadness: dialogue.Add(AbomChat("Martian")); break;
+            case InvasionID.SnowLegion: dialogue.Add(AbomChat("FrostLegion")); break;
+        }
+
+        int partyGirl = NPC.FindFirstNPC(NPCID.PartyGirl);
+        if (BirthdayParty.PartyIsUp)
+        {
+            if (partyGirl >= 0)
+                dialogue.Add(AbomChat("Party"));
+            else
+                dialogue.Add(AbomChat("PartyWithoutPartyGirl"));
+        }
+
+        if (Main.LocalPlayer.numberOfDeathsPVE == 0)
+        {
+            dialogue.Add(AbomChat("NoDeaths"));
+        }
+        else
+        {   
+            if (souls == null)
+                dialogue.Add(AbomChat("YesDeaths", Main.LocalPlayer.numberOfDeathsPVE));
+            else
+            {
+                if ((bool)souls.Call("DownedAbom"))
+                {
+                    dialogue.Add(AbomChat("PostAbomDeaths", Main.LocalPlayer.numberOfDeathsPVE));
+                }
+                else
+                    dialogue.Add(AbomChat("YesDeaths", Main.LocalPlayer.numberOfDeathsPVE));
             }
         }
 
-        if (souls != null && Main.rand.NextBool(3) && (bool)souls.Call("StyxArmor"))
+        int matthewEquipID = EquipLoader.GetEquipSlot(Mod, "MatthewVanity", EquipType.Head);
+        if (Main.LocalPlayer.head == matthewEquipID || Main.LocalPlayer.armor[10].headSlot == matthewEquipID)
+            dialogue.Add(AbomChat("Matthew"), 3.75f);
+
+        int golfer = NPC.FindFirstNPC(NPCID.Golfer);
+        if (golfer != -1)
+            dialogue.Add(AbomChat("Golfer"));
+
+        int mutant = NPC.FindFirstNPC(ModContent.NPCType<Mutant>());
+        if (mutant != 0)
         {
-            return AbomChat("StyxArmor");
+            dialogue.Add(AbomChat("Mutant1"));
+            dialogue.Add(AbomChat("Mutant2"));
+        }
+        int devi = NPC.FindFirstNPC(NPCType<Deviantt>());
+        if (devi >= 0)
+        {
+            dialogue.Add(AbomChat("Deviantt1"));
+            dialogue.Add(AbomChat("Deviantt2"));
         }
 
-        List<string> dialogue = Language.FindAll(Lang.CreateDialogFilter("Mods.Fargowiltas.NPCs.Abominationn.Chat.Normal")).Select(item => item.Value).ToList();
-        dialogue.Add(AbomChat("Formattable1", !Main.hardMode ? AbomChat("Formatter1PHM") : AbomChat("Formatter1HM")));
+        return dialogue;
+    }
 
-        if (Main.LocalPlayer.ZoneGraveyard)
-        {
-            dialogue.Add(AbomChat("Graveyard"));
-        }
+    public static void SoulsModDialogues(WeightedRandom<string> dialogue, Mod souls)
+    {
+        if (FargoWorld.EternityMode && !FargoWorld.MasochistMode)
+            dialogue.Add(AbomChat("EternityMode"));
 
-        int mechanic = NPC.FindFirstNPC(NPCID.Mechanic);
-        if (mechanic != -1)
-        {
-            dialogue.Add(AbomChat("Mechanic", Main.npc[mechanic].GivenName));
-        }
+        if (FargoWorld.EternityMode && FargoWorld.MasochistMode)
+            dialogue.Add(AbomChat("MasochistMode"));
 
-        return Main.rand.Next(dialogue);
+        if ((bool)souls.Call("DownedMutant"))
+            dialogue.Add(AbomChat("DownedMutant"), 4f);
+        else if ((bool)souls.Call("DownedAbom"))
+            dialogue.Add(AbomChat("DownedAbom"), 4f);
+        else if ((bool)souls.Call("DownedEri"))
+            dialogue.Add(AbomChat("DownedEridanus"), 4f);
+        else if ((bool)souls.Call("DownedDevi"))
+            dialogue.Add(AbomChat("DownedDevi"), 4f);
+
+        if ((bool)souls.Call("NekomiArmor"))
+            dialogue.Add(AbomChat("NekomiArmor"), 2.75f);
+
+        if ((bool)souls.Call("StyxArmor"))
+            dialogue.Add(AbomChat("StyxArmor"), 2.75f);
+
+        if ((bool)souls.Call("EridanusArmor"))
+            dialogue.Add(AbomChat("EridanusArmor"), 2.75f);
+
+        if ((bool)souls.Call("MutantArmor"))
+            dialogue.Add(AbomChat("EternalArmor"), 2.75f);
     }
 
     public override void SetChatButtons(ref string button, ref string button2)
@@ -307,11 +375,17 @@ public class Abominationn : ModNPC
 
                 if (didClearSomething)
                 {
-                    Main.npcChatText = AbomChat("PillarFail2");
+                    WeightedRandom<string> pillarFail2 = new();
+                    foreach (var value in Language.FindAll(Lang.CreateDialogFilter("Mods.Fargowiltas.NPCs.Abominationn.Chat.PillarCancel")).Select(item => item.Value).ToList())
+                        pillarFail2.Add(value);
+                    Main.npcChatText = pillarFail2;
                 }
                 else
                 {
-                    Main.npcChatText = canClear ? AbomChat("PillarFail") : AbomChat("PillarFailCD", FargoWorld.AbomClearCD / 60);
+                    WeightedRandom<string> pillarFail = new();
+                    foreach (var value in Language.FindAll(Lang.CreateDialogFilter("Mods.Fargowiltas.NPCs.Abominationn.Chat.PillarFail")).Select(item => item.Value).ToList())
+                        pillarFail.Add(value);
+                    Main.npcChatText = pillarFail;
                 }
             }
 
@@ -325,12 +399,18 @@ public class Abominationn : ModNPC
                     netMessage.Send();
                 }
 
-                Main.npcChatText = didClearSomething ? AbomChat("Canceled") : AbomChat("CancelCD", FargoWorld.AbomClearCD / 60);
+                WeightedRandom<string> eventClear = new();
+                foreach (var value in Language.FindAll(Lang.CreateDialogFilter("Mods.Fargowiltas.NPCs.Abominationn.Chat.Canceled")).Select(item => item.Value).ToList())
+                    eventClear.Add(value);
+                Main.npcChatText = eventClear;
             }
 
             else
             {
-                Main.npcChatText = AbomChat("NoEvent");
+                WeightedRandom<string> noEvent = new();
+                foreach (var value in Language.FindAll(Lang.CreateDialogFilter("Mods.Fargowiltas.NPCs.Abominationn.Chat.NoEvent")).Select(item => item.Value).ToList())
+                    noEvent.Add(value);
+                Main.npcChatText = noEvent;
             }
         }
     }
@@ -581,13 +661,14 @@ public class Abominationn : ModNPC
     public override bool PreDraw(SpriteBatch sb, Vector2 screenPos, Color drawColor)
     {
         Texture2D texture = (Texture2D)TownNPCProfile().GetTextureNPCShouldUse(NPC);
-        Rectangle rectangle = NPC.frame;
+        bool flip = NPC.direction == 1;
+        Rectangle rectangle = new(58 * (flip? 1 : 0), NPC.frame.Y, 58, NPC.frame.Height);
         Vector2 origin = rectangle.Size() / 2f;
-        SpriteEffects effects = NPC.direction == 1 ? SpriteEffects.FlipHorizontally : SpriteEffects.None;
-        Vector2 position = NPC.Center - Main.screenPosition + new Vector2(6 * NPC.direction, 1 + NPC.gfxOffY);
+        SpriteEffects effects = flip ? SpriteEffects.FlipHorizontally : SpriteEffects.None;
+        Vector2 position = NPC.Center - screenPos + new Vector2(6 * NPC.direction, 1 + NPC.gfxOffY);
 
         if (NPC.IsABestiaryIconDummy)
-            position = NPC.Center + new Vector2(6 * NPC.direction, 1 + NPC.gfxOffY);
+            position += screenPos;
 
         Rectangle capeRect = new(54 * CapeFrameX, 72 * CapeFrameY, 54, 72);
         Vector2 capeOrigin = capeRect.Size() / 2f;
@@ -601,37 +682,12 @@ public class Abominationn : ModNPC
         Rectangle styxFlamesRect = new(0, 72 * StyxFrame, 72, 72);
         Vector2 styxFlamesOrigin = styxFlamesRect.Size() / 2f;
 
-        sb.Draw(StyxGazer.Value, position, rectangle, drawColor, NPC.rotation, origin, NPC.scale, effects, 0);
+        sb.Draw(StyxGazer.Value, position, rectangle, drawColor, NPC.rotation, origin, NPC.scale, SpriteEffects.None, 0);
         if (StyxFrame != 0)
             sb.Draw(StyxGazerFlames.Value, styxFlamesPosition, styxFlamesRect, NPC.GetAlpha(Color.White), NPC.rotation, styxFlamesOrigin, NPC.scale, effects, 0);
 
-        sb.Draw(texture, position, rectangle, drawColor, NPC.rotation, origin, NPC.scale, effects, 0);
-        sb.Draw(Glow.Value, position, rectangle, NPC.GetAlpha(Color.White), NPC.rotation, origin, NPC.scale, effects, 0);
-
-        // if attacking
-        Rectangle armRect = new(0, 18 * ArmFrame, 24, 18);
-        Vector2 armOrigin = armRect.Size() / 2f;
-        Vector2 armPosition = position + new Vector2(14, 12);
-        /*
-        Main.NewText(targetIndex);
-        //todo: ?? figure out how town npc targetting works
-        if (NPC.ai[0] == 10f || NPC.ai[0] == 13f)
-        {
-            float armRotation = 0;
-
-            if (targetIndex != -1)
-            {
-                NPC npc = Main.npc[targetIndex];
-                if (npc != null && npc.active)
-                {
-                    armRotation = NPC.DirectionTo(npc.Center).ToRotation();
-                    //Main.NewText(npc.type);
-                }
-                sb.Draw(Arm.Value, armPosition, armRect, NPC.GetAlpha(drawColor), armRotation, armOrigin, NPC.scale, effects, 0);
-                sb.Draw(ArmGlow.Value, armPosition, armRect, NPC.GetAlpha(Color.White), armRotation, armOrigin, NPC.scale, effects, 0);
-            }
-        }
-        */
+        sb.Draw(texture, position, rectangle, drawColor, NPC.rotation, origin, NPC.scale, SpriteEffects.None, 0);
+        sb.Draw(Glow.Value, position, rectangle, NPC.GetAlpha(Color.White), NPC.rotation, origin, NPC.scale, SpriteEffects.None, 0);
 
         return false;
     }
@@ -641,15 +697,14 @@ public class Abominationn : ModNPC
         Vector2 position = currentFrame switch
         {
             0 => new(4, 2),
-            1 or 2 => new(2, 0), // im falling!
+            1 => new(2, 0), // im falling!
             // walking
-            3 or 4 or 5 => new(4, -2),
-            6 or 7 or 8 or 9 => new(2, 0),
-            10 => new(2, -2),
-            11 or 12 => new(-2, -2),
-            13 => new(0, 0),
-            14 or 15 => new(2, 0),
-            //
+            2 => new(2, 4),
+            3 or 4 or 5 or 6 => new(1, 4),
+            7 => new(2, 4),
+            8 => new(2, 2),
+            9 or 10 or 11 => new(4, 2),
+            12 or 13 or 14 or 15 => new(4, 4),
             16 or 17 => new(4, 2),
             18 => new(4, -2), // im sitting!
 
@@ -660,6 +715,7 @@ public class Abominationn : ModNPC
             21 or 22 or 23 or 24 => new(4, 2),
             _ => new(4, 2),
         };
+        position.X += 1;
         position.X *= NPC.direction;
         return position;
     }

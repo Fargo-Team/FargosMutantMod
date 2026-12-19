@@ -845,11 +845,20 @@ public class FargoGlobalNPC : GlobalNPC
         }
     }
 
+    public override void ModifyHitByItem(NPC npc, Player player, Item item, ref NPC.HitModifiers modifiers)
+    {
+        if (FargoServerConfig.Instance.RottenEggs && item.type == ItemID.Flymeal && npc.isLikeATownNPC)
+        {
+            modifiers.SourceDamage *= 20;
+        }
+    }
+
     public override void ModifyHitByProjectile(NPC npc, Projectile projectile, ref NPC.HitModifiers modifiers)
     {
-        if (FargoServerConfig.Instance.RottenEggs && projectile.type == ProjectileID.RottenEgg && npc.townNPC)
+        if (FargoServerConfig.Instance.RottenEggs && projectile.type == ProjectileID.RottenEgg && npc.isLikeATownNPC)
         {
-            modifiers.FinalDamage *= 20;
+            modifiers.ScalingArmorPenetration += 1f;
+            modifiers.SourceDamage *= 20;
         }
     }
 

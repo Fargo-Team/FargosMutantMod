@@ -21,6 +21,7 @@ using Terraria.GameContent.Personalities;
 using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
+using Terraria.Utilities;
 using static Terraria.ModLoader.ModContent;
 
 namespace Fargowiltas.Content.NPCs.DevianttNPC;
@@ -28,7 +29,7 @@ namespace Fargowiltas.Content.NPCs.DevianttNPC;
 [AutoloadHead]
 public class Deviantt : ModNPC
 {
-    private bool canSayDefeatQuote = true;
+    public static int defeatQuoteState = 0;
     private int defeatQuoteTimer = 900;
     private int trolling;
 
@@ -62,13 +63,14 @@ public class Deviantt : ModNPC
 
         NPC.Happiness.SetNPCAffection<Mutant>(AffectionLevel.Love);
         NPC.Happiness.SetNPCAffection<Abominationn>(AffectionLevel.Love);
-        NPC.Happiness.SetNPCAffection(NPCID.BestiaryGirl, AffectionLevel.Like);
-        NPC.Happiness.SetNPCAffection(NPCID.Guide, AffectionLevel.Like);
-        NPC.Happiness.SetNPCAffection(NPCID.Princess, AffectionLevel.Like);
+        //NPC.Happiness.SetNPCAffection(NPCID.BestiaryGirl, AffectionLevel.Like);
+        //NPC.Happiness.SetNPCAffection(NPCID.Guide, AffectionLevel.Like);
+        //NPC.Happiness.SetNPCAffection(NPCID.Princess, AffectionLevel.Like);
         NPC.Happiness.SetNPCAffection(NPCID.Wizard, AffectionLevel.Dislike);
-        NPC.Happiness.SetNPCAffection(NPCID.WitchDoctor, AffectionLevel.Dislike);
-        NPC.Happiness.SetNPCAffection(NPCID.Cyborg, AffectionLevel.Dislike);
-        NPC.Happiness.SetNPCAffection(NPCID.TaxCollector, AffectionLevel.Hate);
+        NPC.Happiness.SetNPCAffection(NPCID.Angler, AffectionLevel.Hate);
+        //NPC.Happiness.SetNPCAffection(NPCID.WitchDoctor, AffectionLevel.Dislike);
+        //NPC.Happiness.SetNPCAffection(NPCID.Cyborg, AffectionLevel.Dislike);
+        //NPC.Happiness.SetNPCAffection(NPCID.TaxCollector, AffectionLevel.Hate);
 
         //new
         NPCID.Sets.SpecificDebuffImmunity[Type][BuffID.Suffocation] = true;
@@ -90,7 +92,7 @@ public class Deviantt : ModNPC
     {
         bestiaryEntry.Info.AddRange(new IBestiaryInfoElement[] {
             BestiaryDatabaseNPCsPopulator.CommonTags.SpawnConditions.Biomes.Sky,
-            new FlavorTextBestiaryInfoElement("Mods.Fargowiltas.NPCs.Deviantt.Bestiary")
+            new FlavorTextBestiaryInfoElement(Fargowiltas.SoulsMod != null ? "Mods.Fargowiltas.NPCs.Deviantt.BestiarySoulsEnabled" : "Mods.Fargowiltas.NPCs.Deviantt.Bestiary")
         });
     }
 
@@ -134,7 +136,7 @@ public class Deviantt : ModNPC
         if (defeatQuoteTimer > 0)
             defeatQuoteTimer--;
         else
-            canSayDefeatQuote = false;
+            defeatQuoteState = (int)DefeatQuote.None;
 
         if (++trolling > 180 * 60)
         {
@@ -222,10 +224,10 @@ public class Deviantt : ModNPC
     {
         npcLoot.Add(ItemDropRule.Common(ItemType<MatthewVanity>(), 8)); // 1 in 8
     }
-    public override string GetChat() //=> string.Empty;
+    public override string GetChat()
     {
         Mod souls = Fargowiltas.SoulsMod;
-
+        WeightedRandom<string> dialogue = new();
         if (Main.notTheBeesWorld && !Main.zenithWorld)
         {
             string text = DeviChat("NTB");
@@ -236,60 +238,104 @@ public class Deviantt : ModNPC
             return text;
         }
 
-        if (souls != null && Main.rand.NextBool())
+        if (NPC.homeless && defeatQuoteState != (int)DefeatQuote.None && souls != null && (bool)souls.Call("DownedDevi"))
         {
-            if ((bool)souls.Call("EridanusArmor"))
-                return DeviChat("EridanusArmor");
-
-            if ((bool)souls.Call("NekomiArmor"))
-                return DeviChat("NekomiArmor");
+            switch ((DefeatQuote)defeatQuoteState)
+            {
+                case DefeatQuote.Defeat: dialogue.Add(DeviChat("Defeat"), 100000); break;
+                case DefeatQuote.DefeatNohit: dialogue.Add(DeviChat("DefeatNohit"), 100000); break;
+                case DefeatQuote.Eternity: dialogue.Add(DeviChat("EternityDefeat"), 100000); break;
+                case DefeatQuote.EternityNohit: dialogue.Add(DeviChat("EternityNohit"), 100000); break;
+                case DefeatQuote.MasochistDefeat: dialogue.Add(DeviChat("MasochistDefeat"), 100000); break;
+                case DefeatQuote.MasochistNohit: dialogue.Add(DeviChat("MasochistNohit"), 100000); break;
+            }
+            defeatQuoteState = (int)DefeatQuote.None;
         }
 
-        if (NPC.homeless && canSayDefeatQuote && (bool?)souls?.Call("DownedDevi") == true)
-        {
-            canSayDefeatQuote = false;
-            return DeviChat("Defeat");
-        }
+        if (souls != null)
+            SoulsModDialogues(dialogue, souls);
 
-        if (Main.rand.NextBool())
-        {
-            if (Main.LocalPlayer.stinky)
-                return DeviChat("Stinky");
+        if (Main.LocalPlayer.stinky)
+            dialogue.Add(DeviChat("Stinky"));
 
-            if (Main.LocalPlayer.loveStruck)
-                return DeviChat("LoveStruck", Main.rand.Next(2, 8));
+        if (Main.LocalPlayer.loveStruck)
+            dialogue.Add(DeviChat("LoveStruck", Main.rand.Next(2, 8)));
 
-            if (Main.bloodMoon)
-                return DeviChat("BloodMoon");
-        }
+        if (Main.bloodMoon)
+            dialogue.Add(DeviChat("BloodMoon"));
 
-        List<string> dialogue = Language.FindAll(Lang.CreateDialogFilter("Mods.Fargowiltas.NPCs.Deviantt.Chat.Normal")).Select(item => item.Value).ToList();
-        dialogue.Add(DeviChat("Formattable1", Main.LocalPlayer.name));
+
+        foreach (var value in Language.FindAll(Lang.CreateDialogFilter("Mods.Fargowiltas.NPCs.Deviantt.Chat.Generic")).Select(item => item.Value).ToList())
+            dialogue.Add(value);
 
         if (Main.hardMode)
         {
-            dialogue.Add(DeviChat("HM"));
+            dialogue.Add(DeviChat("Hardmode"));
         }
 
         int mutant = NPC.FindFirstNPC(NPCType<Mutant>());
         if (mutant != -1)
         {
-            dialogue.Add(DeviChat("Mutant1", Main.npc[mutant].TypeName));
-            dialogue.Add(DeviChat("Mutant2", Main.npc[mutant].TypeName));
+            dialogue.Add(DeviChat("Mutant1"));
         }
+
+        int abom = NPC.FindFirstNPC(NPCType<Abominationn>());
+        if (abom != -1)
+        {
+            dialogue.Add(DeviChat("Abominationn1"));
+            dialogue.Add(DeviChat("Abominationn2"));
+        }
+
+        int chippy = NPC.FindFirstNPC(NPCID.Clothier);
+        if (chippy != -1)
+            dialogue.Add(DeviChat("Clothier", Main.npc[chippy].GivenName));
 
         int lumberjack = NPC.FindFirstNPC(NPCType<LumberJack>());
         if (lumberjack != -1)
         {
-            dialogue.Add(DeviChat("Lumber", Main.npc[lumberjack].TypeName));
+            dialogue.Add(DeviChat("LumberJack1", Main.npc[lumberjack].GivenName));
+            dialogue.Add(DeviChat("LumberJack2", Main.npc[lumberjack].GivenName));
         }
 
-        if (FargoWorld.EternityMode)
-        {
+        int matthewEquipID = EquipLoader.GetEquipSlot(Mod, "MatthewVanity", EquipType.Head);
+        if (Main.LocalPlayer.head == matthewEquipID || Main.LocalPlayer.armor[10].headSlot == matthewEquipID)
+            dialogue.Add(DeviChat("Matthew"), 3.75f);
+
+
+        return dialogue;
+    }
+
+    public static void SoulsModDialogues(WeightedRandom<string> dialogue, Mod souls)
+    {
+        if (FargoWorld.EternityMode && !FargoWorld.MasochistMode)
             dialogue.Add(DeviChat("EternityMode"));
+
+        if (FargoWorld.EternityMode && FargoWorld.MasochistMode)
+        {
+            dialogue.Add(DeviChat("MasochistMode1"));
+            dialogue.Add(DeviChat("MasochistMode2"));
         }
 
-        return Main.rand.Next(dialogue);
+        if ((bool)souls.Call("DownedMutant"))
+            dialogue.Add(DeviChat("DownedMutant"), 4f);
+        else if ((bool)souls.Call("DownedAbom"))
+            dialogue.Add(DeviChat("DownedAbom"), 4f);
+        else if ((bool)souls.Call("DownedEri"))
+            dialogue.Add(DeviChat("DownedEridanus"), 4f);
+        else if ((bool)souls.Call("DownedDevi"))
+            dialogue.Add(DeviChat("DownedDevi"), 4f);
+
+        if ((bool)souls.Call("NekomiArmor"))
+            dialogue.Add(DeviChat("NekomiArmor"), 2.75f);
+
+        if ((bool)souls.Call("StyxArmor"))
+            dialogue.Add(DeviChat("StyxArmor"), 2.75f);
+
+        if ((bool)souls.Call("EridanusArmor"))
+            dialogue.Add(DeviChat("EridanusArmor"), 2.75f);
+
+        if ((bool)souls.Call("MutantArmor"))
+            dialogue.Add(DeviChat("EternalArmor"), 2.75f);
     }
 
     public override void SetChatButtons(ref string button, ref string button2)
@@ -347,7 +393,7 @@ public class Deviantt : ModNPC
             .Add(new Item(ItemType<DilutedRainbowMatter>()) { shopCustomPrice = Item.buyPrice(copper: 100000) }, new Condition("Mods.Fargowiltas.Conditions.RainbowSlimeDown", () => Main.hardMode && FargoWorld.DownedBools["rainbowSlime"]))
             .Add(new Item(ItemType<CloudSnack>()) { shopCustomPrice = Item.buyPrice(copper: 100000) }, new Condition("Mods.Fargowiltas.Conditions.WyvernDown", () => Main.hardMode && FargoWorld.DownedBools["wyvern"]))
             .Add(new Item(ItemType<RuneOrb>()) { shopCustomPrice = Item.buyPrice(copper: 150000) }, new Condition("Mods.Fargowiltas.Conditions.RuneDown", () => Main.hardMode && FargoWorld.DownedBools["runeWizard"]))
-            .Add(new Item(ItemType<SuspiciousLookingChest>()) { shopCustomPrice = Item.buyPrice(copper: 800000) }, new Condition("Mods.Fargowiltas.Conditions.MimicDown", () => Main.hardMode && FargoWorld.DownedBools["mimic"]))
+            .Add(new Item(ItemType<SuspiciousLookingChest>()) { shopCustomPrice = Item.buyPrice(copper: 300000) }, new Condition("Mods.Fargowiltas.Conditions.MimicDown", () => Main.hardMode && FargoWorld.DownedBools["mimic"]))
             .Add(new Item(ItemType<HallowChest>()) { shopCustomPrice = Item.buyPrice(copper: 300000) }, new Condition("Mods.Fargowiltas.Conditions.MimicHallowDown", () => Main.hardMode && FargoWorld.DownedBools["mimicHallow"]))
             .Add(new Item(ItemType<CorruptChest>()) { shopCustomPrice = Item.buyPrice(copper: 300000) }, new Condition("Mods.Fargowiltas.Conditions.MimicCorruptDown", () => Main.hardMode && (FargoWorld.DownedBools["mimicCorrupt"] || FargoWorld.DownedBools["mimicCrimson"])))
             .Add(new Item(ItemType<CrimsonChest>()) { shopCustomPrice = Item.buyPrice(copper: 300000) }, new Condition("Mods.Fargowiltas.Conditions.MimicCrimsonDown", () => Main.hardMode && (FargoWorld.DownedBools["mimicCorrupt"] || FargoWorld.DownedBools["mimicCrimson"])))

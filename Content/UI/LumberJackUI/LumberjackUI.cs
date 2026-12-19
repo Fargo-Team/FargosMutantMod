@@ -201,7 +201,7 @@ internal class LumberjackListOption : UIElement, IComparable
         OnPress.Invoke(biome);
     }
 
-    public override int CompareTo(object obj)
+    public override int CompareTo(object? obj)
     {
         if (obj is LumberjackListOption opt)
         {
@@ -218,7 +218,7 @@ internal class LumberjackListOption : UIElement, IComparable
 
 internal class LumberjackInfoPanel : UIPanel
 {
-    readonly Asset<Texture2D> line = Main.Assets.Request<Texture2D>("Images/Extra_178");
+    readonly Asset<Texture2D> line = Main.Assets.Request<Texture2D>("Images/Extra_" + ExtrasID.FairyQueenLance);
     public Color oldColor;
     public LumberJackBiome biome;
     private float maxTime = 30;

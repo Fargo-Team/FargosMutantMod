@@ -1,184 +1,184 @@
-// Close: Close
-// Clear: Clear Search
-// CombinedUIButton: Open Utilities
-// PotionToggler: Potion Toggler
-// On: On
-// Off: Off
+Close: 关闭
+Clear: 清除搜索
+CombinedUIButton: 打开实用工具
+PotionToggler: 药水效果菜单
+On: 开
+Off: 关
 
 StatSheet: {
 	// misc
-	// CombinedUI: Stat Sheet
-	// InternalName: Stat Sheet
-	// PermaUpgrade: Permanent Upgrades
+	CombinedUI: 属性统计表
+	InternalName: 属性统计表
+	PermaUpgrade: 永久升级
 	// combat
-	// Combat: Combat
-	ArmorPenetration: 护甲穿透：: {0}
+	Combat: 战斗
+	ArmorPenetration: 护甲穿透：{0}
 	Life: 生命值上限：{0}
-	LifeRegen: 生命再生：{0}/每秒
+	LifeRegen: 生命再生：{0}/秒
 	Defense: 防御力：{0}
-	// KnockbackImmunity: Knockback Immunity: {0}
+	KnockbackImmunity: 击退免疫：{0}
 	Aggro: 仇恨：{0}
-	DamageReduction: 伤害减免：{0}%{1}
+	DamageReduction: 伤害减免：{0}%
 	// movement
-	// Movement: Movement
-	// MovementSpeed: Movement Speed: {0}%
-	MaxSpeed: 最大速度：{0}mph
-	// Acceleration: Acceleration: {0}%
-	// Deceleration: Deceleration: {0}%
-	WingTime: 飞行时间：{0}秒
+	Movement: 移动
+	MovementSpeed: 移动速度：{0}%
+	MaxSpeed: 最大速度：{0} mph
+	Acceleration: 加速度：{0}%
+	Deceleration: 减速度：{0}%
+	WingTime: 飞行时间：{0}
 	WingTimeMoreThan60Sec: 无限
 	WingTimeActual: "{0}秒"
-	WingMaxSpeed: 最大飞行速度：{0}mph
-	WingAscentModifier: 翅膀上升速度：{0}%
+	WingMaxSpeed: 最大飞行速度：{0} mph
+	WingAscentModifier: 翅膀上升修正：{0}
 	// utility
-	// Utility: Utility
+	Utility: 辅助
 	Luck: 运气：{0}
-	BattleCry: 战争号角状态：{0}
-	FishingQuests: 已完成钓鱼任务：{0}
-	// MiningSpeed: Mining Speed: {0}%
-	// ExtraPlacementRange: Extra Placement Range: {0}
-	// PlacementSpeed: Placement Speed: {0}%
-	// SpawnRate: Spawn Rate: {0}%
-	// MaxSpawns: Max Spawns: {0}
+	BattleCry: 号角效果：{0}
+	FishingQuests: 已完成渔夫任务：{0}
+	MiningSpeed: 挖掘速度：{0}%
+	ExtraPlacementRange: 额外放置范围：{0}
+	PlacementSpeed: 放置速度：{0}%
+	SpawnRate: 生成率：{0}%
+	MaxSpawns: 最大生成数量：{0}
 	// melee
-	// Melee: Melee
+	Melee: 近战
 	MeleeDamage: 近战伤害：{0}%
 	MeleeCritical: 近战暴击率：{0}%
 	MeleeSpeed: 近战攻速：{0}%
-	// MeleeSize: Melee Size: {0}%
+	MeleeSize: 近战武器大小：{0}%
 	// ranged
-	// Ranged: Ranged
+	Ranged: 远程
 	RangedDamage: 远程伤害：{0}%
 	RangedCritical: 远程暴击率：{0}%
 	// magic
-	// Magic: Magic
+	Magic: 魔法
 	MagicDamage: 魔法伤害：{0}%
 	MagicCritical: 魔法暴击率：{0}%
 	Mana: 魔力值上限：{0}
-	ManaRegen: 魔力再生：{0}/每秒
+	ManaRegen: 魔力再生：{0}/秒
 	ManaCostReduction: 魔力消耗降低：{0}%
 	//summon
-	// Summon: Summon
+	Summon: 召唤
 	SummonDamage: 召唤伤害：{0}%
-	// StatFraction: "{0}/{1}"
-	// Minions: Minions: {0}
-	// Sentries: Sentries: {0}
-	// WhipSpeed: Whip Speed: {0}%
-	// WhipLength: Whip Length: {0}%
+	StatFraction: "{0}/{1}"
+	Minions: 仆从：{0}
+	Sentries: 哨兵：{0}
+	WhipSpeed: 鞭子速度：{0}%
+	WhipLength: 鞭子长度：{0}%
 	// pin
-	// PinTooltip: Alt+Click to pin to Info Display
-	// UnpinTooltip: Alt+Click to unpin
+	PinTooltip: 按住Alt单击以固定到信息显示
+	UnpinTooltip: 按住Alt单击以取消固定
 }
 
 LumberJack: {
 	Biomes: {
 		Purity: {
-			// Name: Forest
-			// Description: Nothin' like a nice day of choppin' and planting in the Forest! Did ya know that the trees there drop the widest variety of materials? The ladybugs keep gettin' in the way when the wind's out, so if ya ever need some I got plenty 'round then.
+			Name: 森林
+			Description: 没什么比在森林里砍砍树、种种东西更舒服的了！你知道这儿的树掉落的材料种类最全吗？刮风的时候瓢虫老爱挡路，所以你要是需要，我那时候身边可多得很。
 		}
 
 		Desert: {
-			// Name: Desert
-			// Description: Cacti aren't trees, ya say? Come on, some of them even got little flowers at the top... I guess beautree is in the eye of the beholder, har har!
+			Name: 沙漠
+			Description: 你说仙人掌不算树？拜托，有些顶上还开着小花呢……看来“美树”只在看的人眼里，哈哈！
 		}
 
 		Corrupt: {
-			// Name: Corruption
-			// Description: I always hate it when ya find a really good tree over in the Corruption, and once ya chop it down ya see that it's been hollowed out by them icky microbes and diseases. Such a waste of good Ebonwood... but that makes it all the better when ya find a perfect chop!
+			Name: 腐化之地
+			Description: 我老讨厌在腐化之地找到一棵特别好的树，结果砍倒一看，里面早被那些恶心的微生物和病害掏空了。真浪费上好的乌木……不过要是能找到一棵完好无损的砍下去，那感觉就更棒了！
 		}
 
 		Crimson: {
-			// Name: Crimson
-			// Description: Some guy wearin' a pumpkin once came up to me as I was gettin' some Shadewood, started ramblin' 'bout this "Dante's Inferno" thingy. Just 'cause a tree is red and bloody doesn't mean there's a person in there! At least, that's what I told 'em.
+			Name: 猩红之地
+			Description: 有一次我正在弄些暗影木，一个戴着南瓜的家伙凑过来，开始念叨什么“但丁的地狱”。树又红又带血不代表里面就有人啊！至少我是这么跟他说的。
 		}
 
 		Hallow: {
-			// Name: Hallow
-			// Description: Normally, the inside of a tree has these rings on the stump that you can use to count how old the tree is, but Pearlwood trees have stars instead of circles! Ain't that a hoot? Try not to harm the critters out there durin' the night, ya hear? Someone's very... protective over 'em.
+			Name: 神圣之地
+			Description: 通常树桩剖面里会有一圈圈年轮，可以拿来数这棵树有多老，可珍珠木里面不是圆圈，而是星星！好玩吧？晚上尽量别去伤害外面的小生灵，听见没？有人可护着它们了……
 		}
 
 		Snow: {
-			// Name: Snow
-			// Description: Boreal is one of my favorite woods to gather! Sure, blizzards make it harder to chop, but it just feels so much more rewarding when the world fights back!
+			Name: 雪原
+			Description: 北极木是我最喜欢收集的木材之一！暴风雪确实让砍树更费劲，但世界会反击的时候，收获感就是更足！
 		}
 
 		Jungle: {
-			// Name: Jungle
-			// Description: "'Bee' careful out there in that Jungle, heard knockin' down the wrong Mahogany tree'll will make its tennants say 'hi-ve', har har! And don't think you're safe from being 'batted' an eye during the night either! C'mon, my humor wasn't that bad, 'wasp' it?"
+			Name: 丛林
+			Description: “蜂”要小心，在那片丛林里，听说砍错一棵红木树，它的“房客”会出来跟你说“嗨蜂”，哈哈！晚上也别以为就能高枕“蝠”忧，小心被蝙蝠“袭”击到眼睛！怎么，我的笑话没这么“黄蜂”吧？
 		}
 
 		Mushroom: {
-			// Name: Mushroom
-			// Description: Y'know kid, fungi are actually closer in biology to you humans than they are to plants. Not that my axe discriminates, hoo-boy! You should plant one of 'em on the surface, ya never know who may show up!
+			Name: 蘑菇
+			Description: 你知道吗，孩子，真菌在生物学上其实比植物更接近你们人类。不过我的斧子可不挑食，嚯嚯！你应该在地表种一个试试，说不定会有什么人冒出来！
 		}
 
 		Beach: {
-			// Name: Ocean
-			// Description: One time while gathering Palm wood over at the Ocean, a stray coconut fell from the tree and hit me right in the noggin! Hoo-boy, I was seeing stars for the next week straight! Careful 'round them crabs, their claws look small but hurt like hellstone!
+			Name: 海洋
+			Description: 有一次我在海洋那边采棕榈木，一颗掉队的椰子从树上落下来，正好砸在我脑门上！好家伙，接下来整整一周我都眼冒金星！小心那些螃蟹，它们的钳子看着小，夹起来却像地狱石一样疼！
 		}
 
 		Caverns: {
-			// Name: Caverns
-			// Description: The Caverns? Whaddya want me to do, swing my axe against some rocks? Well you're in luck, pal! I don't got any use for gems, can't even make 'em into a new axe! I gotta wonder how them critters crystalized like that though... hope no one goes poachin' for their shiny skin.
+			Name: 洞穴
+			Description: 洞穴？你想让我干嘛，拿斧子去砍石头？那你可走运了，伙计！宝石对我没什么用，连做把新斧子都不行！不过我倒是好奇，那些小生物怎么会长成水晶的……希望没人去偷猎它们那闪亮的外皮。
 		}
 
 		Underworld: {
-			// Name: Underworld
-			// Description: Yer wantin' me to go all the way down there? Don't worry, the demons won't make the mistake of interrupting my work again.
+			Name: 地狱
+			Description: 你想让我一路下到那儿去？放心，恶魔们不会再犯打断我工作的错误了。
 		}
 	}
 
-	// Cost: Cost:
-	// Empty: Nothing to find here!
-	// Biome: Biome
-	// WoodTitle: Wood:
-	// FruitTitle: Obtainable Fruits
-	// CritterTitle: Obtainable Critters
-	// Purchase: Purchase
-	// ItemHoverTitle: Possible Drops:
-	// ItemHoverRoll: Loot table will be rolled {0} times
-	// MissingPylon: You must construct additional pylons!
-	// Buy: Buy Tree Treasures
+	Cost: 价格：
+	Empty: 这里没什么可找的！
+	Biome: 生物群落
+	WoodTitle: 木材：
+	FruitTitle: 可获得的水果
+	CritterTitle: 可获得的小动物
+	Purchase: 购买
+	ItemHoverTitle: 可能掉落：
+	ItemHoverRoll: 战利品表将抽取{0}次
+	MissingPylon: 你必须建造更多晶塔！
+	Buy: 购买树木宝藏
 }
 
 SearchText: 搜索……
 // Battle & Calming are in Items.BattleCry
 BattleCryNone: 关闭
-// SavedToSlot: Toggles saved to custom set {0}!
-// NoTogglesFound: No toggles found in custom set {0}.
-// TurnAllTogglesOff: Turn all toggles off
-// TurnAllTogglesOn: Turn all toggles on
-// SomeEffectsPreset: Some effects preset
-// MinimalEffectsPreset: Minimal effects preset
-// CustomPreset: Custom preset {0} (right click to save)
-// DisplayAll: Display All
-// DisplayEquipped: Display Active
-// NoToggles: No togglable effects equipped!
+SavedToSlot: 已保存切换设置到自定义方案{0}！
+NoTogglesFound: 在自定义方案{0}中未找到任何切换设置。
+TurnAllTogglesOff: 关闭所有切换项
+TurnAllTogglesOn: 开启所有切换项
+SomeEffectsPreset: 部分效果预设
+MinimalEffectsPreset: 最少效果预设
+CustomPreset: 自定义预设{0}（右键单击保存）
+DisplayAll: 显示全部
+DisplayEquipped: 显示已激活
+NoToggles: 未装备任何可切换的效果！
 // Reforge UI
-// InsertText: Place an item here to reforge
-// ReforgeCost: Reforge Cost
-// AutoStatus: "Auto: "
-// ClearPrefixes: Click to deactivate
-// PlacementRange: Placement Range:
-// ChizardItemInsert: Place items in nearby chests
+InsertText: 将物品放在此处进行重铸
+ReforgeCost: 重铸费用
+AutoStatus: 自动：
+ClearPrefixes: 单击停用
+PlacementRange: 放置范围：
+ChizardItemInsert: 将物品存入附近箱子
 
 PotionCooler: {
-	// EmptyInfo: Insert a potion!
-	// Maxed: This potion is already maxed!
-	// Enabled: "[c/9999FF:{0}] effect is currently [c/77FF77:enabled]."
-	// Disabled: "[c/9999FF:{0}] effect is currently [c/FF7777:disabled]."
-	// Progress: Progress ({0}%)
-	// MaxEffect: On max stack, grants [c/9999FF:{0}] effect.
-	// FlaskWarn: "[c/FFFF99:Warning:] Only one flask can be active at a time! (Active Flask: {0})"
-	// Store: Store
-	// Completion: "{0} more until completion"
-	// EnableAll: Enable All
-	// DisableAll: Disable All
+	EmptyInfo: 放入一瓶药水！
+	Maxed: 这种药水的效果已达上限！
+	Enabled: "[c/9999FF:{0}] 效果当前为[c/77FF77:已启用]。"
+	Disabled: "[c/9999FF:{0}] 效果当前为[c/FF7777:已禁用]。"
+	Progress: 进度（{0}%）
+	MaxEffect: 堆叠达到上限时，提供[c/9999FF:{0}]效果。
+	FlaskWarn: "[c/FFFF99:警告：]同时只能激活一种药剂瓶！（当前激活：{0}）"
+	Store: 存放
+	Completion: 还需{0}个即可完成
+	EnableAll: 全部启用
+	DisableAll: 全部禁用
 }
 
 EnchantedTree: {
-	// Insert: Right Click to insert
-	// Reclaim: Right Click to reclaim
-	// Ingredients: Left Click to show duplicatable Ingredients
-	// Duplicate: Left Click and drag to duplicate
+	Insert: 右键单击放入
+	Reclaim: 右键单击取回
+	Ingredients: 左键单击显示可复制的材料
+	Duplicate: 左键单击并拖拽以复制
 }

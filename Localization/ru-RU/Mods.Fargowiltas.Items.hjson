@@ -1094,12 +1094,12 @@ AbominationnBody: {
 }
 
 AbominationnMask: {
-	DisplayName: Отвратительная шляпа
+	DisplayName: Отвратительная федора
 	Tooltip: ""
 }
 
 AbominationnPants: {
-	DisplayName: Отвратительные штаны
+	DisplayName: Отвратительные ботинки
 	Tooltip: ""
 }
 

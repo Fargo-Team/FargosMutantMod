@@ -12,29 +12,29 @@ StatSheet: {
 	// PermaUpgrade: Permanent Upgrades
 	// combat
 	// Combat: Combat
-	ArmorPenetration: Perfuração de Blindagem: {0}
-	Life: Vida: {0}
-	LifeRegen: Regeneração de Vida: {0}/sec
-	Defense: Defesa: {0}
+	// ArmorPenetration: Armor Penetration: {0}
+	// Life: Life: {0}
+	// LifeRegen: Life Regen: {0}/sec
+	// Defense: Defense: {0}
 	// KnockbackImmunity: Knockback Immunity: {0}
-	Aggro: Agressividade: {0}
-	DamageReduction: Redução de Dano: {0}%{1}
+	// Aggro: Aggro: {0}
+	// DamageReduction: Damage Reduction: {0}%
 	// movement
 	// Movement: Movement
 	// MovementSpeed: Movement Speed: {0}%
-	MaxSpeed: Velocidade máxima: {0} mph
+	// MaxSpeed: Max Speed: {0} mph
 	// Acceleration: Acceleration: {0}%
 	// Deceleration: Deceleration: {0}%
-	WingTime: Tempo de voo: {0}
-	WingTimeMoreThan60Sec: Sim
-	WingTimeActual: "{0} seg"
-	WingMaxSpeed: Velocidade máxima de asa: {0} mph
-	WingAscentModifier: Modificador de ascenção de asa: {0}%
+	// WingTime: Wing Time: {0}
+	// WingTimeMoreThan60Sec: ∞
+	// WingTimeActual: "{0} sec"
+	// WingMaxSpeed: Wing Max Speed: {0} mph
+	// WingAscentModifier: Wing Ascent Modifier: {0}
 	// utility
 	// Utility: Utility
-	Luck: Sorte: {0}
-	BattleCry: Grito de Guerra: {0}
-	FishingQuests: Missões de Pesca: {0}
+	// Luck: Luck: {0}
+	// BattleCry: Battle Cry: {0}
+	// FishingQuests: Fishing Quests: {0}
 	// MiningSpeed: Mining Speed: {0}%
 	// ExtraPlacementRange: Extra Placement Range: {0}
 	// PlacementSpeed: Placement Speed: {0}%
@@ -42,24 +42,24 @@ StatSheet: {
 	// MaxSpawns: Max Spawns: {0}
 	// melee
 	// Melee: Melee
-	MeleeDamage: Dano físico: {0}%
-	MeleeCritical: Crítico físico: {0}%
-	MeleeSpeed: Velocidade física: {0}%
+	// MeleeDamage: Melee Damage: {0}%
+	// MeleeCritical: Melee Critical: {0}%
+	// MeleeSpeed: Melee Speed: {0}%
 	// MeleeSize: Melee Size: {0}%
 	// ranged
 	// Ranged: Ranged
-	RangedDamage: Dano à distância: {0}%
-	RangedCritical: Crítico à distância: {0}%
+	// RangedDamage: Ranged Damage: {0}%
+	// RangedCritical: Ranged Critical: {0}%
 	// magic
 	// Magic: Magic
-	MagicDamage: Dano de magia: {0}%
-	MagicCritical: Crítico de magia: {0}%
-	Mana: Mana: {0}
-	ManaRegen: Regeneração de Mana: {0}/sec
-	ManaCostReduction: Redução no custo de mana: {0}%
+	// MagicDamage: Magic Damage: {0}%
+	// MagicCritical: Magic Critical: {0}%
+	// Mana: Mana: {0}
+	// ManaRegen: Mana Regen: {0}/sec
+	// ManaCostReduction: Mana Cost Reduction: {0}%
 	//summon
 	// Summon: Summon
-	SummonDamage: Dano de invocação: {0}%
+	// SummonDamage: Summon Damage: {0}%
 	// StatFraction: "{0}/{1}"
 	// Minions: Minions: {0}
 	// Sentries: Sentries: {0}
@@ -141,9 +141,9 @@ LumberJack: {
 	// Buy: Buy Tree Treasures
 }
 
-SearchText: Procurar...
+// SearchText: Search...
 // Battle & Calming are in Items.BattleCry
-BattleCryNone: Nenhum
+// BattleCryNone: None
 // SavedToSlot: Toggles saved to custom set {0}!
 // NoTogglesFound: No toggles found in custom set {0}.
 // TurnAllTogglesOff: Turn all toggles off

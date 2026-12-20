@@ -316,6 +316,13 @@ public class Deviantt : ModNPC
             dialogue.Add(DeviChat("MasochistMode2"));
         }
 
+        if (!(bool)souls.Call("DownedMatthew"))
+        {
+            dialogue.Add(DeviChat("MatthewMissing1"), 1000000f);
+            dialogue.Add(DeviChat("MatthewMissing2"), 1000000f);
+            dialogue.Add(DeviChat("MatthewMissing3"), 1000000f);
+        }
+
         if ((bool)souls.Call("DownedMutant"))
             dialogue.Add(DeviChat("DownedMutant"), 4f);
         else if ((bool)souls.Call("DownedAbom"))
@@ -521,7 +528,7 @@ public class Deviantt : ModNPC
     */
     public override void ChatBubblePosition(ref Vector2 position, ref SpriteEffects spriteEffects)
     {   
-        if (MatthewWorld.IsSomeoneWearingMatthew)
+        if (NotWearingMatthew())
         {
             position.Y += 6;
         }
@@ -529,7 +536,7 @@ public class Deviantt : ModNPC
 
     public override void EmoteBubblePosition(ref Vector2 position, ref SpriteEffects spriteEffects)
     {
-        if (MatthewWorld.IsSomeoneWearingMatthew)
+        if (NotWearingMatthew())
             position.Y += 4;       
         else
             position.Y -= 8;
@@ -570,11 +577,18 @@ public class Deviantt : ModNPC
     {
         int frame = frameX;
         bool faceRight = NPC.spriteDirection == 1;
-        if (MatthewWorld.IsSomeoneWearingMatthew)
+        if (NotWearingMatthew())
             frame += 2;
         if (faceRight)
             frame += 1;
         return frame;
+    }
+
+    public static bool NotWearingMatthew()
+    {
+        Mod souls = Fargowiltas.SoulsMod;
+        bool wasMatthewDefeated = souls != null && (bool)souls.Call("DownedMatthew");
+        return !wasMatthewDefeated || MatthewWorld.IsSomeoneWearingMatthew;
     }
 
     private static string DeviChat(string key, params object[] args) => Language.GetTextValue($"Mods.Fargowiltas.NPCs.Deviantt.Chat.{key}", args);
@@ -601,7 +615,7 @@ public class DevianttProfile : ITownNPCProfile
 
     public int GetHeadTextureIndex(NPC npc)
     {
-        if (MatthewWorld.IsSomeoneWearingMatthew)
+        if (Deviantt.NotWearingMatthew())
             return GetModHeadSlot("Fargowiltas/Content/NPCs/DevianttNPC/Deviantt_Head_Hatless");
         return GetModHeadSlot("Fargowiltas/Content/NPCs/DevianttNPC/Deviantt_Head");
     }

@@ -45,6 +45,7 @@ public class UniversalCollapse : ModItem
     public override void AddRecipes()
     {
         CreateRecipe()
+        .AddIngredient(ItemID.LunarBar, 10)
         .AddIngredient<GalacticReformer>(100)
         .AddTile<LuminiteOmniforgeTile>()
 

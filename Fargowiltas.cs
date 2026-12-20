@@ -311,9 +311,8 @@ public class Fargowiltas : Mod
 
                         string categoryKey = (string)args[1];
 
-
-                        string iconPath = args[3].GetType() == typeof(string) ? (string)args[3] : null;
-                        Func<bool> condition = args[4].GetType() == typeof(Func<bool>) ? (Func<bool>)args[4] : null;
+                        var iconPath = args[3] as string;
+                        var condition = args[4] as Func<bool>;
 
                         StatCategory.Create((string)args[1], (string)args[2], iconPath, condition).RegisterCategory();
                     }

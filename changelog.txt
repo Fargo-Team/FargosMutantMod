@@ -1,3 +1,6 @@
 NEW UPDATE - V {ModVersion}
-- Fixed some issues with crate recipes
-- Slight russian/chinese localization updates
+- Deviantt now has three new dialogue choices that she cycles through if Matthew wasn't defeated in the world yet, that remind you to find him
+- Fixed Deviantt sometimes wearing her hat before Matthew is defeated
+- Fixed stat sheet crashing when playing in Portugese
+- Potion cooler is no longer required to exist in the inventory to apply infinite buffs
+- Fixed spawn rate boosters saying theyre unlimited at 30 stack when they aren't

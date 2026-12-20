@@ -1,0 +1,184 @@
+// Close: Close
+// Clear: Clear Search
+// CombinedUIButton: Open Utilities
+// PotionToggler: Potion Toggler
+// On: On
+// Off: Off
+
+StatSheet: {
+	// misc
+	// CombinedUI: Stat Sheet
+	// InternalName: Stat Sheet
+	// PermaUpgrade: Permanent Upgrades
+	// combat
+	// Combat: Combat
+	// ArmorPenetration: Armor Penetration: {0}
+	// Life: Life: {0}
+	// LifeRegen: Life Regen: {0}/sec
+	// Defense: Defense: {0}
+	// KnockbackImmunity: Knockback Immunity: {0}
+	// Aggro: Aggro: {0}
+	// DamageReduction: Damage Reduction: {0}%
+	// movement
+	// Movement: Movement
+	// MovementSpeed: Movement Speed: {0}%
+	// MaxSpeed: Max Speed: {0} mph
+	// Acceleration: Acceleration: {0}%
+	// Deceleration: Deceleration: {0}%
+	// WingTime: Wing Time: {0}
+	// WingTimeMoreThan60Sec: ∞
+	// WingTimeActual: "{0} sec"
+	// WingMaxSpeed: Wing Max Speed: {0} mph
+	// WingAscentModifier: Wing Ascent Modifier: {0}
+	// utility
+	// Utility: Utility
+	// Luck: Luck: {0}
+	// BattleCry: Battle Cry: {0}
+	// FishingQuests: Fishing Quests: {0}
+	// MiningSpeed: Mining Speed: {0}%
+	// ExtraPlacementRange: Extra Placement Range: {0}
+	// PlacementSpeed: Placement Speed: {0}%
+	// SpawnRate: Spawn Rate: {0}%
+	// MaxSpawns: Max Spawns: {0}
+	// melee
+	// Melee: Melee
+	// MeleeDamage: Melee Damage: {0}%
+	// MeleeCritical: Melee Critical: {0}%
+	// MeleeSpeed: Melee Speed: {0}%
+	// MeleeSize: Melee Size: {0}%
+	// ranged
+	// Ranged: Ranged
+	// RangedDamage: Ranged Damage: {0}%
+	// RangedCritical: Ranged Critical: {0}%
+	// magic
+	// Magic: Magic
+	// MagicDamage: Magic Damage: {0}%
+	// MagicCritical: Magic Critical: {0}%
+	// Mana: Mana: {0}
+	// ManaRegen: Mana Regen: {0}/sec
+	// ManaCostReduction: Mana Cost Reduction: {0}%
+	//summon
+	// Summon: Summon
+	// SummonDamage: Summon Damage: {0}%
+	// StatFraction: "{0}/{1}"
+	// Minions: Minions: {0}
+	// Sentries: Sentries: {0}
+	// WhipSpeed: Whip Speed: {0}%
+	// WhipLength: Whip Length: {0}%
+	// pin
+	// PinTooltip: Alt+Click to pin to Info Display
+	// UnpinTooltip: Alt+Click to unpin
+}
+
+LumberJack: {
+	Biomes: {
+		Purity: {
+			// Name: Forest
+			// Description: Nothin' like a nice day of choppin' and planting in the Forest! Did ya know that the trees there drop the widest variety of materials? The ladybugs keep gettin' in the way when the wind's out, so if ya ever need some I got plenty 'round then.
+		}
+
+		Desert: {
+			// Name: Desert
+			// Description: Cacti aren't trees, ya say? Come on, some of them even got little flowers at the top... I guess beautree is in the eye of the beholder, har har!
+		}
+
+		Corrupt: {
+			// Name: Corruption
+			// Description: I always hate it when ya find a really good tree over in the Corruption, and once ya chop it down ya see that it's been hollowed out by them icky microbes and diseases. Such a waste of good Ebonwood... but that makes it all the better when ya find a perfect chop!
+		}
+
+		Crimson: {
+			// Name: Crimson
+			// Description: Some guy wearin' a pumpkin once came up to me as I was gettin' some Shadewood, started ramblin' 'bout this "Dante's Inferno" thingy. Just 'cause a tree is red and bloody doesn't mean there's a person in there! At least, that's what I told 'em.
+		}
+
+		Hallow: {
+			// Name: Hallow
+			// Description: Normally, the inside of a tree has these rings on the stump that you can use to count how old the tree is, but Pearlwood trees have stars instead of circles! Ain't that a hoot? Try not to harm the critters out there durin' the night, ya hear? Someone's very... protective over 'em.
+		}
+
+		Snow: {
+			// Name: Snow
+			// Description: Boreal is one of my favorite woods to gather! Sure, blizzards make it harder to chop, but it just feels so much more rewarding when the world fights back!
+		}
+
+		Jungle: {
+			// Name: Jungle
+			// Description: "'Bee' careful out there in that Jungle, heard knockin' down the wrong Mahogany tree'll will make its tennants say 'hi-ve', har har! And don't think you're safe from being 'batted' an eye during the night either! C'mon, my humor wasn't that bad, 'wasp' it?"
+		}
+
+		Mushroom: {
+			// Name: Mushroom
+			// Description: Y'know kid, fungi are actually closer in biology to you humans than they are to plants. Not that my axe discriminates, hoo-boy! You should plant one of 'em on the surface, ya never know who may show up!
+		}
+
+		Beach: {
+			// Name: Ocean
+			// Description: One time while gathering Palm wood over at the Ocean, a stray coconut fell from the tree and hit me right in the noggin! Hoo-boy, I was seeing stars for the next week straight! Careful 'round them crabs, their claws look small but hurt like hellstone!
+		}
+
+		Caverns: {
+			// Name: Caverns
+			// Description: The Caverns? Whaddya want me to do, swing my axe against some rocks? Well you're in luck, pal! I don't got any use for gems, can't even make 'em into a new axe! I gotta wonder how them critters crystalized like that though... hope no one goes poachin' for their shiny skin.
+		}
+
+		Underworld: {
+			// Name: Underworld
+			// Description: Yer wantin' me to go all the way down there? Don't worry, the demons won't make the mistake of interrupting my work again.
+		}
+	}
+
+	// Cost: Cost:
+	// Empty: Nothing to find here!
+	// Biome: Biome
+	// WoodTitle: Wood:
+	// FruitTitle: Obtainable Fruits
+	// CritterTitle: Obtainable Critters
+	// Purchase: Purchase
+	// ItemHoverTitle: Possible Drops:
+	// ItemHoverRoll: Loot table will be rolled {0} times
+	// MissingPylon: You must construct additional pylons!
+	// Buy: Buy Tree Treasures
+}
+
+// SearchText: Search...
+// Battle & Calming are in Items.BattleCry
+// BattleCryNone: None
+// SavedToSlot: Toggles saved to custom set {0}!
+// NoTogglesFound: No toggles found in custom set {0}.
+// TurnAllTogglesOff: Turn all toggles off
+// TurnAllTogglesOn: Turn all toggles on
+// SomeEffectsPreset: Some effects preset
+// MinimalEffectsPreset: Minimal effects preset
+// CustomPreset: Custom preset {0} (right click to save)
+// DisplayAll: Display All
+// DisplayEquipped: Display Active
+// NoToggles: No togglable effects equipped!
+// Reforge UI
+// InsertText: Place an item here to reforge
+// ReforgeCost: Reforge Cost
+// AutoStatus: "Auto: "
+// ClearPrefixes: Click to deactivate
+// PlacementRange: Placement Range:
+// ChizardItemInsert: Place items in nearby chests
+
+PotionCooler: {
+	// EmptyInfo: Insert a potion!
+	// Maxed: This potion is already maxed!
+	// Enabled: "[c/9999FF:{0}] effect is currently [c/77FF77:enabled]."
+	// Disabled: "[c/9999FF:{0}] effect is currently [c/FF7777:disabled]."
+	// Progress: Progress ({0}%)
+	// MaxEffect: On max stack, grants [c/9999FF:{0}] effect.
+	// FlaskWarn: "[c/FFFF99:Warning:] Only one flask can be active at a time! (Active Flask: {0})"
+	// Store: Store
+	// Completion: "{0} more until completion"
+	// EnableAll: Enable All
+	// DisableAll: Disable All
+}
+
+EnchantedTree: {
+	// Insert: Right Click to insert
+	// Reclaim: Right Click to reclaim
+	// Ingredients: Left Click to show duplicatable Ingredients
+	// Duplicate: Left Click and drag to duplicate
+}

@@ -1,0 +1,192 @@
+Omnistation: {
+	DisplayName: Omnistation
+	Description: Effects of all vanilla stations
+}
+
+Semistation: {
+	DisplayName: Semistation
+	Description: Effects of some vanilla stations
+}
+
+WoodDrop: {
+	DisplayName: Wood Drop
+	Description: Mods.Fargowiltas.BuffDescription.WoodDrop
+}
+
+BigSuckBuff: {
+	DisplayName: Black Hole
+	Description: Every item is being pulled into your inventory
+}
+
+CoolCrabBuff: {
+	DisplayName: Cool Crab
+	Description: He thinks you should play Elden Ring
+}
+
+WormSnackBuff: {
+	DisplayName: Worm Snack
+	Description:
+		'''
+		Greatly increases Giant Worm spawn rates
+		Greatly increases Digger spawn rates in Hardmode
+		'''
+}
+
+AmalgamatedSkullBuff: {
+	DisplayName: Amalgamated Skull
+	Description: Greatly increases dungeon skeleton gunner spawn rates
+}
+
+AmalgamatedSpiritBuff: {
+	DisplayName: Amalgamated Spirit
+	Description: Greatly increases dungeon skeleton mages spawn rates
+}
+
+AthenianIdolBuff: {
+	DisplayName: Athenian Idol
+	Description: Greatly increases Medusa spawn rates
+}
+
+AttractiveOreBuff: {
+	DisplayName: Attractive Ore
+	Description: Greatly increases Undead Miner spawn rates
+}
+
+CloudSnackBuff: {
+	DisplayName: Cloud Snack
+	Description: Greatly increases Wyvern spawn rates
+}
+
+ClownLicenseBuff: {
+	DisplayName: Clown License
+	Description: Greatly increases Clown spawn rates
+}
+
+CoreoftheFrostCoreBuff: {
+	DisplayName: Core of the Frost Core
+	Description: Greatly increases Ice Golem spawn rates
+}
+
+CorruptChestBuff: {
+	DisplayName: Corrupt Chest
+	Description: Causes Corrupt Mimics to spawn in the underground Corruption
+}
+
+CrimsonChestBuff: {
+	DisplayName: Crimson Chest
+	Description: Causes Crimson Mimics to spawn in the underground Crimson
+}
+
+DemonicPlushieBuff: {
+	DisplayName: Demonic Plushie
+	Description: Greatly increases Red Devil spawn rates
+}
+
+DilutedRainbowMatterBuff: {
+	DisplayName: Diluted Rainbow Matter
+	Description: Greatly increases Rainbow Slime spawn rates
+}
+
+EggplantBuff: {
+	DisplayName: Eggplant
+	Description: Greatly increases Doctor Bones spawn rates
+}
+
+ForbiddenForbiddenFragmentBuff: {
+	DisplayName: Forbidden Forbidden Fragment
+	Description: Greatly increases Sand Elemental spawn rates
+}
+
+GnomeHatBuff: {
+	DisplayName: Gnome Hat
+	Description: Greatly increases Gnome spawn rates
+}
+
+GoblinScrapBuff: {
+	DisplayName: Goblin Scout Cookies
+	Description: Greatly increases Goblin Scout spawn rates
+}
+
+GrandCrossBuff: {
+	DisplayName: Grand Cross
+	Description: Greatly increases Paladin spawn rates
+}
+
+HallowChestBuff: {
+	DisplayName: Hallow Chest
+	Description: Causes Hallowed Mimics to spawn in the underground Hallow
+}
+
+HeartChocolateBuff: {
+	DisplayName: Heart Chocolate
+	Description: Greatly increases Lost Girl spawn rates
+}
+
+HolyGrailBuff: {
+	DisplayName: Holy Grail
+	Description: Greatly increases Tim spawn rates
+}
+
+JungleChestBuff: {
+	DisplayName: Jungle Chest
+	Description: Causes Jungle Mimics to spawn in the underground Jungle
+}
+
+LeesHeadbandBuff: {
+	DisplayName: Lees Headband
+	Description: Greatly increases Bone Lee spawn rates
+}
+
+MothLampBuff: {
+	DisplayName: Moth Lamp
+	Description: Greatly increases Moth spawn rates
+}
+
+MothronEggBuff: {
+	DisplayName: Mothron Egg
+	Description: Greatly increases Mothron spawn rates
+}
+
+PincushionBuff: {
+	DisplayName: Pincushion
+	Description: Greatly increases Nailhead spawn rates
+}
+
+PinkSlimeCrownBuff: {
+	DisplayName: Pink Slime Tiara
+	Description: Greatly increases Pinky spawn rates
+}
+
+PirateFlagBuff: {
+	DisplayName: Pirate Flag
+	Description: Greatly increases Pirate Captain spawn rates
+}
+
+RuneOrbBuff: {
+	DisplayName: Rune Orb
+	Description: Greatly increases Rune Wizard spawn rates
+}
+
+ShadowflameIdolBuff: {
+	DisplayName: Shadowflame Idol
+	Description: Greatly increases Goblin Warlock spawn rates
+}
+
+SlimyLockBoxBuff: {
+	DisplayName: Slimy Lock
+	Description: Greatly increases Dungeon Slime spawn rates
+}
+
+SuspiciousLookingChestBuff: {
+	DisplayName: Suspicious Looking Chest
+	Description:
+		'''
+		Greatly increases Mimic spawn rates
+		Greatly increases Ice Mimic spawn rates when in the ice biome
+		'''
+}
+
+FairFightBuff: {
+	DisplayName: Fair Fight
+	Description: Energizer's power limits your mobility
+}

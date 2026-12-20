@@ -1,8 +1,8 @@
-﻿
-<Project Sdk="Microsoft.NET.Sdk">
-  <Import Project="..\tModLoader.targets" />
-  <PropertyGroup>
-    <AssemblyName>Fargowiltas</AssemblyName>
-    <LangVersion>latest</LangVersion>
-  </PropertyGroup>
+﻿<Project Sdk="Tomat.Terraria.ModLoader.Sdk/2.1.3">
+
+	<PropertyGroup>
+		<AssemblyName>Fargowiltas</AssemblyName>
+		<LangVersion>latest</LangVersion>
+	</PropertyGroup>
+
 </Project>

@@ -1,0 +1,192 @@
+Omnistation: {
+	DisplayName: Омнистанция
+	Description: Эффекты всех ванильных станций-усилителей
+}
+
+Semistation: {
+	DisplayName: Полустанция
+	Description: Эффекты некоторых ванильных станций-усилителей
+}
+
+WoodDrop: {
+	DisplayName: Выпадение дерева
+	Description: Mods.Fargowiltas.BuffDescription.WoodDrop
+}
+
+BigSuckBuff: {
+	DisplayName: Чёрная дыра
+	Description: Вы притягиваете к себе все предметы
+}
+
+CoolCrabBuff: {
+	DisplayName: Крутой краб
+	Description: Он думает, что вы должны поиграть в Elden Ring
+}
+
+WormSnackBuff: {
+	DisplayName: Закуска для червя
+	Description:
+		'''
+		Скорость появления гигантских червей значительно увеличена
+		Скорость появления землекопов в хардмоде значительно увеличена
+		'''
+}
+
+AmalgamatedSkullBuff: {
+	DisplayName: Слившийся череп
+	Description: Скорость появления скелетов-стрелков значительно увеличена
+}
+
+AmalgamatedSpiritBuff: {
+	DisplayName: Слившийся дух
+	Description: Скорость появления скелетов-магов значительно увеличена
+}
+
+AthenianIdolBuff: {
+	DisplayName: Идол Афин
+	Description: Скорость появления Медузы Горгоны значительно увеличена
+}
+
+AttractiveOreBuff: {
+	DisplayName: Привлекательная руда
+	Description: Скорость появления скелетов-шахтёров значительно увеличена
+}
+
+CloudSnackBuff: {
+	DisplayName: Облако на закуску
+	Description: Скорость появления виверн значительно увеличена
+}
+
+ClownLicenseBuff: {
+	DisplayName: Лицензия клоуна
+	Description: Скорость появления клоунов значительно увеличена
+}
+
+CoreoftheFrostCoreBuff: {
+	DisplayName: Ядро морозного ядра
+	Description: Скорость появления ледяных големов значительно увеличена
+}
+
+CorruptChestBuff: {
+	DisplayName: Порченый сундук
+	Description: Мимики порчи теперь появляются в подземной порче
+}
+
+CrimsonChestBuff: {
+	DisplayName: Багряный сундук
+	Description: Мимики багрянца теперь появляются в подземном багрянце
+}
+
+DemonicPlushieBuff: {
+	DisplayName: Плюшевый демон
+	Description: Скорость появления красных дьяволов значительно увеличена
+}
+
+DilutedRainbowMatterBuff: {
+	DisplayName: Разбавленная радужная материя
+	Description: Скорость появления радужных слизней значительно увеличена
+}
+
+EggplantBuff: {
+	DisplayName: Баклажан
+	Description: Скорость появления доктора Бонса значительно увеличена
+}
+
+ForbiddenForbiddenFragmentBuff: {
+	DisplayName: Запретный запретный фрагмент
+	Description: Скорость появления песчаных элементалей значительно увеличена
+}
+
+GnomeHatBuff: {
+	DisplayName: Шляпа гнома
+	Description: Скорость появления гномов значительно увеличена
+}
+
+GoblinScrapBuff: {
+	DisplayName: Печенье гоблинов-разведчиков
+	Description: Скорость появления гоблинов-разведчиков значительно увеличена
+}
+
+GrandCrossBuff: {
+	DisplayName: Великий крест
+	Description: Скорость появления паладинов значительно увеличена
+}
+
+HallowChestBuff: {
+	DisplayName: Святой сундук
+	Description: Мимики освящения теперь появляются в подземном освящении
+}
+
+HeartChocolateBuff: {
+	DisplayName: Шоколадное сердце
+	Description: Скорость появления потерянных девочек значительно увеличена
+}
+
+HolyGrailBuff: {
+	DisplayName: Священный грааль
+	Description: Скорость появления Тима значительно увеличена
+}
+
+JungleChestBuff: {
+	DisplayName: Сундук джунглей
+	Description: Мимики джунглей теперь появляются в подземных джунглях
+}
+
+LeesHeadbandBuff: {
+	DisplayName: Головная повязка Ли
+	Description: Скорость появления Костюса Ли значительно увеличена
+}
+
+MothLampBuff: {
+	DisplayName: Ночник для мотыльков
+	Description: Скорость появления мотыльков значительно увеличена
+}
+
+MothronEggBuff: {
+	DisplayName: Яйцо Мотрона
+	Description: Скорость появления Мотрона значительно увеличена
+}
+
+PincushionBuff: {
+	DisplayName: Подушка для иголок
+	Description: Скорость появления гвоздеголовых значительно увеличена
+}
+
+PinkSlimeCrownBuff: {
+	DisplayName: Розовая тиара слизней
+	Description: Скорость появления Пинки значительно увеличена
+}
+
+PirateFlagBuff: {
+	DisplayName: Пиратский флаг
+	Description: Скорость появления капитана пиратов значительно увеличена
+}
+
+RuneOrbBuff: {
+	DisplayName: Руническая сфера
+	Description: Скорость появления рунических магов значительно увеличена
+}
+
+ShadowflameIdolBuff: {
+	DisplayName: Идол теневого пламени
+	Description: Скорость появления гоблина-чернокнижника значительно увеличена
+}
+
+SlimyLockBoxBuff: {
+	DisplayName: Склизкий замок
+	Description: Скорость появления слизней темницы значительно увеличена
+}
+
+SuspiciousLookingChestBuff: {
+	DisplayName: Подозрительно выглядящий сундук
+	Description:
+		'''
+		Скорость появления мимиков значительно увеличена
+		Скорость появления ледяных мимиков в тундре значительно увеличена
+		'''
+}
+
+FairFightBuff: {
+	DisplayName: Честный бой
+	Description: Сила генератора замедляет вас
+}

@@ -1,0 +1,54 @@
+MultitaskCenterAchievement: {
+	FriendlyName: Как третья рука
+	Description: Зажгите своё творчество, соединив несколько станций создания в компактный верстачок!
+}
+
+CrucibleofTheCosmosAchievement: {
+	FriendlyName: Мастер создания
+	Description: Усовершенствуйте своё мастертво, соединив все возможные станции создания в сподручную мастерскую!
+}
+
+ElementalAssemblerAchievement: {
+	FriendlyName: Владыка стихий
+	Description: Отточите своё ремесленничество, соединив особенные станции создания в удобный станок!
+}
+
+LumberjaxeAchievement: {
+	FriendlyName: Круче только яйца
+	Description: Взмахните Древопилом, когда на вас полный комплект одежды ДревоБилла.
+}
+
+NPCSacrificeAchievement: {
+	FriendlyName: Оккультное жертвоприношение
+	Description: Принесите дриаду в жертву бельчонку.
+}
+
+OmnistationAchievement: {
+	FriendlyName: Лучик света
+	Description: Улучшите Полустанцию до Омнистанции — кульминации станций-усилителей.
+}
+
+SemistationAchievement: {
+	FriendlyName: Сегодня прекрасный день
+	Description: Получите Полустанцию.
+}
+
+T1TreeTreasureAchievement: {
+	FriendlyName: Смотри, что я нашёл!
+	Description: Получите лесной дар от ДревоБилла.
+}
+
+T2TreeTreasureAchievement: {
+	FriendlyName: Мировое древо
+	Description: Получите по лесному дару от ДревоБилла из каждого биома.
+}
+
+WiresAchievement: {
+	FriendlyName: Посмотрел внутрь
+	Description: Провода.
+}
+
+LuminiteOmniforgeAchievement: {
+	FriendlyName: Выковано в звёздном огне
+	Description: Направьте своё кузнечное дело, соединив продвинутые станции создания в практичную печь!
+}

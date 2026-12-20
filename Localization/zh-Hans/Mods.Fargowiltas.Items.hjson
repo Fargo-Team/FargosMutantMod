@@ -1,0 +1,1635 @@
+AltarExterminator: {
+	DisplayName: 祭坛终结者
+	Tooltip:
+		'''
+		破坏所有自然生成的恶魔祭坛和猩红祭坛
+		会导致新三矿大量生成和幻灵大量生成等后果
+		“也叫幻灵制造者”
+		'''
+}
+
+AutoHouse: {
+	DisplayName: 快速房屋
+	Tooltip: 快速建造一间NPC房屋
+}
+
+BoomShuriken: {
+	DisplayName: 爆炸手里剑
+	Tooltip:
+		'''
+		接触物块时立即爆炸并破坏物块
+		使用你最好的镐的挖掘力
+		投掷速度受你最好的镐的挖掘速度及其他挖掘速度加成影响
+		“挖穿任何东西的最快方式，永远是把它们炸飞！”
+		'''
+}
+
+CityBuster: {
+	DisplayName: 城市克星
+	Tooltip:
+		'''
+		摧毁炸弹上方128x128区域内的物块
+		使用你最好的镐的挖掘力
+		有10秒引信时间，可用<right>解除
+		使用后果自负。
+		'''
+}
+
+GraveBuster: {
+	DisplayName: 墓碑克星
+	Tooltip: 摧毁360x360区域内的墓碑
+}
+
+HalfInstavator: {
+	DisplayName: 半程地狱直通车
+	Tooltip:
+		'''
+		投下一枚炸弹，瞬间生成半条地狱直通车
+		不会挖掘到一定深度以下
+		使用你最好的镐的挖掘力
+		使用后果自负
+		'''
+}
+
+InstaBridge: {
+	DisplayName: 速建平台
+	Tooltip:
+		'''
+		在光标位置生成一座长度不限的平台桥
+		不会破坏任何物块，碰到实心物块时停止
+		'''
+}
+
+InstaTrack: {
+	DisplayName: 速建轨道
+	Tooltip:
+		'''
+		在光标位置生成一条长度不限的矿车轨道
+		不会破坏任何物块，碰到实心物块时停止
+		'''
+}
+
+Instavator: {
+	DisplayName: 地狱直通车
+	Tooltip:
+		'''
+		投下一枚炸弹，瞬间生成一条地狱直通车
+		使用你最好的镐的挖掘力
+		使用后果自负
+		'''
+}
+
+LihzahrdInstactuationBomb: {
+	DisplayName: 丛林神庙炸弹
+	Tooltip:
+		'''
+		站在丛林祭坛前使用时，清除丛林蜥蜴祭坛周围的空间
+		虚化丛林蜥蜴砖并摧毁其他物块
+		仅能在世纪之花被击败后，在丛林神庙中使用
+		'''
+}
+
+MiniInstaBridge: {
+	DisplayName: 迷你速建平台
+	Tooltip:
+		'''
+		在光标位置生成一座最长400格的平台桥
+		不会破坏任何物块，碰到实心物块时停止
+		'''
+}
+
+ObsidianInstaBridge: {
+	DisplayName: 黑曜石速建平台
+	Tooltip:
+		'''
+		在光标位置生成一座长度不限的黑曜石平台桥
+		不会破坏任何物块，碰到实心物块时停止
+		'''
+}
+
+OmniBridgifier: {
+	DisplayName: 万能平台转化器
+	Tooltip:
+		'''
+		可以被无限次重复使用
+		把你所站的平台升级为带有万能增益站的平台
+		不会建造平台
+		'''
+}
+
+OmniBridgifier2: {
+	DisplayName: 万能平台转化器
+	Tooltip:
+		'''
+		可无限次重复使用
+		将你脚下的平台升级为可使用万能增益站的平台
+		不会建造平台！
+		'''
+}
+
+BattleCry: {
+	DisplayName: 战斗号角
+	Tooltip:
+		'''
+		左键单击切换是否提高敌怪生成率
+		右键单击切换是否降低敌怪生成率
+		事件期间效果减弱
+		无法与以下物品叠加：[i:BattlePotion][i:CalmingPotion][i:WaterCandle][i:PeaceCandle][i:Fargowiltas/WarHorn]
+		也可在物品栏中右键单击该物品切换模式
+		'''
+	Battle: 战争
+	Calming: 镇静
+	Activated: 生效
+	Deactivated: 停止生效
+	// {Battle / Calming} Cry {activated / deactivated} for {playerName}{punctuation}
+	CryText: "{0}号角已对{2}{1}{3}"
+}
+
+DeathFruit: {
+	DisplayName: 死亡果实
+	Tooltip:
+		'''
+		[c/ff0000:调试物品]
+		左键单击可将生命水晶数量减少1；若拥有生命果，则改为将其数量减少1
+		若两者均为0，则使基础最大生命值降低20，最低降至20
+		右键单击可撤销上次使用产生的1次效果，否则清除所有生命果
+		'''
+}
+
+InstantResearch: {
+	DisplayName: 一键研究
+	Tooltip:
+		'''
+		[c/ff0000:调试物品]
+		研究所有物品
+		'''
+	ResearchText: 已研究{0}个物品
+}
+
+MapViewer: {
+	DisplayName: 失落的王之地图
+	Tooltip:
+		'''
+		显示整张地图
+		在多人模式中仅会显示一小部分地图
+		'''
+}
+
+ModeToggle: {
+	DisplayName: 世界令牌
+	Tooltip:
+		'''
+		左键使用以切换世界难度
+		右键使用以开关旅途模式（在多人游戏下会出现问题）
+		'''
+	Journey: 旅行模式已开启！
+	Normal: 经典模式已开启！
+	Expert: 专家模式已开启！
+	Master: 大师模式已开启！
+}
+
+PortableSundial: {
+	DisplayName: 便携式日晷
+	Tooltip:
+		'''
+		左键单击立即改变时间
+		时间在黎明、正午、黄昏和午夜之间循环
+		右键单击激活附魔日晷效果
+		附魔日晷效果冷却时间为1天
+		Boss存活时使用速度变慢
+		循环至黎明会重置旅商的商店
+		'''
+}
+
+PylonCleaner: {
+	DisplayName: 洁晶灵
+	Tooltip:
+		'''
+		净化所有晶塔周围的区域
+		在神圣晶塔处使用蓝溶液，蘑菇晶塔处使用深蓝溶液，其他晶塔处使用绿溶液
+		'''
+}
+
+SuperDummy: {
+	DisplayName: 超级假人
+	Tooltip:
+		'''
+		在光标位置生成一个超级假人
+		可被召唤物和追踪弹幕检测，并可触发命中时效果
+		使用<right>移除所有生成的超级假人
+		一次最多生成50个超级假人
+		Boss战期间无法生成超级假人
+		'''
+}
+
+CorruptRenewal: {
+	DisplayName: 腐化领域
+	Tooltip: 使一大片区域变为腐化之地
+}
+
+CorruptRenewalSupreme: {
+	DisplayName: 腐化维度
+	Tooltip: 使整个世界变为腐化之地
+}
+
+CrimsonRenewal: {
+	DisplayName: 猩红领域
+	Tooltip: 使一大片区域变为猩红之地
+}
+
+CrimsonRenewalSupreme: {
+	DisplayName: 猩红维度
+	Tooltip: 使整个世界变为猩红之地
+}
+
+HallowRenewal: {
+	DisplayName: 神圣领域
+	Tooltip: 使一大片区域变为神圣之地
+}
+
+HallowRenewalSupreme: {
+	DisplayName: 神圣维度
+	Tooltip: 使整个世界变为神圣之地
+}
+
+MushroomRenewal: {
+	DisplayName: 发光蘑菇领域
+	Tooltip: 使一大片区域变为发光蘑菇地
+}
+
+MushroomRenewalSupreme: {
+	DisplayName: 发光蘑菇维度
+	Tooltip: 使整个世界变为发光蘑菇地
+}
+
+PurityRenewal: {
+	DisplayName: 纯净领域
+	Tooltip: 净化一大片区域
+}
+
+PurityRenewalSupreme: {
+	DisplayName: 纯净维度
+	Tooltip: 净化整个世界
+}
+
+SnowRenewal: {
+	DisplayName: 冰雪领域
+	Tooltip: 使一大片区域变为雪原环境
+}
+
+SnowRenewalSupreme: {
+	DisplayName: 冰雪维度
+	Tooltip: 使整个世界变为雪原环境
+}
+
+SandRenewal: {
+	DisplayName: 沙漠领域
+	Tooltip: 使一大片区域变为沙漠环境
+}
+
+SandRenewalSupreme: {
+	DisplayName: 沙漠维度
+	Tooltip: 使整个世界变为沙漠环境
+}
+
+DirtRenewal: {
+	DisplayName: 森林领域
+	Tooltip: 使一大片区域变为森林环境
+}
+
+DirtRenewalSupreme: {
+	DisplayName: 森林维度
+	Tooltip: 使整个世界变为森林环境
+}
+
+Anemometer: {
+	DisplayName: 风速计
+	Tooltip: 召唤大风天
+}
+
+BatteredClub: {
+	DisplayName: 重击棍
+	Tooltip: 召唤食人魔
+}
+
+BetsyEgg: {
+	DisplayName: 古老龙蛋
+	Tooltip:
+		'''
+		召唤双足翼龙
+		仅可在永恒水晶台附近使用
+		'''
+}
+
+FestiveOrnament: {
+	DisplayName: 节日装饰
+	Tooltip:
+		'''
+		召唤常绿尖叫怪
+		只能在晚上使用
+		'''
+}
+
+ForbiddenScarab: {
+	DisplayName: 禁忌圣甲虫
+	Tooltip: 召唤沙尘暴
+}
+
+ForbiddenTome: {
+	DisplayName: 禁忌之书
+	Tooltip: 召唤黑暗魔法师
+}
+
+HeadofMan: {
+	DisplayName: 无头骑士的头
+	Tooltip:
+		'''
+		召唤无头骑士
+		只能在晚上使用
+		'''
+}
+
+IceKingsRemains: {
+	DisplayName: 寒冰领主的遗物
+	Tooltip:
+		'''
+		召唤冰雪女王
+		只能在晚上使用
+		'''
+}
+
+MartianMemoryStick: {
+	DisplayName: 火星记忆棒
+	Tooltip: 召唤火星飞碟
+}
+
+MatsuriLantern: {
+	DisplayName: 祭典灯笼
+	Tooltip: 让每个无Boss、无入侵事件的夜晚都是灯笼夜
+}
+
+NaughtyList: {
+	DisplayName: 捣蛋清单
+	Tooltip:
+		'''
+		召唤圣诞坦克
+		只能在晚上使用
+		'''
+}
+
+PartyInvite: {
+	DisplayName: 派对邀请函
+	Tooltip:
+		'''
+		开派对吧！
+		至少有5个城镇NPC时才能使用
+		'''
+}
+
+PillarSummon: {
+	DisplayName: 异界之门
+	Tooltip: 召唤天界柱
+}
+
+RunawayProbe: {
+	DisplayName: 逃亡的探测器
+	Tooltip: 召唤火星暴乱
+}
+
+SlimyBarometer: {
+	DisplayName: 黏糊糊的晴雨表
+	Tooltip: 召唤史莱姆雨
+}
+
+SpentLantern: {
+	DisplayName: 燃尽的灯笼
+	Tooltip: 停用祭典灯笼的效果
+}
+
+SpookyBranch: {
+	DisplayName: 诡异树枝
+	Tooltip:
+		'''
+		召唤哀木
+		只能在晚上使用
+		'''
+}
+
+SuspiciousLookingScythe: {
+	DisplayName: 可疑的镰刀
+	Tooltip:
+		'''
+		召唤南瓜王
+		只能在晚上使用
+		'''
+}
+
+WeatherBalloon: {
+	DisplayName: 气象气球
+	Tooltip: 引发一场雷雨
+}
+
+AmalgamatedSkull: {
+	DisplayName: 聚合头骨
+	Tooltip: 大幅提高地牢骷髅枪手的生成率
+}
+
+AmalgamatedSpirit: {
+	DisplayName: 聚合灵魂
+	Tooltip: 大幅提高地牢骷髅法师的生成率
+}
+
+AthenianIdol: {
+	DisplayName: 雅典神像
+	Tooltip: 大幅提高美杜莎的生成率
+}
+
+AttractiveOre: {
+	DisplayName: 吸引人的矿物
+	Tooltip: 大幅提高不死矿工的生成率
+}
+
+BloodSushiPlatter: {
+	DisplayName: 血寿司拼盘
+	Tooltip:
+		'''
+		召唤恐惧鹦鹉螺
+		只能在血月期间使用
+		'''
+}
+
+BloodUrchin: {
+	DisplayName: 血海胆
+	Tooltip:
+		'''
+		召唤血鳗鱼
+		只能在血月期间使用
+		'''
+}
+
+CloudSnack: {
+	DisplayName: 白云棉花糖
+	Tooltip: 大幅提高飞龙的生成率
+}
+
+ClownLicense: {
+	DisplayName: 小丑资格证
+	Tooltip: 大幅提高小丑的生成率
+}
+
+CoreoftheFrostCore: {
+	DisplayName: 极寒核
+	Tooltip: 大幅提高冰雪巨人的生成率
+}
+
+CorruptChest: {
+	DisplayName: 腐化宝箱
+	Tooltip: 召唤一只腐化宝箱怪
+}
+
+CrimsonChest: {
+	DisplayName: 猩红宝箱
+	Tooltip: 召唤一只猩红宝箱怪
+}
+
+DemonicPlushie: {
+	DisplayName: 恶魔玩具
+	Tooltip: 大幅提高红魔鬼的生成率
+}
+
+DilutedRainbowMatter: {
+	DisplayName: 稀释彩虹物质
+	Tooltip: 大幅提高彩虹史莱姆的生成率
+}
+
+Eggplant: {
+	DisplayName: 茄子
+	Tooltip: 大幅提高骷髅博士的生成率
+}
+
+ForbiddenForbiddenFragment: {
+	DisplayName: 讳忌碎片
+	Tooltip: 大幅提高沙尘精的生成率
+}
+
+GnomeHat: {
+	DisplayName: 侏儒帽
+	Tooltip: 大幅提高侏儒的生成率
+}
+
+GoblinScrap: {
+	DisplayName: 哥布林侦察兵曲奇
+	Tooltip: 大幅提高哥布林侦察兵的生成率
+}
+
+GrandCross: {
+	DisplayName: 圣之十字
+	Tooltip: 大幅提高圣骑士的生成率
+}
+
+HallowChest: {
+	DisplayName: 神圣宝箱
+	Tooltip: 召唤一只神圣宝箱怪
+}
+
+HeartChocolate: {
+	DisplayName: 心之巧克力
+	Tooltip: 大幅提高迷失少女的生成率
+}
+
+HemoclawCrab: {
+	DisplayName: 血浆蟹饵
+	Tooltip: 在血月期间作为鱼饵使用时，召唤血红哥布林鲨或血鳗
+}
+
+HolyGrail: {
+	DisplayName: 圣杯
+	Tooltip: 大幅提高蒂姆的生成率
+}
+
+JungleChest: {
+	DisplayName: 丛林宝箱
+	Tooltip: 召唤一只丛林宝箱怪
+}
+
+LeesHeadband: {
+	DisplayName: 李小龙头带
+	Tooltip: 大幅提高骷髅李的生成率
+}
+
+MothLamp: {
+	DisplayName: 引蛾灯
+	Tooltip: 大幅提高蛾的生成率
+}
+
+MothronEgg: {
+	DisplayName: 蛾怪蛋
+	Tooltip: 大幅提高蛾怪的生成率
+}
+
+Pincushion: {
+	DisplayName: 针垫
+	Tooltip: 大幅提高钉头的生成率
+}
+
+PinkSlimeCrown: {
+	DisplayName: 迷之粉色王冠
+	Tooltip: 大幅提高粉史莱姆的生成率
+}
+
+PirateFlag: {
+	DisplayName: 海盗旗
+	Tooltip: 大幅提高海盗船长的生成率
+}
+
+PlunderedBooty: {
+	DisplayName: 掠夺的赃物
+	Tooltip: 召唤荷兰飞盗船
+}
+
+RuneOrb: {
+	DisplayName: 符文宝珠
+	Tooltip: 大幅提高符文巫师的生成率
+}
+
+ShadowflameIdol: {
+	DisplayName: 暗影焰神像
+	Tooltip: 大幅提高哥布林术士的生成率
+}
+
+SlimyLockBox: {
+	DisplayName: 黏黏的锁
+	Tooltip: 大幅提高地牢史莱姆的生成率
+}
+
+SuspiciousLookingChest: {
+	DisplayName: 可疑的箱子
+	Tooltip:
+		'''
+		召唤一只宝箱怪
+		在雪原生物群落中使用时，召唤一只冰雪宝箱怪
+		'''
+	HardmodeLock: 只能在困难模式中使用
+}
+
+SuspiciousLookingLure: {
+	DisplayName: 可疑的鱼饵
+	Tooltip: 在血月期间作为鱼饵使用时，召唤僵尸人鱼或游荡眼球怪鱼
+}
+
+CultistSummon: {
+	DisplayName: 拜月教徒的遗物
+	Tooltip:
+		'''
+		召唤拜月教邪教徒
+		如果你已经击败过拜月教邪教徒，击败后不生成天界柱
+		'''
+}
+
+FleshyDoll: {
+	DisplayName: 向导娃娃火柴套
+	Tooltip:
+		'''
+		召唤血肉之墙
+		只在地狱中生效
+		'''
+}
+
+PlanterasFruit: {
+	DisplayName: 世纪之果
+	Tooltip: 召唤世纪之花
+}
+
+PrismaticPrimrose: {
+	DisplayName: 棱晶玫瑰
+	Tooltip: 召唤光之女皇
+}
+
+SuspiciousSkull: {
+	DisplayName: 可疑头骨
+	Tooltip:
+		'''
+		在不杀死服装商的情况下召唤骷髅王
+		在白天会召唤地牢守卫
+		'''
+}
+
+EnergizerBee: {
+	DisplayName: 蜂王强化剂
+	Tooltip:
+		'''
+		使用10只王冠幼虫后形成
+		“闻起来像蜂蜜一样香甜”
+		'''
+}
+
+EnergizerBetsy: {
+	DisplayName: 翼龙强化剂
+	Tooltip:
+		'''
+		使用10个龙蛋盒后形成
+		“你感觉你已经等了三千年”
+		'''
+}
+
+EnergizerBrain: {
+	DisplayName: 大脑强化剂
+	Tooltip:
+		'''
+		使用10个头脑风暴后形成
+		“你仍然觉得自己很傻”
+		'''
+}
+
+EnergizerCultist: {
+	DisplayName: 教徒强化剂
+	Tooltip:
+		'''
+		使用10个狂热者暴动后形成
+		“你可能疯了”
+		'''
+}
+
+EnergizerDarkMage: {
+	DisplayName: 神秘强化剂
+	Tooltip:
+		'''
+		使用10本绝对禁忌之书后形成
+		“你感觉你已经等了一千年”
+		'''
+}
+
+EnergizerDeer: {
+	DisplayName: 巨鹿强化剂
+	Tooltip:
+		'''
+		使用10个融合巨鹿后形成
+		“它使你饥饿”
+		'''
+}
+
+EnergizerDestroy: {
+	DisplayName: 毁灭强化剂
+	Tooltip:
+		'''
+		使用10个地震触发器后形成
+		“它让你想揍几个小孩一顿”
+		'''
+}
+
+EnergizerDG: {
+	DisplayName: 骸骨强化剂
+	Tooltip:
+		'''
+		使用10条骷髅项链后形成
+		“让你想起一头卑鄙的母牛”
+		'''
+}
+
+EnergizerEmpress: {
+	DisplayName: 仙灵强化剂
+	Tooltip:
+		'''
+		使用10个草蛉罐后形成
+		“观察它的时候佩戴护目镜”
+		'''
+}
+
+EnergizerEye: {
+	DisplayName: 视觉强化剂
+	Tooltip:
+		'''
+		使用10个融合眼球后形成
+		“它似乎在看着你”
+		'''
+}
+
+EnergizerFish: {
+	DisplayName: 猪鲨强化剂
+	Tooltip:
+		'''
+		使用10个松露虫堆后形成
+		“你很满意”
+		'''
+}
+
+EnergizerGolem: {
+	DisplayName: 蜥蜴强化剂
+	Tooltip:
+		'''
+		使用10个符文能量电池后形成
+		“你希望它拼写成‘蜥蜴’”
+		'''
+}
+
+EnergizerMoon: {
+	DisplayName: 月球强化剂
+	Tooltip:
+		'''
+		使用10个符文铭文后形成
+		“你在享受奶酪”
+		'''
+}
+
+EnergizerPlant: {
+	DisplayName: 绿叶强化剂
+	Tooltip:
+		'''
+		使用10个丛林之心后形成
+		“变成一片叶子？听起来很不错”
+		'''
+}
+
+EnergizerPrime: {
+	DisplayName: 统帅强化剂
+	Tooltip:
+		'''
+		使用10个统帅控制芯片后形成
+		“感觉就像一个全新的自己”
+		'''
+}
+
+EnergizerQueenSlime: {
+	DisplayName: 结晶强化剂
+	Tooltip:
+		'''
+		使用10个过载凝胶后形成
+		“摸起来黏糊糊的”
+		'''
+}
+
+EnergizerSkele: {
+	DisplayName: 头骨强化剂
+	Tooltip:
+		'''
+		使用10条骷髅项链后形成
+		“让你想起一头牛”
+		'''
+}
+
+EnergizerSlime: {
+	DisplayName: 粘滑强化剂
+	Tooltip:
+		'''
+		使用10个私人皇家指令后形成
+		“摸起来有点黏”
+		'''
+}
+
+EnergizerTwins: {
+	DisplayName: 双子强化剂
+	Tooltip:
+		'''
+		使用10个全焦距晶状体后形成
+		“希望你能拥有更多”
+		'''
+}
+
+EnergizerWall: {
+	DisplayName: 血肉强化剂
+	Tooltip:
+		'''
+		使用10个人偶包后形成
+		“你感到幽闭恐惧”
+		'''
+}
+
+EnergizerWorm: {
+	DisplayName: 蠕虫强化剂
+	Tooltip:
+		'''
+		使用10个蠕虫串烧后形成
+		“有点软趴趴的”
+		'''
+}
+
+OverloadBee: {
+	DisplayName: 王冠幼虫
+	Tooltip: 召唤一只充满活力的蜂后
+}
+
+OverloadBetsy: {
+	DisplayName: 龙蛋盒
+	Tooltip: 召唤一只充满活力的双足翼龙
+}
+
+OverloadBrain: {
+	DisplayName: 头脑风暴
+	Tooltip: 召唤一只充满活力的克苏鲁之脑
+}
+
+OverloadCultist: {
+	DisplayName: 狂热者暴动
+	Tooltip: 召唤一个充满活力的拜月教邪教徒
+}
+
+OverloadDarkMage: {
+	DisplayName: 绝对禁忌之书
+	Tooltip: 召唤一个充满活力的黑暗魔法师
+}
+
+OverloadDeer: {
+	DisplayName: 融合巨鹿
+	Tooltip: 召唤一只充满活力的独眼巨鹿
+}
+
+OverloadDestroyer: {
+	DisplayName: 机械巨蟒
+	Tooltip: 召唤一个充满活力的毁灭者
+}
+
+OverloadEmpress: {
+	DisplayName: 草蛉罐
+	Tooltip: 召唤一个充满活力的光之女皇
+}
+
+Overloader: {
+	DisplayName: 过载能量
+	Tooltip:
+		'''
+		用于制作充满活力的召唤物
+		使用时，会消耗堆叠中最多10个召唤物
+		消耗得越多，Boss就越强
+		Boss会将你的移动能力限制在对应阶段
+		每消耗一个物品将掉落5个宝藏袋
+		每消耗3个物品将掉落一个奖杯
+		每消耗10个物品将掉落一个强化剂
+		'''
+}
+
+OverloaderRewards:
+	'''
+	使用时，会消耗堆叠中最多10个召唤物
+	消耗得越多，Boss就越强
+	Boss会将你的移动能力限制在对应阶段
+	击败后，Boss会掉落{0}个宝藏袋、{1}个{^1:奖杯;奖杯}和{2}个{^2:强化剂;强化剂}（奖励随堆叠数量增加）
+	'''
+
+OverloadEye: {
+	DisplayName: 融合眼球
+	Tooltip: 召唤一个充满活力的克苏鲁之眼
+}
+
+OverloadFish: {
+	DisplayName: 松露虫堆
+	Tooltip: 召唤一个充满活力的猪龙鱼公爵
+}
+
+OverloadGolem: {
+	DisplayName: 符文能量电池
+	Tooltip: 召唤一个充满活力的石巨人
+}
+
+OverloadMoon: {
+	DisplayName: 符文铭文
+	Tooltip: 召唤一个充满活力的月球领主
+}
+
+OverloadPlant: {
+	DisplayName: 丛林之心
+	Tooltip: 召唤一个充满活力的世纪之花
+}
+
+OverloadPrime: {
+	DisplayName: 统帅控制芯片
+	Tooltip: 召唤一个充满活力的机械骷髅王
+}
+
+OverloadQueenSlime: {
+	DisplayName: 过载凝胶
+	Tooltip: 召唤一个充满活力的史莱姆皇后
+}
+
+OverloadSkele: {
+	DisplayName: 骷髅项链
+	Tooltip:
+		'''
+		在夜晚召唤一个充满活力的骷髅王
+		在白天召唤一个充满活力的地牢守卫
+		只会掉落宝藏袋
+		'''
+}
+
+OverloadSlimeCrown: {
+	DisplayName: 私人皇家指令
+	Tooltip: 召唤一个充满活力的史莱姆王
+}
+
+OverloadTwins: {
+	DisplayName: 全焦距晶状体
+	Tooltip: 召唤一个充满活力的双子魔眼
+}
+
+OverloadWall: {
+	DisplayName: 人偶包
+	Tooltip: 召唤一个充满活力的血肉之墙
+}
+
+OverloadWorm: {
+	DisplayName: 蠕虫串烧
+	Tooltip: 召唤一个充满活力的世界吞噬怪
+}
+
+TruffleWorm2: {
+	DisplayName: 浓缩松露虫精华
+	Tooltip: 不钓鱼就召唤猪龙鱼公爵
+}
+
+LihzahrdPowerCell2: {
+	DisplayName: 蜥蜴电池包
+	Tooltip: 在没有祭坛的情况下召唤石巨人
+}
+
+CrimsonAltar: {
+	DisplayName: 猩红祭坛
+	Tooltip: ""
+}
+
+CrucibleCosmos: {
+	DisplayName: 宇宙坩埚
+	Tooltip:
+		'''
+		包含几乎所有制作环境
+		“它似乎隐藏着巨大的力量”
+		'''
+}
+
+DemonAltar: {
+	DisplayName: 恶魔祭坛
+	Tooltip: ""
+}
+
+MutantToilet: {
+	DisplayName: 突变体马桶
+	Tooltip: 不要这样……
+}
+
+EchPainting: {
+	DisplayName: Ech猫绘画
+	Tooltip: "'Groalt W. Fai'"
+}
+
+ElementalAssembler: {
+	DisplayName: 元素装配台
+	Tooltip:
+		'''
+		可作为多种特殊制作站使用
+		“就好像那颗骷髅在盯着你看。真吓人！”
+		'''
+}
+
+GoldenDippingVat: {
+	DisplayName: 金染缸
+	Tooltip: 用于制作金动物
+}
+
+MultitaskCenter: {
+	DisplayName: 多功能合成桌
+	Tooltip:
+		'''
+		可作为多种基础制作站使用
+		“它嗡嗡作响，充满生机”
+		'''
+}
+
+Omnistation: {
+	DisplayName: 万能增益站
+	Tooltip:
+		'''
+		可无限次重复使用
+		拥有所有原版增益站的效果
+		在附近时大幅提高运气，并提供“糖果冲刺”效果
+		'''
+}
+
+Omnistation2: {
+	DisplayName: 万能增益站
+	Tooltip:
+		'''
+		可无限次重复使用
+		拥有所有原版增益站的效果
+		在附近时大幅提高运气，并提供“糖果冲刺”效果
+		'''
+}
+
+RegalStatue: {
+	DisplayName: 帝王雕像
+	Tooltip: 在附近时城镇NPC会极快地重生
+}
+
+Semistation: {
+	DisplayName: 多功能增益站
+	Tooltip:
+		'''
+		可以被无限次重复使用
+		拥有部分原版增益站的效果
+		'''
+}
+
+SpacePylon: {
+	DisplayName: 太空晶塔
+	Tooltip:
+		'''
+		当突变体、憎恶和戴薇安在附近时，可传送至另一座晶塔
+		每种晶塔只能放置一座
+		'''
+}
+
+UnsafeGraniteWall: {
+	DisplayName: 附魔花岗岩墙
+	Tooltip: 一块会生成敌怪的附魔石板
+}
+
+UnsafeMarbleWall: {
+	DisplayName: 附魔大理石墙
+	Tooltip: 一块会生成敌怪的附魔石板
+}
+
+WoodenToken: {
+	DisplayName: 木牌
+	Tooltip: “真正的木材爱好者的标志”
+}
+
+AbominationnBody: {
+	DisplayName: 憎恶上衣
+	Tooltip: ""
+}
+
+AbominationnMask: {
+	DisplayName: 憎恶礼帽
+	Tooltip: ""
+}
+
+AbominationnPants: {
+	DisplayName: 憎恶靴子
+	Tooltip: ""
+}
+
+AbominationnScythe: {
+	DisplayName: 憎恶之镰
+	Tooltip: ""
+}
+
+Bloodress: {
+	DisplayName: 鲜血礼服
+	Tooltip: ""
+}
+
+MatthewVanity: {
+	DisplayName: 马修
+	Tooltip: “‘可能会咬人’”
+}
+
+LumberHat: {
+	DisplayName: 伐木工帽
+	Tooltip: ""
+}
+
+LumberjackBody: {
+	DisplayName: 伐木工身体
+	Tooltip: ""
+}
+
+LumberjackMask: {
+	DisplayName: 伐木工面具
+	Tooltip: ""
+}
+
+LumberjackPants: {
+	DisplayName: 伐木工裤
+	Tooltip: ""
+}
+
+MutantBody: {
+	DisplayName: 远古突变躯体
+	Tooltip: ""
+}
+
+MutantMask: {
+	DisplayName: 远古突变面具
+	Tooltip: ""
+}
+
+MutantPants: {
+	DisplayName: 远古突变裤
+	Tooltip: ""
+}
+
+LumberJaxe: {
+	DisplayName: 伐木斧
+	Tooltip:
+		'''
+		被击中的敌人死亡时会掉落木头
+		“挥舞斧头的真正英雄的武器”
+		'''
+}
+
+Abominationn: {
+	DisplayName: 憎恶
+	Tooltip: “看来你还是老样子，哪儿危险就往哪儿冲，非得硬闯过去才罢休……”
+}
+
+Angler: {
+	DisplayName: 渔夫
+	Tooltip: “你是个优秀的得力仆从！”
+}
+
+ArmsDealer: {
+	DisplayName: 军火商
+	Tooltip: “哥们，把手从我的枪上拿开！”
+}
+
+Clothier: {
+	DisplayName: 服装商
+	Tooltip: “再次感谢你帮我解了诅咒。”
+}
+
+Cyborg: {
+	DisplayName: 机器侠
+	Tooltip: “射弹击中我的运动执行机构会严重降低我的探险效率。”
+}
+
+Demolitionist: {
+	DisplayName: 爆破专家
+	Tooltip: “今天是个找死的好日子！”
+}
+
+Deviantt: {
+	DisplayName: 戴薇安
+	Tooltip: “你说我道德破产？怎么可能，银行可喜欢我了！”
+}
+
+Dryad: {
+	DisplayName: 树妖
+	Tooltip: “注意安全！泰拉瑞亚需要你！”
+}
+
+DyeTrader: {
+	DisplayName: 染料商
+	Tooltip: “亲爱的，你的穿着太单调了。”
+}
+
+GoblinTinkerer: {
+	DisplayName: 哥布林工匠
+	Tooltip: “想找工具大师？我就是啊！”
+}
+
+Golfer: {
+	DisplayName: 高尔夫球手
+	Tooltip: “早起的鸟儿有虫吃，靠前的球洞有球吃。”
+}
+
+Guide: {
+	DisplayName: 向导
+	Tooltip: “他们说，有个人会告诉你如何在这地方上生存……”
+}
+
+LumberJack: {
+	DisplayName: 伐木工
+	Tooltip: “我早餐吃了碗‘木’片……没就着牛奶”
+}
+
+Mechanic: {
+	DisplayName: 机械师
+	Tooltip: “一定要多买些电线！”
+}
+
+Merchant: {
+	DisplayName: 商人
+	Tooltip: “你是说黄金？我会从你身上弄走。”
+}
+
+Mutant: {
+	DisplayName: 突变体
+	Tooltip: “你这股想变强的劲头……我最欣赏的就是这一点。”
+}
+
+Nurse: {
+	DisplayName: 护士
+	Tooltip: “让我看看哪里受伤了。”
+}
+
+Painter: {
+	DisplayName: 油漆工
+	Tooltip: “我知道青绿色和蓝绿色之间的差别。但我不会告诉你。”
+}
+
+PartyGirl: {
+	DisplayName: 派对女孩
+	Tooltip: “我们得谈谈。这……聚会的事。”
+}
+
+Pirate: {
+	DisplayName: 海盗
+	Tooltip: “别碰我的战利品，淘气鬼！”
+}
+
+SantaClaus: {
+	DisplayName: 圣诞老人
+	Tooltip: “什么？你认为我不是真的？”
+}
+
+SkeletonMerchant: {
+	DisplayName: 骷髅商人
+	Tooltip: “你肯定想不到大家扔了些什么给我……想买点？”
+}
+
+Squirrel: {
+	DisplayName: 松鼠
+	Tooltip: *吱吱*
+}
+
+Steampunker: {
+	DisplayName: 蒸汽朋克人
+	Tooltip: “给我一些装备！”
+}
+
+Stylist: {
+	DisplayName: 发型师
+	Tooltip: “你今天到底有没有梳过头发？”
+}
+
+Tavernkeep: {
+	DisplayName: 酒馆老板
+	Tooltip: “我在这是要干嘛啊……”
+}
+
+TaxCollector: {
+	DisplayName: 税收官
+	Tooltip: “你又来了？你是想要更多钱吧！？”
+}
+
+TravellingMerchant: {
+	DisplayName: 旅商
+	Tooltip: “我卖的商品来自可能根本就不存在的地方！”
+}
+
+Truffle: {
+	DisplayName: 松露人
+	Tooltip: “感觉镇上的每个人都有点古怪。”
+}
+
+WitchDoctor: {
+	DisplayName: 巫医
+	Tooltip: “我是啥医？我是巫医。”
+}
+
+Wizard: {
+	DisplayName: 巫师
+	Tooltip: “想让我从你耳朵后面掏出一个钱币吗？不想？好吧。”
+}
+
+Zoologist: {
+	DisplayName: 动物学家
+	Tooltip: “我非常喜欢动物！”
+}
+
+Princess: {
+	DisplayName: 公主
+	Tooltip: “粉红色是任何人都梦寐以求的最佳颜色！”
+}
+
+TownDog: {
+	DisplayName: 城镇狗狗
+	Tooltip: “汪汪！”
+}
+
+TownCat: {
+	DisplayName: 城镇猫咪
+	Tooltip: “喵！”
+}
+
+TownBunny: {
+	DisplayName: 城镇兔兔
+	Tooltip: “*小兔子声音*”
+}
+
+SemiBridgifier: {
+	DisplayName: 多功能平台转化器
+	Tooltip:
+		'''
+		可以被无限次重复使用
+		把你所站的平台升级为带有多功能增益站的平台
+		不会建造平台
+		'''
+}
+
+PurityTotem: {
+	DisplayName: 纯净图腾
+	Tooltip:
+		'''
+		可以被无限次重复使用
+		允许城镇NPC居住在邪恶生物群落中
+		防止邪恶物块形成邪恶生物群落
+		防止墓碑形成墓地生物群落
+		'''
+}
+
+InstaPond: {
+	DisplayName: 速建水池
+	Tooltip:
+		'''
+		投下一枚炸弹，在其下方生成一片25x15的水域
+		使用你最好的镐的挖掘力
+		使用后果自负
+		'''
+}
+
+KohaCrystal: {
+	DisplayName: 祛魔水晶
+	Tooltip:
+		'''
+		[c/ff0000:调试物品]
+		使你拥有的魔力水晶数量减少1
+		'''
+}
+
+MiniDirtInstaBridge: {
+	DisplayName: 迷你泥土平台
+	Tooltip:
+		'''
+		在光标处建造一条小型泥土平台
+		不会破坏任何方块
+		'''
+}
+
+WiresPainting: {
+	DisplayName: Wires绘画
+	Tooltip: 向内看
+}
+
+CrabSizedGlasses: {
+	DisplayName: 螃蟹尺寸的眼镜
+	Tooltip: 召唤一只时髦螃蟹
+}
+
+NerdySlime: {
+	DisplayName: 书呆子史莱姆
+	Tooltip: "'泡沫泡泡？嗯！'"
+}
+
+CoolSlime: {
+	DisplayName: 酷酷史莱姆
+	Tooltip: "'哟，嗤喽嗤喽！'"
+}
+
+ElderSlime: {
+	DisplayName: 长者史莱姆
+	Tooltip: "'噗……嗯哼！'"
+}
+
+ClumsySlime: {
+	DisplayName: 笨拙史莱姆
+	Tooltip: "'*尴尬的沉默*'"
+}
+
+DivaSlime: {
+	DisplayName: 天后史莱姆
+	Tooltip: "'嘘嘘，吁！'"
+}
+
+SurlySlime: {
+	DisplayName: 暴躁史莱姆
+	Tooltip: "'嘘！啊忒！叽阿……'"
+}
+
+MysticSlime: {
+	DisplayName: 神秘史莱姆
+	Tooltip: "'扑哧扑哧！'"
+}
+
+SquireSlime: {
+	DisplayName: 侍卫史莱姆
+	Tooltip: "'咯吱咯吱！'"
+}
+
+EnrageWarning.QueenBee: 在地表会狂暴
+
+WormSnack: {
+	DisplayName: 蠕虫小吃
+	Tooltip:
+		'''
+		大幅提高巨型蠕虫的生成率
+		困难模式下大幅提高挖掘怪的生成率
+		'''
+}
+
+EnchantedTree: {
+	DisplayName: 魔石合成树
+	Tooltip:
+		'''
+		可复制某些复杂的物品和组件
+		可复制的物品会带有 [s:Fargowiltas/DuplicatableAtTree] [c/AAAAAA:{$Mods.Fargowiltas.ExpandedTooltips.EnchantedTreeDupable}] 标记
+		手持可复制物品时使用<right>
+		复制会根据物品复杂度消耗钱币
+		'''
+}
+
+AutoSummoner: {
+	DisplayName: 施法魔杖
+	Tooltip:
+		'''
+		自动为你召唤仆从
+		放在物品栏或时装配饰栏时即可被动生效
+		使用快捷栏中最靠左的召唤武器
+		魔力照常消耗
+		'''
+}
+
+ChestWizard: {
+	DisplayName: 箱子巫师
+	Tooltip: 搜索附近箱子中的特定物品并将其取出给你
+	Ruminate: "[c/FF3399:按住左Shift查看更多细节]"
+	Rumination:
+		'''
+		右键点击放置的箱子巫师以使用
+		使用搜索栏查找物品
+		选中物品即可取出
+		右键点击搜索栏可重置文本
+		将物品放入槽位即可存入附近箱子
+		物品可像在箱子中一样快速移入
+		'''
+}
+
+LuminiteOmniforge: {
+	DisplayName: 夜明万能熔炉
+	Tooltip:
+		'''
+		可作为多种高级制作站使用
+		“它注定能孕育无[i:3460]限的可能”
+		'''
+	SoulsTooltip: 用于制作力量与灵魂
+}
+
+BlackHolePotion: {
+	DisplayName: 黑洞药水
+	Tooltip: 大范围吸收你周围掉落的物品
+}
+
+BridgeAtomizer: {
+	DisplayName: 桥梁分解器
+	Tooltip: 摧毁水平方向相连的所有平台
+}
+
+PotionCooler: {
+	DisplayName: 药水冷藏箱
+	Tooltip:
+		'''
+		放在物品栏中即可生效
+		按<right>打开
+		手持药水时在物品栏中按<right>，可直接将其存入冷藏箱
+		存放药水并为你提供其增益效果
+		存放其中的药水由所有玩家共享
+		开关状态不在玩家之间共享
+		“开一瓶冰镇的来喝！”
+		'''
+}
+
+GizmoParts: {
+	DisplayName: 小装置零件
+	Tooltip: 用于制作便捷的小装置和增益站
+}
+
+PotionCoolerInactive: {
+	DisplayName: 药水冷藏箱（未激活）
+	Tooltip:
+		'''
+		放在物品栏中即可生效
+		效果当前未激活，按<right>重新激活
+		存放药水并为你提供其增益效果
+		“开一瓶冰镇的来喝！”
+		'''
+}
+
+LucyTheAxe.Eaten: 等等，不要。等等……不要！！！
+
+GalacticReformer: {
+	DisplayName: 银河重构器
+	Tooltip:
+		'''
+		摧毁一片巨大区域内的物块
+		有12秒引信时间，可用<right>解除
+		使用后果自负。
+		'''
+}
+
+UniversalCollapse: {
+	DisplayName: 宇宙坍缩
+	Tooltip:
+		'''
+		毁灭宇宙
+		有15秒引信时间，可用<right>解除
+		使用后果自负。
+		'''
+}
+
+HerbFertilizer: {
+	DisplayName: 草药肥料
+	Tooltip: 使草药瞬间生长
+}
+
+ShowtimeBow: {
+	DisplayName: 好戏之弓
+	Tooltip: ""
+}
+
+MiniObsidianInstaBridge: {
+	DisplayName: 迷你黑曜石速建平台
+	Tooltip:
+		'''
+		在光标位置生成一座黑曜石平台桥
+		不会破坏任何物块，碰到实心物块时停止
+		'''
+}
+
+ObsidianWreckingBall: {
+	DisplayName: 黑曜石破坏球
+	Tooltip:
+		'''
+		可无限次重复使用
+		将你下方的地狱房屋夷为平地
+		'''
+}
+
+WarHorn: {
+	DisplayName: 战争号角
+	Tooltip:
+		'''
+		左键单击切换大幅提高生成率
+		右键单击切换大幅降低生成率
+		无法与以下物品叠加：[i:BattlePotion][i:CalmingPotion][i:WaterCandle][i:PeaceCandle][i:Fargowiltas/BattleCry]
+		也可以在物品栏中右键单击该物品来切换模式
+		'''
+	War: 战争
+	Peace: 和平
+	Activated: 生效
+	Deactivated: 停止生效
+	// {War / Peace} Cry {activated / deactivated} for {playerName}{punctuation}
+	CryText2: "{0}号角已对{2}{1}{3}"
+}
+
+CopperCoinBag: {
+	DisplayName: 无尽铜币保险箱
+	Tooltip: ""
+}
+
+SilverCoinBag: {
+	DisplayName: 无尽银币保险箱
+	Tooltip: ""
+}
+
+GoldCoinBag: {
+	DisplayName: 无尽金币保险箱
+	Tooltip: ""
+}
+
+PlatinumCoinBag: {
+	DisplayName: 无尽铂金币保险箱
+	Tooltip: ""
+}
+
+ShimmerDowser: {
+	DisplayName: 以太探测杖
+	Tooltip: 手持时，距离[s:Fargowiltas/Shimmer]以太湖越近，振动越剧烈、光芒越明亮
+	NoShimmer: "[c/AAAAAA:[这根探测杖似乎感受不到] [s:Fargowiltas/Shimmer] [c/AAAAAA:这个世界的以太……][c/AAAAAA:]]"
+}

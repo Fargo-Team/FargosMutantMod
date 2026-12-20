@@ -1,0 +1,421 @@
+FargoServerConfig: {
+	DisplayName: Configuração do Servidor
+
+	Headers: {
+		// Gameplay: Gameplay Changes
+		// Content: New Content
+		// WorldStates: World States
+		StatMultipliers: Multiplicadores de estatísticas
+		Misc: Diversos
+	}
+
+	UnlimitedAmmo: {
+		Label: "[i:771] Munição infinita quando com 3996+ no Modo Díficil"
+		Tooltip: ""
+	}
+
+	UnlimitedConsumableWeapons: {
+		Label: "[i:42] Armas consumíveis infinitas quando com 3996+ no Modo Díficil"
+		Tooltip: ""
+	}
+
+	PotionCooler: {
+		// Label: "[i:Fargowiltas/PotionCooler] Potion Cooler"
+		// Tooltip: Enables the Potion Cooler that stores potions to provide infinite buffs to all players.
+	}
+
+	UnlimitedPotionBuffs: {
+		Label: "[i:292] Buffs e Isca ilimitados quando carregados em certa quantidade"
+		Tooltip: 30+ para poções e isca
+	}
+
+	UnlimitedPotionBuffsAmount: {
+		// Label: "[i:292] Unlimited Potion Stack"
+		// Tooltip: Stack size of potions that must be carried or stored in the Potion Cooler to grant infinite buffs.
+	}
+
+	EasySummons: {
+		// Label: "[i:Fargowiltas/SuspiciousSkull] Improved Boss Summons"
+		// Tooltip: Boss and event summon items ignore requirements and set the time to meet their requirements.
+	}
+
+	BossZen: {
+		Label: "[i:3117] Inimigos não são criados enquanto um chefe está vivo"
+		Tooltip: ""
+	}
+
+	AnglerQuestInstantReset: {
+		Label: "[i:2374] Missões do Pescador resetam intantaneamente"
+		Tooltip: ""
+	}
+
+	ExtraLures: {
+		Label: "[i:2373] Iscas Extras em varas de pesca"
+		Tooltip: ""
+	}
+
+	FasterLavaFishing: {
+		Label: "[i:4881] Pescaria mais rápida na Lava"
+		Tooltip: ""
+	}
+
+	Fountains: {
+		Label: "[i:909] Fonte causam biomas"
+		Tooltip: ""
+	}
+
+	PermanentStationsNearby: {
+		Label: "[i:3198] Buffs de estação automático quando próximas"
+		Tooltip: ""
+	}
+
+	TorchGodEX: {
+		Label: "[i:5043] O favor do deus da tocha automaticamente troca as tochas posicionadas"
+		Tooltip: Obedece a sorte de tocha, que pode ser differente do favor deus da tocha
+	}
+
+	BannerRecipes: {
+		Label: "[i:1683] Receitas com bandeira"
+		Tooltip: ""
+	}
+
+	ContainerRecipes: {
+		// Label: "[i:WoodenCrate] Container Recipes"
+		// Tooltip: Adds recipes to convert Crates, Treasure Bags, Herb Bags, and other containers to various items that can drop from them.
+	}
+
+	MiscRecipes: {
+		// Label: "[i:Wood] Miscellaneous Recipes"
+		// Tooltip: Adds various miscellaneous recipes.
+	}
+
+	NPCSales: {
+		Label: "[i:267] Vendas extras de NPCs de cidade"
+		Tooltip: ""
+	}
+
+	CatchNPCs: {
+		Label: "[i:267] Capturar NPCs de cidade"
+		Tooltip: ""
+	}
+
+	Mutant: {
+		Label: "[i:Fargowiltas/MutantMask] [c/ffffff:{$Mods.Fargowiltas.NPCs.Mutant.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+		Tooltip: ""
+	}
+
+	Abom: {
+		Label: "[i:Fargowiltas/AbominationnMask] [c/ffffff:{$Mods.Fargowiltas.NPCs.Abominationn.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+		Tooltip: ""
+	}
+
+	Devi: {
+		Label: "[i:Fargowiltas/DevianttMask] [c/ffffff:{$Mods.Fargowiltas.NPCs.Deviantt.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+		Tooltip: ""
+	}
+
+	Lumber: {
+		Label: "[i:Fargowiltas/LumberjackMask] [c/ffffff:{$Mods.Fargowiltas.NPCs.LumberJack.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+		Tooltip: ""
+	}
+
+	Squirrel: {
+		Label: "[i:239] [c/ffffff:{$Mods.Fargowiltas.NPCs.Squirrel.DisplayName} {$Mods.Fargowiltas.Configs.Common.CanSpawn}]"
+		Tooltip: ""
+	}
+
+	Halloween: {
+		Label: "[i:1774] Tempo de Halloween"
+		Tooltip: ""
+	}
+
+	Christmas: {
+		Label: "[i:1869] Tempo Natalino"
+		Tooltip: ""
+	}
+
+	EnemyHealth: {
+		Label: "[i:29] Vida do Inimigo"
+		Tooltip: Multiplica a vida de todos os inimigos.
+	}
+
+	BossHealth: {
+		Label: "[i:29] Vida do Chefe"
+		Tooltip: Multiplica a vida de todos os chefes. Maior multiplicador entre esse e o multiplicador de inimigo é aplicado.
+	}
+
+	EnemyDamage: {
+		Label: "[i:3507] Dano do Inimigo"
+		Tooltip: Multiplica o dano de todos os inimigos e projéteis.
+	}
+
+	BossDamage: {
+		Label: "[i:3507] Dano do Chefe"
+		Tooltip: Multiplica o dano de todos os chefes. Maior multiplicador entre esse e o multiplicador de inimigo é aplicado.
+	}
+
+	BossApplyToAllWhenAlive: {
+		Label: Multiplicadores de Chefe se aplicam universalmente
+		Tooltip: Vida do Chefe e Dano do Chefe são aplicados para todos os inimigos enquanto um chefe está vivo, ao invés de afetar apenas os chefes.
+	}
+
+	PiggyBankAcc: {
+		Label: "[i:87] Efeitos informacionais e de construção funcionam no Porquinho"
+		Tooltip: ""
+	}
+
+	ModdedPiggyBankAcc: {
+		Label: "[i:87] Efeitos de itens de Mods funcionam no Porquinho"
+		Tooltip: ""
+	}
+
+	StalkerMoneyTrough: {
+		Label: "[i:3213] Porquinho stalker"
+		Tooltip: ""
+	}
+
+	RottenEggs: {
+		Label: "[i:1809] Ovos podres poderosos"
+		Tooltip: ""
+	}
+
+	SaferBoundNPCs: {
+		Label: "[i:1274] NPCs de cidade resgatáveis não recebem danos"
+		Tooltip: ""
+	}
+
+	ExtractSpeed: {
+		Label: "[i:997] Velocidade aumentada do Extrator"
+		Tooltip: ""
+	}
+
+	PylonsIgnoreEvents: {
+		Label: "[i:4876] Pilares ignoram eventos"
+		Tooltip: ""
+	}
+
+	SafeTerraformers: {
+		Label: "[i:Fargowiltas/InstaBridge] Terraformadores Seguros"
+		Tooltip:
+			'''
+			Terraformadores como a Instaponte ou o Destruidor de Cidade evitam destruir áreas consideradas importantes.
+			Essa opção é segura até demais e pode evitar coisas normais, como casas abandonadas.
+			'''
+	}
+
+	DisableTombstones: {
+		Label: "[i:Fargowiltas/GraveBuster] Lápides desativadas"
+		Tooltip: Faz lápides não aparecerem quando um jogador morre.
+	}
+
+	ExtraBuffSlots: {
+		// Label: "[i:IronskinPotion] Extra Buff Slots"
+		// Tooltip: Grants 22 additional buff slots for all players.
+	}
+
+	AnglerQuestPity: {
+		// Label: "[i:AnglerTackleBag] Angler Quest Pity"
+		// Tooltip: Makes the Angler give his important items at certain quests if he hasn't rewarded them yet.
+	}
+
+	InstantItems: {
+		// Label: "[i:Dynamite] Instant Items"
+		// Tooltip: Enables/disables Instant items, such as the Instahouse, Instabridge, and Instavator.
+	}
+
+	FasterBedSpeed: {
+		// Label: "[i:Bed] Faster Bed Speed"
+		// Tooltip: Changes how much sleeping in bed speeds up the game.
+	}
+}
+
+FargoClientConfig: {
+	DisplayName: Configuração de Cliente
+
+	AutoReforge: {
+		// Label: "[s:Fargowiltas/Reforge] Automatic Reforge"
+		// Tooltip: Modifies the Goblin Tinkerer's reforge menu to include the ability to automatically reforge until a desired prefix is rolled.
+	}
+
+	ExpandedTooltips: {
+		Label: "[i:171] Descrições de itens indicam mudanças do Fargo Mutant"
+		Tooltip: ""
+	}
+
+	ExactTooltips: {
+		Label: "[i:171] Descrições de itens mostram a velocidade e recuo exatos dos itens"
+		Tooltip: Velocidade do item está lista no tempo de uso, então números maiores = mais devagar.
+	}
+
+	DoubleTapDashDisabled: {
+		Label: "[i:3097] Desabilita toque duplo para corridas"
+		Tooltip: Impede que corridas sejam feitas com o toque duplo normal. O botão de corrida está disponível independente dessa configuração.
+	}
+
+	DoubleTapSetBonusDisabled: {
+		Label: "[i:3776] Desabilita toque duplo para Bonûs Definido"
+		Tooltip: Impede que bônus definidos sejam ativados com o toque duplo normal. O botão de bônus definido está disponível independente dessa configuração.
+	}
+
+	DebuffOpacity: {
+		Label: "[i:1612] Opacidade máxima da exibição de efeitos negativos"
+		Tooltip: ""
+	}
+
+	DebuffFaderRatio: {
+		Label: "[i:1612] Força do desaparecimento da duração de efeitos negativos"
+		Tooltip: ""
+	}
+
+	HideTogglerWhenInventoryIsClosed: {
+		// Label: "[s:Fargowiltas/SoulToggler] Only Show Toggler Menu When Inventory is Open"
+		// Tooltip: Automatically hides the toggle menu when the inventory is closed.
+	}
+
+	ToggleSearchReset: {
+		// Label: "[s:Fargowiltas/SoulToggler] Toggle Menu Resets Search Bar When Closed"
+		// Tooltip: Toggle whether the toggle menu's search bar persists or is reset when closed.
+	}
+
+	TransparentFriendlyProjectiles: {
+		Label: "[i:1309] Projéteis amigáveis transparentes"
+		Tooltip: Use com a qualidade do jogo no médio ou baixo para resultados melhores
+	}
+
+	MultiplayerDeathSpectate: {
+		Label: Espectar ao morrer no multiplayer
+		Tooltip: ""
+	}
+
+	DisableAllScopeView: {
+		// Label: "[i:RifleScope][i:SniperRifle] Toggle All Scoped Binocular Views"
+		// Tooltip: Allows toggling Scoped Binocular Views.
+	}
+
+	Headers: {
+		// UserInterface: User Interface
+		// Misc: Miscellaneous
+	}
+
+	AnimatedRecipeGroups: {
+		// Label: "[i:9] Animated Recipe Groups"
+		// Tooltip: Whether recipe group sprites should flip through the viable items in the recipe group when displayed.
+	}
+
+	HideUnlimitedBuffs: {
+		Label: "[i:292] Esconder buffs permanentes"
+		Tooltip: ""
+	}
+
+	NoTransparentPets: {
+		// Label: "[i:2019] No Transparent Pets"
+		// Tooltip: If true, pets become exempt from friendly projectile transparency.
+	}
+
+	DebuffDisplayMode: {
+		// Label: "[i:1612] Debuff Display Mode"
+		// Tooltip: ""
+	}
+
+	DebuffDisplayPosition: {
+		// Label: "[i:1612] Debuff Display Position"
+		// Tooltip: ""
+	}
+}
+
+SeasonSelections: {
+	Tooltip: ""
+
+	Normal: {
+		Label: Normal
+		// Tooltip: ""
+	}
+
+	AlwaysOn: {
+		Label: Sempre ligado
+		// Tooltip: ""
+	}
+
+	AlwaysOff: {
+		Label: Sempre desligado
+		// Tooltip: ""
+	}
+}
+
+Common.CanSpawn: Pode aparecer
+
+ScopedBinocularViews: {
+	// Tooltip: Scoped Binocular Views
+
+	AllDisabled: {
+		// Label: All Disabled
+		// Tooltip: Disables the Rifle Scope and Sniper Rifle binocular views
+	}
+
+	RifleScopeAccessoryDisabled: {
+		// Label: Rifle Scope
+		// Tooltip: Disables the Rifle Scope binocular view
+	}
+
+	SniperRifleScopeDisabled: {
+		// Label: Sniper Rifle
+		// Tooltip: Disables the Sniper Rifle binocular view
+	}
+
+	AllEnabled: {
+		// Label: All Enabled
+		// Tooltip: Does not change scoped binocular view behaviour
+	}
+}
+
+UnlimitedBuffSelections: {
+	// Tooltip: ""
+
+	On: {
+		// Label: Always
+		// Tooltip: ""
+	}
+
+	BossOnly: {
+		// Label: During bossfights
+		// Tooltip: Only enabled while any boss is alive
+	}
+
+	Off: {
+		// Label: Off
+		// Tooltip: ""
+	}
+}
+
+DebuffDisplayMode: {
+	// Tooltip: Whether Debuffs should be displayed near the player
+
+	Disabled: {
+		// Label: Disabled
+		// Tooltip: Debuffs will not be displayed near the player
+	}
+
+	Icon: {
+		// Label: Icon Only
+		// Tooltip: Debuffs will be displayed near the player
+	}
+
+	IconTimer: {
+		// Label: Icon and Timer
+		// Tooltip: Debuffs will be displayed near the player and feature a timer
+	}
+}
+
+DebuffDisplayPosition: {
+	// Tooltip: Dictates where the Debuff Display is positioned
+
+	Top: {
+		// Label: Top
+		// Tooltip: Debuffs are displayed above the player
+	}
+
+	Bottom: {
+		// Label: Bottom
+		// Tooltip: Debuffs are displayed below the player
+	}
+}

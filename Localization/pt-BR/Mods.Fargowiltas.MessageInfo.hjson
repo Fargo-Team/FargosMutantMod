@@ -1,0 +1,50 @@
+Common: {
+	Exclamation: !
+	Period: .
+}
+
+// SpacePylonNotNearSiblings: That pylon needs the mutated siblings to function.
+// NearbySpacePylonNotNearSiblings: The nearby pylon needs the mutated siblings to function.
+NewItemUnlocked: Um novo item foi desbloqueado na loja da {0}!
+HaveAwoken: "{0} Acordou"
+// Cancel Event
+CancelEvent: Os invasores foram embora!
+CancelPumpkinMoon: A Lua de Abóbora se pôs...
+CancelFrostMoon: A Lua de Gelo se pôs...
+CancelEclipse: Um Eclipse Solar não está acontecendo!
+CancelBloodMoon: A Lua de Sangue está descendo...
+CancelWindyDay: O vento acabou!
+CancelOOA: o Exército do ancião está indo embora!
+CancelSandstorm: A tempesta de areia terminou!
+CancelLunarEvent: As criaturas celestiais foram embora!
+CancelRain: A chuva terminou!
+// Summons
+StartWindyDay: O vento começa a uivar.
+StartSandStorm: A tempestade de areia começou.
+StartLanternNight: Taxa de noites de lanterna aumentada!
+StopLanternNight: Taxa de noites de lanterna retornadas ao normal.
+StartLunarEvent: Os pilares celestiais acordou!
+StartRain: Nuvens cobrem o céu.
+// Swarm Summons
+OverloadBee: Um zumbido perfurante te faz tremer!
+OverloadBetsy: O real exército do ancião está atacando!
+OverloadBrain: O cérebro galático descende!
+OverloadCultist: Cultos ensurdecedores te atacam!
+OverloadDarkMage: Você sente que enfureceu um bibliotecário!
+OverloadDeer: A constante toma tudo!
+OverloadDestroyer: O chão se mexe com precisão formulada!
+OverloadEmpress: Uma Chuva de Tiros está vindo!
+OverloadEye: Vários olhos observadores se juntam em um!
+OverloadFish: O Oceano convulsa em terror!
+OverloadGolem: Você sente que vai passar por uns mals tempos.
+OverloadMoon: O vendo sussura sobre a chegada da Morte!
+OverloadPlant: A selva pulsa como uma!
+OverloadPrime: Um gelo doentio toma o mundo!
+OverloadQueenSlime: Bem vindo a chuva de geleias mais que verdadeira!
+OverloadSkele: Uma grande aglomeração de ossos sobe do calabouço!
+OverloadSlimeCrown: Bem vindo a chuva de geleias verdadeira!
+OverloadTwins: Os olhos estão cheios de determinação!
+OverloadWall: Uma fortaleza de carne sobe das profundezas!
+OverloadWorm: O planeta treme até o núcleo!
+// Swarm Misc
+SwarmDefeated: O chefe energizado foi derrotado!

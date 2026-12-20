@@ -1,0 +1,54 @@
+MultitaskCenterAchievement: {
+	FriendlyName: 第三只手
+	Description: 将基础制作站组合成一张紧凑的合成桌，激发你的制作灵感！
+}
+
+CrucibleofTheCosmosAchievement: {
+	FriendlyName: 工艺大师
+	Description: 将所有可能的制作站汇聚到一个便捷的工作空间中，让你的锻造技艺臻于完美！
+}
+
+ElementalAssemblerAchievement: {
+	FriendlyName: 元素化身
+	Description: 将特殊的制作站组合成一件便捷的工具，磨炼你的工匠技艺！
+}
+
+LumberjaxeAchievement: {
+	FriendlyName: 羡慕吧，就是这么酷
+	Description: 穿上一整套伐木工的服装，挥舞伐木斧。
+}
+
+NPCSacrificeAchievement: {
+	FriendlyName: 秘术献祭
+	Description: 将树妖献祭给松鼠。
+}
+
+OmnistationAchievement: {
+	FriendlyName: 光之灯塔
+	Description: 将多功能增益站升级为万能增益站，登上战斗场地辅助的巅峰。
+}
+
+SemistationAchievement: {
+	FriendlyName: 今天是个好日子
+	Description: 获得多功能增益站。
+}
+
+T1TreeTreasureAchievement: {
+	FriendlyName: 看看我发现了什么！
+	Description: 从伐木工那里获得一件树木宝藏。
+}
+
+T2TreeTreasureAchievement: {
+	FriendlyName: 环球木材先生
+	Description: 从每个生物群落的伐木工那里各获得一件树木宝藏。
+}
+
+WiresAchievement: {
+	FriendlyName: 看看里面
+	Description: 电线。
+}
+
+LuminiteOmniforgeAchievement: {
+	FriendlyName: 星火淬炼
+	Description: 将高级制作站组合成一座实用的熔炉，让你的锻造天赋发挥得淋漓尽致！
+}

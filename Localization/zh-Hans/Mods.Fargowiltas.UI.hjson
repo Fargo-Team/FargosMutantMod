@@ -1,0 +1,184 @@
+Close: 关闭
+Clear: 清除搜索
+CombinedUIButton: 打开实用工具
+PotionToggler: 药水效果菜单
+On: 开
+Off: 关
+
+StatSheet: {
+	// misc
+	CombinedUI: 属性统计表
+	InternalName: 属性统计表
+	PermaUpgrade: 永久升级
+	// combat
+	Combat: 战斗
+	ArmorPenetration: 护甲穿透：{0}
+	Life: 生命值上限：{0}
+	LifeRegen: 生命再生：{0}/秒
+	Defense: 防御力：{0}
+	KnockbackImmunity: 击退免疫：{0}
+	Aggro: 仇恨：{0}
+	DamageReduction: 伤害减免：{0}%
+	// movement
+	Movement: 移动
+	MovementSpeed: 移动速度：{0}%
+	MaxSpeed: 最大速度：{0} mph
+	Acceleration: 加速度：{0}%
+	Deceleration: 减速度：{0}%
+	WingTime: 飞行时间：{0}
+	WingTimeMoreThan60Sec: 无限
+	WingTimeActual: "{0}秒"
+	WingMaxSpeed: 最大飞行速度：{0} mph
+	WingAscentModifier: 翅膀上升修正：{0}
+	// utility
+	Utility: 辅助
+	Luck: 运气：{0}
+	BattleCry: 号角效果：{0}
+	FishingQuests: 已完成渔夫任务：{0}
+	MiningSpeed: 挖掘速度：{0}%
+	ExtraPlacementRange: 额外放置范围：{0}
+	PlacementSpeed: 放置速度：{0}%
+	SpawnRate: 生成率：{0}%
+	MaxSpawns: 最大生成数量：{0}
+	// melee
+	Melee: 近战
+	MeleeDamage: 近战伤害：{0}%
+	MeleeCritical: 近战暴击率：{0}%
+	MeleeSpeed: 近战攻速：{0}%
+	MeleeSize: 近战武器大小：{0}%
+	// ranged
+	Ranged: 远程
+	RangedDamage: 远程伤害：{0}%
+	RangedCritical: 远程暴击率：{0}%
+	// magic
+	Magic: 魔法
+	MagicDamage: 魔法伤害：{0}%
+	MagicCritical: 魔法暴击率：{0}%
+	Mana: 魔力值上限：{0}
+	ManaRegen: 魔力再生：{0}/秒
+	ManaCostReduction: 魔力消耗降低：{0}%
+	//summon
+	Summon: 召唤
+	SummonDamage: 召唤伤害：{0}%
+	StatFraction: "{0}/{1}"
+	Minions: 仆从：{0}
+	Sentries: 哨兵：{0}
+	WhipSpeed: 鞭子速度：{0}%
+	WhipLength: 鞭子长度：{0}%
+	// pin
+	PinTooltip: 按住Alt单击以固定到信息显示
+	UnpinTooltip: 按住Alt单击以取消固定
+}
+
+LumberJack: {
+	Biomes: {
+		Purity: {
+			Name: 森林
+			Description: 没什么比在森林里砍砍树、种种东西更舒服的了！你知道这儿的树掉落的材料种类最全吗？刮风的时候瓢虫老爱挡路，所以你要是需要，我那时候身边可多得很。
+		}
+
+		Desert: {
+			Name: 沙漠
+			Description: 你说仙人掌不算树？拜托，有些顶上还开着小花呢……看来“美树”只在看的人眼里，哈哈！
+		}
+
+		Corrupt: {
+			Name: 腐化之地
+			Description: 我老讨厌在腐化之地找到一棵特别好的树，结果砍倒一看，里面早被那些恶心的微生物和病害掏空了。真浪费上好的乌木……不过要是能找到一棵完好无损的砍下去，那感觉就更棒了！
+		}
+
+		Crimson: {
+			Name: 猩红之地
+			Description: 有一次我正在弄些暗影木，一个戴着南瓜的家伙凑过来，开始念叨什么“但丁的地狱”。树又红又带血不代表里面就有人啊！至少我是这么跟他说的。
+		}
+
+		Hallow: {
+			Name: 神圣之地
+			Description: 通常树桩剖面里会有一圈圈年轮，可以拿来数这棵树有多老，可珍珠木里面不是圆圈，而是星星！好玩吧？晚上尽量别去伤害外面的小生灵，听见没？有人可护着它们了……
+		}
+
+		Snow: {
+			Name: 雪原
+			Description: 北极木是我最喜欢收集的木材之一！暴风雪确实让砍树更费劲，但世界会反击的时候，收获感就是更足！
+		}
+
+		Jungle: {
+			Name: 丛林
+			Description: “蜂”要小心，在那片丛林里，听说砍错一棵红木树，它的“房客”会出来跟你说“嗨蜂”，哈哈！晚上也别以为就能高枕“蝠”忧，小心被蝙蝠“袭”击到眼睛！怎么，我的笑话没这么“黄蜂”吧？
+		}
+
+		Mushroom: {
+			Name: 蘑菇
+			Description: 你知道吗，孩子，真菌在生物学上其实比植物更接近你们人类。不过我的斧子可不挑食，嚯嚯！你应该在地表种一个试试，说不定会有什么人冒出来！
+		}
+
+		Beach: {
+			Name: 海洋
+			Description: 有一次我在海洋那边采棕榈木，一颗掉队的椰子从树上落下来，正好砸在我脑门上！好家伙，接下来整整一周我都眼冒金星！小心那些螃蟹，它们的钳子看着小，夹起来却像地狱石一样疼！
+		}
+
+		Caverns: {
+			Name: 洞穴
+			Description: 洞穴？你想让我干嘛，拿斧子去砍石头？那你可走运了，伙计！宝石对我没什么用，连做把新斧子都不行！不过我倒是好奇，那些小生物怎么会长成水晶的……希望没人去偷猎它们那闪亮的外皮。
+		}
+
+		Underworld: {
+			Name: 地狱
+			Description: 你想让我一路下到那儿去？放心，恶魔们不会再犯打断我工作的错误了。
+		}
+	}
+
+	Cost: 价格：
+	Empty: 这里没什么可找的！
+	Biome: 生物群落
+	WoodTitle: 木材：
+	FruitTitle: 可获得的水果
+	CritterTitle: 可获得的小动物
+	Purchase: 购买
+	ItemHoverTitle: 可能掉落：
+	ItemHoverRoll: 战利品表将抽取{0}次
+	MissingPylon: 你必须建造更多晶塔！
+	Buy: 购买树木宝藏
+}
+
+SearchText: 搜索……
+// Battle & Calming are in Items.BattleCry
+BattleCryNone: 关闭
+SavedToSlot: 已保存切换设置到自定义方案{0}！
+NoTogglesFound: 在自定义方案{0}中未找到任何切换设置。
+TurnAllTogglesOff: 关闭所有切换项
+TurnAllTogglesOn: 开启所有切换项
+SomeEffectsPreset: 部分效果预设
+MinimalEffectsPreset: 最少效果预设
+CustomPreset: 自定义预设{0}（右键单击保存）
+DisplayAll: 显示全部
+DisplayEquipped: 显示已激活
+NoToggles: 未装备任何可切换的效果！
+// Reforge UI
+InsertText: 将物品放在此处进行重铸
+ReforgeCost: 重铸费用
+AutoStatus: 自动：
+ClearPrefixes: 单击停用
+PlacementRange: 放置范围：
+ChizardItemInsert: 将物品存入附近箱子
+
+PotionCooler: {
+	EmptyInfo: 放入一瓶药水！
+	Maxed: 这种药水的效果已达上限！
+	Enabled: "[c/9999FF:{0}] 效果当前为[c/77FF77:已启用]。"
+	Disabled: "[c/9999FF:{0}] 效果当前为[c/FF7777:已禁用]。"
+	Progress: 进度（{0}%）
+	MaxEffect: 堆叠达到上限时，提供[c/9999FF:{0}]效果。
+	FlaskWarn: "[c/FFFF99:警告：]同时只能激活一种药剂瓶！（当前激活：{0}）"
+	Store: 存放
+	Completion: 还需{0}个即可完成
+	EnableAll: 全部启用
+	DisableAll: 全部禁用
+}
+
+EnchantedTree: {
+	Insert: 右键单击放入
+	Reclaim: 右键单击取回
+	Ingredients: 左键单击显示可复制的材料
+	Duplicate: 左键单击并拖拽以复制
+}

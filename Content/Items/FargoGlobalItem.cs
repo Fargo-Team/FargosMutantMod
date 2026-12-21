@@ -630,14 +630,6 @@ public class FargoGlobalItem : GlobalItem
         return true;
     }
 
-    public override bool? CanConsumeBait(Player player, Item bait)
-    {
-        //if (FargoServerConfig.Instance.UnlimitedAmmo && bait.stack >= 30)
-        //return false;
-
-        return base.CanConsumeBait(player, bait);
-    }
-
     public override bool ConsumeItem(Item item, Player player)
     {
         if (FargoServerConfig.Instance.UnlimitedConsumableWeapons && Main.hardMode && item.damage > 0 && item.ammo == 0 && item.stack >= 3996)

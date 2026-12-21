@@ -47,7 +47,7 @@ public class ShimmerDowser : ModItem
             .AddRecipeGroup("Fargowiltas:AnyPearl")
             .AddRecipeGroup(RecipeGroupID.Wood, 5)
             .AddRecipeGroup(RecipeGroupID.IronBar, 2)
-            .AddTile(TileID.DemonAltar)
+            .AddTile(TileID.Anvils)
             .Register();
     }
 

@@ -127,6 +127,7 @@ public class CrucibleCosmosSheet : ModTile
             TileID.Blendomatic,
             TileID.MeatGrinder,
             TileID.Tombstones,
+            TileID.TeaKettle,
             ModContent.TileType<GoldenDippingVatSheet>(),
             ModContent.TileType<LuminiteOmniforgeTile>()
             ];

@@ -752,7 +752,7 @@ public class PotionBagUI : FargoUI
             itemName.Width.Set(0f, 1f);
 
             string displayText = "";
-            if (Count >= 30)
+            if (Count >= PotionBagSystem.MaxPotions)
             {
                 displayText += GetCoolerText("Maxed");
             }

@@ -21,6 +21,7 @@ public class EnergizerSkele : ModItem
             .AddIngredient(ItemID.Bone, 666)
             .AddIngredient(ItemID.LunarOre, 50)
             .AddTile<LuminiteOmniforgeTile>()
+            .DisableDecraft()
             .Register();
     }
 }

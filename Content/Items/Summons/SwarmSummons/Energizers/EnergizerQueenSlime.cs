@@ -21,6 +21,7 @@ public class EnergizerQueenSlime : ModItem
             .AddIngredient(ItemID.CrystalShard, 100)
             .AddIngredient(ItemID.LunarOre, 50)
             .AddTile<LuminiteOmniforgeTile>()
+            .DisableDecraft()
             .Register();
     }
 }

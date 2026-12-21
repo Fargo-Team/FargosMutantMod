@@ -21,6 +21,7 @@ public class EnergizerDG : ModItem
             .AddIngredient(ItemID.TurtleShell, 10)
             .AddIngredient(ItemID.LunarOre, 50)
             .AddTile<LuminiteOmniforgeTile>()
+            .DisableDecraft()
             .Register();
     }
 }

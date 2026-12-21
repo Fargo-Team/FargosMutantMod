@@ -21,6 +21,7 @@ public class EnergizerPlant : ModItem
             .AddIngredient(ItemID.ChlorophyteBar, 75)
             .AddIngredient(ItemID.LunarOre, 50)
             .AddTile<LuminiteOmniforgeTile>()
+            .DisableDecraft()
             .Register();
     }
 }

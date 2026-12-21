@@ -22,6 +22,7 @@ public class EnergizerPrime : ModItem
             .AddIngredient(ItemID.SoulofNight, 33)
             .AddIngredient(ItemID.LunarOre, 50)
             .AddTile<LuminiteOmniforgeTile>()
+            .DisableDecraft()
             .Register();
     }
 }

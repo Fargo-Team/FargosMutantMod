@@ -21,6 +21,7 @@ public class EnergizerEmpress : ModItem
             .AddIngredient(ItemID.PixieDust, 250)
             .AddIngredient(ItemID.LunarOre, 50)
             .AddTile<LuminiteOmniforgeTile>()
+            .DisableDecraft()
             .Register();
     }
 }

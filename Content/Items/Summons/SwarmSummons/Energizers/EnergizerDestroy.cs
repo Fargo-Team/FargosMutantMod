@@ -21,6 +21,7 @@ public class EnergizerDestroy : ModItem
             .AddIngredient(ItemID.SoulofNight, 66)
             .AddIngredient(ItemID.LunarOre, 50)
             .AddTile<LuminiteOmniforgeTile>()
+            .DisableDecraft()
             .Register();
     }
 }

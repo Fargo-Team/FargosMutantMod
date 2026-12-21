@@ -13,6 +13,7 @@ using Terraria.GameContent.Events;
 using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
+using static Fargowiltas.Fargowiltas;
 
 namespace Fargowiltas;
 
@@ -49,6 +50,7 @@ public class FargowiltasDetours : ModSystem
         On_Player.KeyHoldDown += OnVanillaHoldSetBonus;
         On_Player.SummonItemCheck += AllowMultipleBosses;
         On_Player.TakeUnityPotion += OnTakeUnityPotion;
+        On_Player.GetAnglerReward += AnglerInstantReset;
 
         On_Recipe.FindRecipes += FindRecipes_ElementalAssemblerGraveyardHack;
 
@@ -100,6 +102,27 @@ public class FargowiltasDetours : ModSystem
             item.stack--;
         if (item.stack <= 0)
             item.TurnToAir();
+    }
+
+    private void AnglerInstantReset(On_Player.orig_GetAnglerReward orig, Player self, NPC angler, int questItemType)
+    {
+        if (FargoServerConfig.Instance.AnglerQuestInstantReset)
+        {
+            FargoWorld.IsAnglerQuestComplete = Main.anglerQuestFinished = true;
+
+            if (Main.netMode == NetmodeID.SinglePlayer)
+            {
+                Main.AnglerQuestSwap();
+            }
+            else if (Main.netMode == NetmodeID.MultiplayerClient)
+            {
+                // Broadcast swap request to server
+                var netMessage = Mod.GetPacket();
+                netMessage.Write((byte)PacketID.AnglerReset);
+                netMessage.Send();
+            }
+        }
+        orig(self, angler, questItemType);
     }
 
     private static void DisableTombstones(On_Player.orig_DropTombstone orig, Player self, long coinsOwned, NetworkText deathText, int hitDirection)

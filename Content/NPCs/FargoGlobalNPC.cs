@@ -861,11 +861,11 @@ public class FargoGlobalNPC : GlobalNPC
             modifiers.SourceDamage *= 20;
         }
     }
-
-    public override void OnChatButtonClicked(NPC npc, bool firstButton)
+    
+    public override bool PreChatButtonClicked(NPC npc, bool firstButton)
     {
         // No angler check enables luiafk compatibility
-        if (FargoServerConfig.Instance.AnglerQuestInstantReset && FargoWorld.IsAnglerQuestComplete)
+        /*if (FargoServerConfig.Instance.AnglerQuestInstantReset && (FargoWorld.IsAnglerQuestComplete || Main.anglerQuestFinished))
         {
             if (Main.netMode == NetmodeID.SinglePlayer)
             {
@@ -878,7 +878,27 @@ public class FargoGlobalNPC : GlobalNPC
                 netMessage.Write((byte)PacketID.AnglerReset);
                 netMessage.Send();
             }
-        }
+        }*/
+        return base.PreChatButtonClicked(npc, firstButton);
+    }
+
+    public override void OnChatButtonClicked(NPC npc, bool firstButton)
+    {
+        /*// No angler check enables luiafk compatibility
+        if (FargoServerConfig.Instance.AnglerQuestInstantReset && (FargoWorld.IsAnglerQuestComplete || Main.anglerQuestFinished))
+        {
+            if (Main.netMode == NetmodeID.SinglePlayer)
+            {
+                Main.AnglerQuestSwap();
+            }
+            else if (Main.netMode == NetmodeID.MultiplayerClient)
+            {
+                // Broadcast swap request to server
+                var netMessage = Mod.GetPacket();
+                netMessage.Write((byte)PacketID.AnglerReset);
+                netMessage.Send();
+            }
+        }*/
     }
 
     public override void DrawEffects(NPC npc, ref Color drawColor)

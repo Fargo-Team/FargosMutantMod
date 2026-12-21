@@ -1,6 +1,9 @@
 NEW UPDATE - V {ModVersion}
-- Deviantt now has three new dialogue choices that she cycles through if Matthew wasn't defeated in the world yet, that remind you to find him
-- Fixed Deviantt sometimes wearing her hat before Matthew is defeated
-- Fixed stat sheet crashing when playing in Portugese
-- Potion cooler is no longer required to exist in the inventory to apply infinite buffs
-- Fixed spawn rate boosters saying theyre unlimited at 30 stack when they aren't
+- Shimmer Dowser recipe uses Anvils instead of a Demon/Crimtane Altar
+- Galactic Reformer recipe added 5 Chlorophyte Bars, Universal Collapse recipe added 10 Luminite Bars
+- Fixed Insta-items not working in multiplayer (Might cause server lag on use until better netcode is written)
+- Fixed unlimited Potion UI saying a potion is already maxxed out over 30 potions when the Unlimited Potion Stack requirement is increased
+- Fixed Crucible of the Cosmos not counting as a Teapot for crafting
+- Fixed Deviantt counting as loving Abominationn instead of liking, causing happiness dialogue to mention Mutant when Abominationn was nearby
+- Fixed Angler Quest Instant Refresh not always functioning in multiplayer worlds
+- - Fixed Instant Angler Quest Reset configuration not functioning when using alternate dialect styles from the Dialect mod

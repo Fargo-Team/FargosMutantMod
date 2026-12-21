@@ -62,7 +62,7 @@ public class Deviantt : ModNPC
         NPC.Happiness.SetBiomeAffection<JungleBiome>(AffectionLevel.Hate);
 
         NPC.Happiness.SetNPCAffection<Mutant>(AffectionLevel.Love);
-        NPC.Happiness.SetNPCAffection<Abominationn>(AffectionLevel.Love);
+        NPC.Happiness.SetNPCAffection<Abominationn>(AffectionLevel.Like);
         //NPC.Happiness.SetNPCAffection(NPCID.BestiaryGirl, AffectionLevel.Like);
         //NPC.Happiness.SetNPCAffection(NPCID.Guide, AffectionLevel.Like);
         //NPC.Happiness.SetNPCAffection(NPCID.Princess, AffectionLevel.Like);

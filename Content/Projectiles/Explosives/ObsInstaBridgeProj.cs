@@ -78,10 +78,11 @@ public class ObsInstabridgeProj : ModProjectile
 
             // Spawn platforms
             WorldGen.PlaceTile(xPosition, yPosition, TileID.Platforms, false, false, -1, 13);
+            NetMessage.SendTileSquare(-1, xPosition, y, 1);
         }
 
-        int xx = goLeft ? -min - max : min;
-        NetMessage.SendTileSquare(-1, (int)(xx + position.X / 16.0f), (int)(position.Y / 16.0f), max - min + 1, 1);
+        //int xx = goLeft ? -min - max : min;
+        //NetMessage.SendTileSquare(-1, (int)(xx + position.X / 16.0f), (int)(position.Y / 16.0f), max - min + 1, 1);
 
     }
 }

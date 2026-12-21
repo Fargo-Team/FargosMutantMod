@@ -77,9 +77,11 @@ public class InstatrackProj : ModProjectile
 
             // Spawn platforms
             WorldGen.PlaceTile(xPosition, yPosition, TileID.MinecartTrack);
+
+            NetMessage.SendTileSquare(-1, xPosition, yPosition, 1);
         }
 
-        int xx = goLeft ? -min - max : min;
-        NetMessage.SendTileSquare(-1, (int)(xx + position.X / 16.0f), (int)(position.Y / 16.0f), max - min + 1, 1);
+        //int xx = goLeft ? -min - max : min;
+        //NetMessage.SendTileSquare(-1, (int)(xx + position.X / 16.0f), (int)(position.Y / 16.0f), max - min + 1, 1);
     }
 }

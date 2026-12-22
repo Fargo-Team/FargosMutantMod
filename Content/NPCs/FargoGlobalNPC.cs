@@ -122,7 +122,7 @@ public class FargoGlobalNPC : GlobalNPC
         #region Stat Sliders
         FargoServerConfig config = FargoServerConfig.Instance;
         bool isBoss = entity.CountsAsBoss() || entity.type is NPCID.EaterofWorldsBody or NPCID.EaterofWorldsTail;
-        if ((config.EnemyHealth != 1 || config.BossHealth != 1) && !entity.townNPC && !entity.CountsAsACritter && entity.life > 10)
+        if ((config.EnemyHealth != 1 || config.BossHealth != 1) && !entity.townNPC && !entity.CountsAsACritter && entity.lifeMax >= 10)
         {
             bool useBoss = config.BossHealth > config.EnemyHealth && // only relevant if boss health is higher than enemy health
                 (isBoss || (config.BossApplyToAllWhenAlive && FargoUtils.AnyBossAlive()));

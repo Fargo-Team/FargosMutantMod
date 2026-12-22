@@ -44,8 +44,8 @@ public class GalacticReformer : ModItem
     public override void AddRecipes()
     {
         CreateRecipe()
-        .AddIngredient(ItemID.ChlorophyteBar, 5)
         .AddIngredient(ItemID.Dynamite, 500)
+        .AddIngredient(ItemID.ShroomiteBar, 20)
         .AddTile(TileID.Hellforge)
 
         .Register();

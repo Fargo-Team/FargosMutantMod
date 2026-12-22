@@ -898,7 +898,8 @@ public class FargoGlobalNPC : GlobalNPC
 
     public override void OnChatButtonClicked(NPC npc, bool firstButton)
     {
-        /*// No angler check enables luiafk compatibility
+        // Done both in GetAnglerReward detour in FargowiltasDetours, and here, just to ensure it always happens
+        // No angler check enables luiafk compatibility
         if (FargoServerConfig.Instance.AnglerQuestInstantReset && (FargoWorld.IsAnglerQuestComplete || Main.anglerQuestFinished))
         {
             if (Main.netMode == NetmodeID.SinglePlayer)
@@ -912,7 +913,7 @@ public class FargoGlobalNPC : GlobalNPC
                 netMessage.Write((byte)PacketID.AnglerReset);
                 netMessage.Send();
             }
-        }*/
+        }
     }
 
     public override void DrawEffects(NPC npc, ref Color drawColor)

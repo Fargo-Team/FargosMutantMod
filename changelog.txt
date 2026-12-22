@@ -1,9 +1,21 @@
 NEW UPDATE - V {ModVersion}
-- Shimmer Dowser recipe uses Anvils instead of a Demon/Crimtane Altar
-- Galactic Reformer recipe added 5 Chlorophyte Bars, Universal Collapse recipe added 10 Luminite Bars
-- Fixed Insta-items not working in multiplayer (Might cause server lag on use until better netcode is written)
-- Fixed unlimited Potion UI saying a potion is already maxxed out over 30 potions when the Unlimited Potion Stack requirement is increased
-- Fixed Crucible of the Cosmos not counting as a Teapot for crafting
-- Fixed Deviantt counting as loving Abominationn instead of liking, causing happiness dialogue to mention Mutant when Abominationn was nearby
-- Fixed Angler Quest Instant Refresh not always functioning in multiplayer worlds
-- - Fixed Instant Angler Quest Reset configuration not functioning when using alternate dialect styles from the Dialect mod
+- Battle Cry overhaul:
+- Spawn rate bonus is 3x (slightly stronger than Battle Potion + Water Candle), (2x during events)
+- - War Horn increases this to 5x (3x during events)
+- - Stacks with Battle Potion and Water Candle but with diminishing returns
+- - Does not increase spawn cap as much as it increases spawn rates
+
+- Calming Cry:
+- - Base effect is 2.25x spawn reduction (slightly stronger than Calming Potion + Peace Candle), 1.5x during events
+- - No longer reduces max spawns
+- - Peace Cry increases this to 2.5x (1.75x during events)
+- - Stacks with Calming Potion and Peace Candle but with diminishing returns
+- - Does not decrease spawn cap as much as it decreases spawn rates
+
+- Galactic Reformer uses 20 Shroomite Bars in recipe instead of 5 Chlorophyte Bars
+
+- Fixed Potion Cooler multiplayer sync (should fix untoggleable Battle Potion issue)
+- Fixed Boss and Enemy Health Multiplier configurations not working correctly
+- Fixed Abomination cape offset
+- Fixed Energizers being shimmerable
+- Fixed Portugese language making you unable to talk to Deviantt

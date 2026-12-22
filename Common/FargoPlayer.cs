@@ -545,8 +545,6 @@ public class FargoPlayer : ModPlayer
 
         }
 
-        ChatHelper.BroadcastChatMessage(NetworkText.FromLiteral(PotionToggler.Toggles.Count(x => x.Value.ToggleBool).ToString()), Color.White);
-
         PotionBagSystem.ApplyCoolerBuffs(Player);
     }
     public override void DrawEffects(PlayerDrawSet drawInfo, ref float r, ref float g, ref float b, ref float a, ref bool fullBright)

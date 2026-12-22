@@ -673,7 +673,7 @@ public class Abominationn : ModNPC
         Rectangle capeRect = new(54 * CapeFrameX, 72 * CapeFrameY, 54, 72);
         Vector2 capeOrigin = capeRect.Size() / 2f;
 
-        Vector2 capePosition = position - new Vector2(31 * NPC.direction, 0);
+        Vector2 capePosition = position - new Vector2(28 * NPC.direction, 0);
         float CapeRotation = 0;
 
         sb.Draw(Cape.Value, capePosition, capeRect, drawColor, CapeRotation, capeOrigin, NPC.scale, effects, 0);

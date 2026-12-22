@@ -18,13 +18,16 @@ using System.Linq;
 using System.Reflection;
 using Terraria;
 using Terraria.Audio;
+using Terraria.Chat;
 using Terraria.DataStructures;
 using Terraria.GameContent.Events;
 using Terraria.GameInput;
 using Terraria.ID;
+using Terraria.Localization;
 using Terraria.ModLoader;
 using Terraria.ModLoader.Config;
 using Terraria.ModLoader.IO;
+using static Fargowiltas.Assets.Textures.FargoMutantAssets.UI;
 using static Fargowiltas.Content.Items.Misc.BattleCry;
 using static Fargowiltas.Content.Items.Misc.WarHorn;
 using static Fargowiltas.Content.Items.Tiles.EnchantedTreeTileEntity;
@@ -42,7 +45,7 @@ public class FargoPlayer : ModPlayer
 
     public PotionToggleBackend PotionToggler = new();
     public List<int> DisabledPotionToggles = [];
-    public HashSet<int> ActivePotions = [];
+    public HashSet<int> ActivePotions = []; // load-bearing for souls mod, do not remove even if it does not do anything in mutant
     public Dictionary<int, bool> PotionTogglesToSync = [];
     public int ToggleRebuildCooldown = 0;
 
@@ -302,10 +305,23 @@ public class FargoPlayer : ModPlayer
             }
         }
     }
-    public void SyncPotionToggle(int itemID)
+    public void SyncPotionToggle(int itemID, bool direct = false)
     {
         if (!PotionTogglesToSync.ContainsKey(itemID))
             PotionTogglesToSync.Add(itemID, Player.GetPotionToggle(itemID).ToggleBool);
+
+        if (direct)
+        {
+            ModPacket packet = Mod.GetPacket();
+
+            packet.Write((byte)PacketID.SyncOnePotionToggle); // sync one toggle
+            packet.Write((byte)Player.whoAmI);
+            packet.Write(itemID);
+            packet.Write(Player.GetPotionToggle(itemID).ToggleBool);
+            packet.Write(true);
+
+            packet.Send();
+        }
     }
     public override void SyncPlayer(int toWho, int fromWho, bool newPlayer)
     {
@@ -323,6 +339,7 @@ public class FargoPlayer : ModPlayer
             packet.Write((byte)Player.whoAmI);
             packet.Write(toggle.Key);
             packet.Write(toggle.Value);
+            packet.Write(false);
 
             packet.Send(toWho, fromWho);
         }
@@ -526,13 +543,11 @@ public class FargoPlayer : ModPlayer
                 ActivePotions.Remove(potToggle.BuffID);
             }
 
-            /*if (!Player.GetPotionToggleValue(potToggle.ItemID))
-            {
-                Player.buffImmune[potToggle.BuffID] = true;
-            }*/
         }
-        //if (PotionCooler)
-            PotionBagSystem.ApplyCoolerBuffs(Player);
+
+        ChatHelper.BroadcastChatMessage(NetworkText.FromLiteral(PotionToggler.Toggles.Count(x => x.Value.ToggleBool).ToString()), Color.White);
+
+        PotionBagSystem.ApplyCoolerBuffs(Player);
     }
     public override void DrawEffects(PlayerDrawSet drawInfo, ref float r, ref float g, ref float b, ref float a, ref bool fullBright)
     {

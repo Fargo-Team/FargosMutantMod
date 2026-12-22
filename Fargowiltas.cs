@@ -27,6 +27,7 @@ using Terraria.GameContent.Events;
 using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
+using Terraria.ModLoader.IO;
 using static Fargowiltas.Content.Items.Tiles.EnchantedTreeTileEntity;
 
 [assembly: InternalsVisibleTo("FargowiltasSouls")]
@@ -699,7 +700,23 @@ public class Fargowiltas : Mod
                 case PacketID.SyncOnePotionToggle: // Sync one potion toggle
                     {
                         Player player = Main.player[reader.ReadByte()];
-                        player.SetPotionToggleValue(reader.ReadInt32(), reader.ReadBoolean());
+                        int itemID = reader.ReadInt32();
+                        bool togglebool = reader.ReadBoolean();
+                        bool broadcast = reader.ReadBoolean();
+                        player.SetPotionToggleValue(itemID, togglebool);
+
+                        if (Main.netMode == NetmodeID.Server) // broadcast to other clients
+                        {
+                            ModPacket packet = Fargowiltas.Instance.GetPacket();
+
+                            packet.Write((byte)PacketID.SyncOnePotionToggle); // sync one toggle
+                            packet.Write((byte)player.whoAmI);
+                            packet.Write(itemID);
+                            packet.Write(togglebool);
+                            packet.Write(false);
+
+                            packet.Send(ignoreClient: player.whoAmI);
+                        }
                     }
                     break;
                 case PacketID.BetsySummon:

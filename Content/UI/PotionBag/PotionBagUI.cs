@@ -415,7 +415,7 @@ public class PotionBagUI : FargoUI
                 pair.Value.ToggleBool = !pair.Value.ToggleBool;
 
                 if (Main.netMode == NetmodeID.MultiplayerClient)
-                    modPlayer.SyncPotionToggle(pair.Value.ItemID);
+                    modPlayer.SyncPotionToggle(pair.Value.ItemID, true);
             }
             base.LeftClick(evt);
         }
@@ -704,12 +704,12 @@ public class PotionBagUI : FargoUI
                 if (!toggle.Value.ToggleBool && Enabler)
                 {
                     toggle.Value.ToggleBool = true;
-                    modPlayer.SyncPotionToggle(toggle.Value.ItemID);
+                    modPlayer.SyncPotionToggle(toggle.Value.ItemID, true);
                 }
                 else if (toggle.Value.ToggleBool && !Enabler)
                 {
                     toggle.Value.ToggleBool = false;
-                    modPlayer.SyncPotionToggle(toggle.Value.ItemID);
+                    modPlayer.SyncPotionToggle(toggle.Value.ItemID, true);
                 }
             }
         }

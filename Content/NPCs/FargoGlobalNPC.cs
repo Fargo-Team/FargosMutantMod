@@ -412,43 +412,57 @@ public class FargoGlobalNPC : GlobalNPC
 
         if (fargoPlayer.WarCry)
         {
+            float bonus = IsEventOccurring ? 2f : 4f;
             if (player.HasBuff(BuffID.Battle))
-            {
-                spawnRate = (int)(spawnRate * 2f);
-                maxSpawns = (int)(maxSpawns / 2f);
-            }
+                bonus /= 1.8f;
             if (player.HasBuff(BuffID.WaterCandle))
-            {
-                spawnRate = (int)(spawnRate * 1.33f);
-                maxSpawns = (int)(maxSpawns / 1.33f);
-            }
-            spawnRate = (int)(spawnRate * 0.2f);
-            maxSpawns = (int)(maxSpawns * 5f);
+                bonus /= 1.25f;
+
+            float multiplier = 1f + bonus;
+            spawnRate = (int)(spawnRate / multiplier);
+            maxSpawns = (int)(maxSpawns * multiplier * 0.6f);
         }
-        else if (fargoPlayer.BattleCry && !IsEventOccurring)
+        else if (fargoPlayer.BattleCry)
         {
-            spawnRate = (int)(spawnRate * 0.8f);
-            maxSpawns = (int)(maxSpawns * 1.25f);
+            float bonus = IsEventOccurring ? 1f : 2f;
+            if (player.HasBuff(BuffID.Battle))
+                bonus /= 1.8f;
+            if (player.HasBuff(BuffID.WaterCandle))
+                bonus /= 1.25f;
+
+            float multiplier = 1f + bonus;
+            spawnRate = (int)(spawnRate / multiplier);
+            maxSpawns = (int)(maxSpawns * multiplier * 0.6f);
         }
 
         if (fargoPlayer.PeaceCry)
         {
+            float bonus = IsEventOccurring ? 0.75f : 1.5f;
             if (player.HasBuff(BuffID.Calm))
             {
-                spawnRate = (int)(spawnRate / 1.39f);
-                maxSpawns = (int)(maxSpawns * 1.4f);
+                bonus *= 0.75f;
             }
             if (player.HasBuff(BuffID.PeaceCandle))
             {
-                spawnRate = (int)(spawnRate / 1.23f);
-                maxSpawns = (int)(maxSpawns * 1.3f);
+                bonus *= 0.5f;
             }
-            spawnRate = (int)(spawnRate * 2.5f);
-            maxSpawns = (int)(maxSpawns / 2.5f);
+            float multiplier = 1f + bonus;
+            spawnRate = (int)(spawnRate * multiplier);
+            maxSpawns = (int)(maxSpawns / 1.25f);
         }
-        else if (fargoPlayer.CalmingCry && !IsEventOccurring)
+        else if (fargoPlayer.CalmingCry)
         {
-            spawnRate = (int)(spawnRate * 1.25f);
+            float bonus = IsEventOccurring ? 0.5f : 1.25f;
+            if (player.HasBuff(BuffID.Calm))
+            {
+                bonus *= 0.75f;
+            }
+            if (player.HasBuff(BuffID.PeaceCandle))
+            {
+                bonus *= 0.5f;
+            }
+            float multiplier = 1f + bonus;
+            spawnRate = (int)(spawnRate * multiplier);
             maxSpawns = (int)(maxSpawns / 1.25f);
         }
     }

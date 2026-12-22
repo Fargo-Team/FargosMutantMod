@@ -543,7 +543,7 @@ Squirrel: {
 	NPCName6: Furgo
 	NPCName7: Squeaks
 	Bestiary: This dapper critter is the CEO and founder of Squirreltech, having helped squirrel civilization advance dramatically.
-	BestiarySoulsEnabled: Recognisable by his iconic hat, this squirrel singlehandedly created Squirreltech. Though it may look shoddy, it's convenience cannot be understated, especially after recent advancements thanks to a mysterious benefactor.
+	BestiarySoulsEnabled: Recognisable by his iconic hat, this squirrel singlehandedly created Squirreltech. Though it may look shoddy, its convenience cannot be understated, especially after recent advancements thanks to a mysterious benefactor.
 
 	TownNPCMood: {
 		Content: *content squeak*

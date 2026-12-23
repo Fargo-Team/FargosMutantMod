@@ -133,7 +133,6 @@ BattleCry: {
 		Left click to toggle increased spawn rates
 		Right click to toggle decreased spawn rates
 		Decreased effect during events
-		Does not stack with [i:BattlePotion][i:CalmingPotion][i:WaterCandle][i:PeaceCandle][i:Fargowiltas/WarHorn]
 		May also be toggled between modes by right clicking the item in the inventory
 		'''
 	Battle: Battle
@@ -1595,7 +1594,6 @@ WarHorn: {
 		'''
 		Left click to toggle greatly increased spawn rates
 		Right click to toggle greatly decreased spawn rates
-		Does not stack with [i:BattlePotion][i:CalmingPotion][i:WaterCandle][i:PeaceCandle][i:Fargowiltas/BattleCry]
 		May also be toggled between modes by right clicking the item in the inventory
 		'''
 	War: War

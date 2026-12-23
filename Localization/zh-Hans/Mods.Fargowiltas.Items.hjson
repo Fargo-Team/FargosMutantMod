@@ -134,7 +134,6 @@ BattleCry: {
 		左键单击切换是否提高敌怪生成率
 		右键单击切换是否降低敌怪生成率
 		事件期间效果减弱
-		无法与以下物品叠加：[i:BattlePotion][i:CalmingPotion][i:WaterCandle][i:PeaceCandle][i:Fargowiltas/WarHorn]
 		也可在物品栏中右键单击该物品切换模式
 		'''
 	Battle: 战争

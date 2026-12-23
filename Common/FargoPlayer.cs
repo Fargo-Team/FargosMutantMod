@@ -815,6 +815,13 @@ public class FargoPlayer : ModPlayer
         }
     }
 
+    public override bool CanUseItem(Item item)
+    {
+        if (grabbedFruit != null)
+            return false;
+        return base.CanUseItem(item);
+    }
+
     public override void PostBuyItem(NPC vendor, Item[] shopInventory, Item item)
     {
 

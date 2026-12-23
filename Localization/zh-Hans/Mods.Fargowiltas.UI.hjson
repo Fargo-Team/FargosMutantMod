@@ -40,6 +40,7 @@ StatSheet: {
 	PlacementSpeed: 放置速度：{0}%
 	SpawnRate: 生成率：{0}%
 	MaxSpawns: 最大生成数量：{0}
+	// GolfScore: Golf Score: {0}
 	// melee
 	Melee: 近战
 	MeleeDamage: 近战伤害：{0}%

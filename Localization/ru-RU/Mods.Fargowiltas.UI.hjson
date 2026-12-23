@@ -40,7 +40,7 @@ StatSheet: {
 	PlacementSpeed: Скорость размещения: {0}%
 	SpawnRate: Скорость появления врагов: {0}%
 	MaxSpawns: Макс. кол-во врагов: {0}
-	// GolfScore: Golf Score: {0}
+	GolfScore: Очки в гольфе: {0}
 	// melee
 	Melee: Ближние
 	MeleeDamage: Урон: {0}%

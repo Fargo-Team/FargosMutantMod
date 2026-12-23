@@ -20,7 +20,7 @@ public class SlimyLockBox : BaseSpawnBooster
 }
 public class SlimyLockBoxBuff : BaseSpawnBoosterBuff
 {
-    public SlimyLockBoxBuff() : base(() => [NPCID.DungeonSlime], () => Main.LocalPlayer.ZoneDungeon && NPC.downedBoss3, 0.33f)
+    public SlimyLockBoxBuff() : base(() => [NPCID.DungeonSlime], (player) => player.ZoneDungeon && NPC.downedBoss3, 0.33f)
     {
     }
 }

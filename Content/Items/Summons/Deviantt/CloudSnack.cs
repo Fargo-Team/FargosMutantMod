@@ -21,7 +21,7 @@ public class CloudSnack : BaseSpawnBooster
 }
 public class CloudSnackBuff : BaseSpawnBoosterBuff
 {
-    public CloudSnackBuff() : base(() => [NPCID.WyvernHead], () => Main.LocalPlayer.ZoneSkyHeight && Main.hardMode, 0.4f)
+    public CloudSnackBuff() : base(() => [NPCID.WyvernHead], (player) => player.ZoneSkyHeight && Main.hardMode, 0.4f)
     {
     }
 }

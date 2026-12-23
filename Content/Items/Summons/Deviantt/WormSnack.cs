@@ -21,7 +21,7 @@ public class WormSnack : BaseSpawnBooster
 }
 public class WormSnackBuff : BaseSpawnBoosterBuff
 {
-    public WormSnackBuff() : base(() => Main.hardMode ? [NPCID.DiggerHead] : [NPCID.GiantWormHead], () => (Main.LocalPlayer.ZoneDirtLayerHeight || Main.LocalPlayer.ZoneRockLayerHeight) && !Main.LocalPlayer.ZoneSnow, 0.4f)
+    public WormSnackBuff() : base(() => Main.hardMode ? [NPCID.DiggerHead] : [NPCID.GiantWormHead], (player) => (player.ZoneDirtLayerHeight || player.ZoneRockLayerHeight) && !player.ZoneSnow, 0.4f)
     {
     }
 }

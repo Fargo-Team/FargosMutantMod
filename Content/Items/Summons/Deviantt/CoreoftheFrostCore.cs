@@ -31,7 +31,7 @@ public class CoreoftheFrostCore : BaseSpawnBooster
 }
 public class CoreoftheFrostCoreBuff : BaseSpawnBoosterBuff
 {
-    public CoreoftheFrostCoreBuff() : base(() => [NPCID.IceGolem], () => Main.LocalPlayer.ZoneSnow && Main.hardMode && (Main.LocalPlayer.ZoneOverworldHeight || Main.LocalPlayer.ZoneSkyHeight) && Main.IsItRaining, 0.3f)
+    public CoreoftheFrostCoreBuff() : base(() => [NPCID.IceGolem], (player) => player.ZoneSnow && Main.hardMode && (player.ZoneOverworldHeight || player.ZoneSkyHeight) && Main.IsItRaining, 0.3f)
     {
     }
 }

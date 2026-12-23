@@ -30,7 +30,7 @@ public class Eggplant : BaseSpawnBooster
 public class EggplantBuff : BaseSpawnBoosterBuff
 {
     //vanilla uses !Main.daytime instead of IsItDay for non-boss npc spawns
-    public EggplantBuff() : base(() => [NPCID.DoctorBones], () => !Main.dayTime && Main.LocalPlayer.ZoneJungle && Main.LocalPlayer.ZoneJungle && !Main.LocalPlayer.ZoneLihzhardTemple, 0.15f)
+    public EggplantBuff() : base(() => [NPCID.DoctorBones], (player) => !Main.dayTime && player.ZoneJungle && !player.ZoneLihzhardTemple, 0.15f)
     {
     }
 }

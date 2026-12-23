@@ -21,7 +21,7 @@ public class AttractiveOre : BaseSpawnBooster
 }
 public class AttractiveOreBuff : BaseSpawnBoosterBuff
 {
-    public AttractiveOreBuff() : base(() => [NPCID.UndeadMiner], () => Main.LocalPlayer.ZoneRockLayerHeight, 0.15f)
+    public AttractiveOreBuff() : base(() => [NPCID.UndeadMiner], (player) => player.ZoneRockLayerHeight, 0.15f)
     {
     }
 }

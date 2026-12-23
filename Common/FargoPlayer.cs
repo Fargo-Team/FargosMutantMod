@@ -489,29 +489,6 @@ public class FargoPlayer : ModPlayer
     }
     public override void PreUpdateBuffs()
     {
-        /*
-        foreach (var potToggle in PotionToggleLoader.LoadedToggles.Values)
-        {
-            if (Player.HasBuff(potToggle.BuffID))
-                ActivePotions.Add(potToggle.BuffID);
-
-            if (!Player.GetPotionToggleValue(potToggle.ItemID))
-            {
-                Player.ClearBuff(potToggle.BuffID);
-                Player.buffImmune[potToggle.BuffID] = true;
-            }
-        }
-        */
-    }
-    public override void PostUpdateEquips()
-    {
-        if (AutoSummonCD-- == 0)
-        {
-            AutoSummoner.TryAutoSummoner(Player);
-        }
-    }
-    public override void PostUpdateBuffs()
-    {
         if (FargoServerConfig.Instance.UnlimitedPotionBuffs is UnlimitedBuffSelections.On || (FargoServerConfig.Instance.UnlimitedPotionBuffs is UnlimitedBuffSelections.BossOnly && FargoUtils.AnyBossAlive()))
         {
             foreach (Item item in Player.bank.item)
@@ -550,6 +527,17 @@ public class FargoPlayer : ModPlayer
         }
 
         PotionBagSystem.ApplyCoolerBuffs(Player);
+    }
+    public override void PostUpdateEquips()
+    {
+        if (AutoSummonCD-- == 0)
+        {
+            AutoSummoner.TryAutoSummoner(Player);
+        }
+    }
+    public override void PostUpdateBuffs()
+    {
+
     }
     public override void DrawEffects(PlayerDrawSet drawInfo, ref float r, ref float g, ref float b, ref float a, ref bool fullBright)
     {

@@ -28,7 +28,7 @@ public class PinkSlimeCrown : BaseSpawnBooster
 public class PinkSlimeCrownBuff : BaseSpawnBoosterBuff
 {
     //buff itself does not increase spawn rates the normal way since pinkies spawn by replacing blue slimes
-    public PinkSlimeCrownBuff() : base(() => [NPCID.Pinky], () => !Main.LocalPlayer.ZoneUnderworldHeight, 1f)
+    public PinkSlimeCrownBuff() : base(() => [NPCID.Pinky], (player) => !player.ZoneUnderworldHeight, 1f)
     {
     }
 }

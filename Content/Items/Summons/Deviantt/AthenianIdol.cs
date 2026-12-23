@@ -21,7 +21,7 @@ public class AthenianIdol : BaseSpawnBooster
 }
 public class AthenianIdolBuff : BaseSpawnBoosterBuff
 {
-    public AthenianIdolBuff() : base(() => [NPCID.Medusa], () => Main.LocalPlayer.ZoneMarble && Main.hardMode, 0.25f)
+    public AthenianIdolBuff() : base(() => [NPCID.Medusa], (player) => player.ZoneMarble && Main.hardMode, 0.25f)
     {
     }
 }

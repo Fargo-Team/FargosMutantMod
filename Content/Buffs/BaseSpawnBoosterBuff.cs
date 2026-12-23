@@ -14,11 +14,11 @@ public abstract class BaseSpawnBoosterBuff : ModBuff
 {
     public override string Texture => "Fargowiltas/Content/Items/Summons/Deviantt/" + this.GetType().Name.Replace("Buff", "Active");
     public Func<List<int>> NPCTypes;
-    public Func<bool> SpawnCondition;
+    public Func<Player, bool> SpawnCondition;
     public float SpawnRate;
     public bool InvasionSpawn;
 
-    protected BaseSpawnBoosterBuff(Func<List<int>> npcTypes, Func<bool> spawnCondition, float spawnRate, bool invasionSpawn = false)
+    protected BaseSpawnBoosterBuff(Func<List<int>> npcTypes, Func<Player, bool> spawnCondition, float spawnRate, bool invasionSpawn = false)
     {
         NPCTypes = npcTypes;
         SpawnCondition = spawnCondition;
@@ -40,7 +40,7 @@ public abstract class BaseSpawnBoosterBuff : ModBuff
     public override bool PreDraw(SpriteBatch spriteBatch, int buffIndex, ref BuffDrawParams drawParams)
     {
         Texture2D ourTexture = drawParams.Texture;
-        if (!SpawnCondition.Invoke())
+        if (!SpawnCondition.Invoke(Main.LocalPlayer))
         {
             ourTexture = ModContent.Request<Texture2D>(Texture.Replace("Active", "Inactive")).Value;
         }

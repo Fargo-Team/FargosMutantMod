@@ -12,6 +12,7 @@ using Terraria.DataStructures;
 using Terraria.GameContent.ItemDropRules;
 using Terraria.ID;
 using Terraria.Localization;
+using Terraria.Map;
 using Terraria.ModLoader;
 using static Fargowiltas.Fargowiltas;
 using static Terraria.ModLoader.ModContent;
@@ -469,23 +470,28 @@ public class FargoGlobalNPC : GlobalNPC
 
     public override void EditSpawnPool(IDictionary<int, float> pool, NPCSpawnInfo spawnInfo)
     {
-        Player player = Main.LocalPlayer;
-        foreach (var spawnPlayer in Main.ActivePlayers)
+        Player spawnPlayer = spawnInfo.Player;
+        if (spawnPlayer.FargoMutant().ActiveSpawnBoosters.Count == 0)
+            return;
+
+        foreach (var spawnBooster in spawnPlayer.FargoMutant().ActiveSpawnBoosters)
         {
-            foreach (var spawnBooster in spawnPlayer.FargoMutant().ActiveSpawnBoosters)
+            // Tim spawn rates get boosted slightly when a player with Holy Grail active is wearing a Gem Robe.
+            if (spawnBooster.NPCTypes.Invoke().Contains(NPCID.Tim) && spawnPlayer.hasGemRobe)
+                spawnBooster.SpawnRate = 0.15f;
+             
+            bool normalSpawn = !spawnInfo.PlayerInTown && ((!spawnInfo.Invasion && !spawnInfo.Player.ZoneOldOneArmy) || spawnBooster.InvasionSpawn);
+            if (!spawnBooster.SpawnCondition.Invoke(spawnPlayer) || !normalSpawn)
+                continue;
+
+            foreach (var npcID in spawnBooster.NPCTypes.Invoke())
             {
-                bool normalSpawn = !spawnInfo.PlayerInTown && ((!spawnInfo.Invasion && !spawnInfo.Player.ZoneOldOneArmy) || spawnBooster.InvasionSpawn);
-                if (!spawnBooster.SpawnCondition.Invoke() || !normalSpawn)
+                if (NPC.AnyNPCs(npcID))
                     continue;
-                foreach (var npcID in spawnBooster.NPCTypes.Invoke())
-                {
-                    if (NPC.AnyNPCs(npcID))
-                        continue;
-                    if (!pool.ContainsKey(npcID))
-                        pool[npcID] = spawnBooster.SpawnRate;
-                    else
-                        pool[npcID] += spawnBooster.SpawnRate;
-                }
+                if (!pool.ContainsKey(npcID))
+                    pool[npcID] = spawnBooster.SpawnRate;
+                else
+                    pool[npcID] += spawnBooster.SpawnRate;
             }
         }
     }

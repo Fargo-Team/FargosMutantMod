@@ -1517,6 +1517,7 @@ PotionCooler: {
 		Stores potions and grants you their buffs
 		Potions stored within are shared between all players
 		Toggles are not shared between players
+		Cannot store potions with a buff duration below 2 minutes
 		'Cracking open a cold one'
 		'''
 }

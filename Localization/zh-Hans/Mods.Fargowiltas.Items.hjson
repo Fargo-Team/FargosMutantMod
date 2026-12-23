@@ -1115,7 +1115,7 @@ Bloodress: {
 }
 
 MatthewVanity: {
-	DisplayName: 马修
+	DisplayName: 帽咻
 	Tooltip: “‘可能会咬人’”
 }
 
@@ -1468,10 +1468,9 @@ AutoSummoner: {
 	DisplayName: 施法魔杖
 	Tooltip:
 		'''
-		自动为你召唤仆从
+		在重生或进入世界后自动为你召唤仆从
 		放在物品栏或时装配饰栏时即可被动生效
 		使用快捷栏中最靠左的召唤武器
-		魔力照常消耗
 		'''
 }
 
@@ -1497,7 +1496,7 @@ LuminiteOmniforge: {
 		可作为多种高级制作站使用
 		“它注定能孕育无[i:3460]限的可能”
 		'''
-	SoulsTooltip: 用于制作力量与灵魂
+	SoulsTooltip: 用于制作力和魂
 }
 
 BlackHolePotion: {
@@ -1520,6 +1519,7 @@ PotionCooler: {
 		存放药水并为你提供其增益效果
 		存放其中的药水由所有玩家共享
 		开关状态不在玩家之间共享
+		不能存放增益时长短于2分钟的药水
 		“开一瓶冰镇的来喝！”
 		'''
 }

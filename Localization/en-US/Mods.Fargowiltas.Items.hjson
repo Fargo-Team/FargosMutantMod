@@ -1466,10 +1466,9 @@ AutoSummoner: {
 	DisplayName: Bewitching Wand
 	Tooltip:
 		'''
-		Automatically summons minions for you
-		Effect works passively from inventory or vanity slots
+		Automatically summons minions for you shortly after respawning or entering a world
+		Effect works from inventory or vanity slots
 		Uses the leftmost minion weapon in your hotbar
-		Mana is spent as normal
 		'''
 }
 

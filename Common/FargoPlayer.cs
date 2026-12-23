@@ -75,7 +75,7 @@ public class FargoPlayer : ModPlayer
     public bool CoolCrab;
 
     public bool AutoSummon;
-    public int AutoSummonCD;
+    public int AutoSummonCD = 30;
     public float AutoSummonCap;
     public static MethodInfo? AutoSummonShootMethod = typeof(Player).GetMethod("ItemCheck_Shoot", BindingFlags.NonPublic | BindingFlags.Instance);
 
@@ -428,7 +428,8 @@ public class FargoPlayer : ModPlayer
         HasDrawnDebuffLayer = false;
         bigSuck = false;
         CoolCrab = false;
-        AutoSummon = false;
+        if (!Player.dead)
+            AutoSummon = false;
         if (!Player.controlUseItem)
         {
             grabbedFruit = null;
@@ -504,7 +505,10 @@ public class FargoPlayer : ModPlayer
     }
     public override void PostUpdateEquips()
     {
-
+        if (AutoSummonCD-- == 0)
+        {
+            AutoSummoner.TryAutoSummoner(Player);
+        }
     }
     public override void PostUpdateBuffs()
     {
@@ -557,15 +561,14 @@ public class FargoPlayer : ModPlayer
             drawInfo.DustCache.Add(d.dustIndex);
         }
     }
-    public override void PreUpdateMovement()
+    public override void OnRespawn()
     {
-        AutoSummoner.TryAutoSummoner(Player);
+        AutoSummonCD = 30;
     }
     public override void UpdateDead()
     {
         ResetEffects();
         StationSoundCooldown = 0;
-        AutoSummonCD = 0;
         if (FargoClientConfig.Instance.MultiplayerDeathSpectate && Player.dead && Main.netMode != NetmodeID.SinglePlayer && Main.player.Any(p => p != null && !p.dead && !p.ghost))
         {
             Spectate();

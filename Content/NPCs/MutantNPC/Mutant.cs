@@ -155,7 +155,7 @@ public class Mutant : ModNPC
             return false;
         }
 
-        return FargoServerConfig.Instance.Mutant && FargoWorld.DownedBools["boss"] && FargoUtils.AnyBossAlive();
+        return FargoServerConfig.Instance.Mutant && FargoWorld.DownedBools["boss"] && !FargoUtils.AnyBossAlive();
     }
 
     public override void ModifyTypeName(ref string typeName)

@@ -21,7 +21,7 @@ public class GnomeHat : BaseSpawnBooster
 public class GnomeHatBuff : BaseSpawnBoosterBuff
 {
     public static int livingWoodTileCount; //living tree has no biome definition and these only spawn on living wood walls, close enough
-    public GnomeHatBuff() : base(() => [NPCID.Gnome], () => Main.LocalPlayer.ZoneOverworldHeight && livingWoodTileCount >= 200, 0.4f)
+    public GnomeHatBuff() : base(() => [NPCID.Gnome], (player) => player.ZoneOverworldHeight && livingWoodTileCount >= 200, 0.4f)
     {
     }
 }

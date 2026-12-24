@@ -22,7 +22,7 @@ public class HeartChocolate : BaseSpawnBooster
 }
 public class HeartChocolateBuff : BaseSpawnBoosterBuff
 {
-    public HeartChocolateBuff() : base(() => [NPCID.LostGirl], () => Main.LocalPlayer.ZoneRockLayerHeight, 0.2f)
+    public HeartChocolateBuff() : base(() => [NPCID.LostGirl], (player) => player.ZoneRockLayerHeight, 0.2f)
     {
     }
 }

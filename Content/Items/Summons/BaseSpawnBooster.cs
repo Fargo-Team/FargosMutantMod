@@ -1,5 +1,7 @@
-﻿using Terraria;
+﻿using System.Collections.Generic;
+using Terraria;
 using Terraria.ID;
+using Terraria.Localization;
 using Terraria.ModLoader;
 
 namespace Fargowiltas.Content.Items.Summons;
@@ -29,5 +31,19 @@ public abstract class BaseSpawnBooster : ModItem
         Item.buffType = BuffType;
         Item.buffTime = 60 * 60 * 4;
         Item.UseSound = SoundID.Item2;
+    }
+
+    public override void ModifyTooltips(List<TooltipLine> tooltips)
+    {
+        if (Item.buffType > 0)
+        {
+            TooltipLine line = new(Mod, "SpawnCondition", Language.GetTextValue("Mods.Fargowiltas.Items.SpawnBooster.ConditionTooltip"));
+            int index = tooltips.FindIndex(t => t.Mod == "Terraria" && t.Name == "BuffTime");
+
+            if (index >= 0)
+                tooltips.Insert(index, line);
+            else
+                tooltips.Add(line);
+        }
     }
 }

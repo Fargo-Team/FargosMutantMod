@@ -479,7 +479,7 @@ public class FargoGlobalItem : GlobalItem
     {
         if (FromEnchantedTree)
         {
-            maxFallSpeed = 0;
+            //maxFallSpeed = 0;
             if (Main.myPlayer == Grabbed && Main.netMode != NetmodeID.Server)
             {
                 item.Center = Vector2.Lerp(item.Center, Main.MouseWorld, 0.07f);

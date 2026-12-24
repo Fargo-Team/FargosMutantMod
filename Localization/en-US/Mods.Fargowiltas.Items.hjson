@@ -133,7 +133,6 @@ BattleCry: {
 		Left click to toggle increased spawn rates
 		Right click to toggle decreased spawn rates
 		Decreased effect during events
-		Does not stack with [i:BattlePotion][i:CalmingPotion][i:WaterCandle][i:PeaceCandle][i:Fargowiltas/WarHorn]
 		May also be toggled between modes by right clicking the item in the inventory
 		'''
 	Battle: Battle
@@ -1467,10 +1466,9 @@ AutoSummoner: {
 	DisplayName: Bewitching Wand
 	Tooltip:
 		'''
-		Automatically summons minions for you
-		Effect works passively from inventory or vanity slots
+		Automatically summons minions for you shortly after respawning or entering a world
+		Effect works from inventory or vanity slots
 		Uses the leftmost minion weapon in your hotbar
-		Mana is spent as normal
 		'''
 }
 
@@ -1519,6 +1517,7 @@ PotionCooler: {
 		Stores potions and grants you their buffs
 		Potions stored within are shared between all players
 		Toggles are not shared between players
+		Cannot store potions with a buff duration below 2 minutes
 		'Cracking open a cold one'
 		'''
 }
@@ -1595,7 +1594,6 @@ WarHorn: {
 		'''
 		Left click to toggle greatly increased spawn rates
 		Right click to toggle greatly decreased spawn rates
-		Does not stack with [i:BattlePotion][i:CalmingPotion][i:WaterCandle][i:PeaceCandle][i:Fargowiltas/BattleCry]
 		May also be toggled between modes by right clicking the item in the inventory
 		'''
 	War: War
@@ -1631,3 +1629,5 @@ ShimmerDowser: {
 	Tooltip: When held, vibrates and glows brighter the closer you are to an [s:Fargowiltas/Shimmer] Aether Lake
 	NoShimmer: "[c/AAAAAA:[It seems the rod can't sense] [s:Fargowiltas/Shimmer] [c/AAAAAA:The Aether in this world...][c/AAAAAA:]]"
 }
+
+SpawnBooster.ConditionTooltip: Buff icon turns purple when spawn conditions are met

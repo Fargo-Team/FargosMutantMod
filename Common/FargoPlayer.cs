@@ -75,7 +75,7 @@ public class FargoPlayer : ModPlayer
     public bool CoolCrab;
 
     public bool AutoSummon;
-    public int AutoSummonCD;
+    public int AutoSummonCD = 30;
     public float AutoSummonCap;
     public static MethodInfo? AutoSummonShootMethod = typeof(Player).GetMethod("ItemCheck_Shoot", BindingFlags.NonPublic | BindingFlags.Instance);
 
@@ -394,7 +394,8 @@ public class FargoPlayer : ModPlayer
         HasDrawnDebuffLayer = false;
         bigSuck = false;
         CoolCrab = false;
-        AutoSummon = false;
+        if (!Player.dead)
+            AutoSummon = false;
         if (!Player.controlUseItem)
         {
             grabbedFruit = null;
@@ -454,26 +455,6 @@ public class FargoPlayer : ModPlayer
     }
     public override void PreUpdateBuffs()
     {
-        /*
-        foreach (var potToggle in PotionToggleLoader.LoadedToggles.Values)
-        {
-            if (Player.HasBuff(potToggle.BuffID))
-                ActivePotions.Add(potToggle.BuffID);
-
-            if (!Player.GetPotionToggleValue(potToggle.ItemID))
-            {
-                Player.ClearBuff(potToggle.BuffID);
-                Player.buffImmune[potToggle.BuffID] = true;
-            }
-        }
-        */
-    }
-    public override void PostUpdateEquips()
-    {
-
-    }
-    public override void PostUpdateBuffs()
-    {
         if (FargoServerConfig.Instance.UnlimitedPotionBuffs is UnlimitedBuffSelections.On || (FargoServerConfig.Instance.UnlimitedPotionBuffs is UnlimitedBuffSelections.BossOnly && FargoUtils.AnyBossAlive()))
         {
             foreach (Item item in Player.bank.item)
@@ -513,6 +494,17 @@ public class FargoPlayer : ModPlayer
 
         PotionBagSystem.ApplyCoolerBuffs(Player);
     }
+    public override void PostUpdateEquips()
+    {
+        if (AutoSummonCD-- == 0)
+        {
+            AutoSummoner.TryAutoSummoner(Player);
+        }
+    }
+    public override void PostUpdateBuffs()
+    {
+
+    }
     public override void DrawEffects(PlayerDrawSet drawInfo, ref float r, ref float g, ref float b, ref float a, ref bool fullBright)
     {
         if (bigSuck && drawInfo.shadow == 0)
@@ -523,15 +515,14 @@ public class FargoPlayer : ModPlayer
             drawInfo.DustCache.Add(d.dustIndex);
         }
     }
-    public override void PreUpdateMovement()
+    public override void OnRespawn()
     {
-        AutoSummoner.TryAutoSummoner(Player);
+        AutoSummonCD = 30;
     }
     public override void UpdateDead()
     {
         ResetEffects();
         StationSoundCooldown = 0;
-        AutoSummonCD = 0;
         if (FargoClientConfig.Instance.MultiplayerDeathSpectate && Player.dead && Main.netMode != NetmodeID.SinglePlayer && Main.player.Any(p => p != null && !p.dead && !p.ghost))
         {
             Spectate();
@@ -788,6 +779,13 @@ public class FargoPlayer : ModPlayer
                     Player.ItemCheck();
             }
         }
+    }
+
+    public override bool CanUseItem(Item item)
+    {
+        if (grabbedFruit != null)
+            return false;
+        return base.CanUseItem(item);
     }
 
     public override void PostBuyItem(NPC vendor, Item[] shopInventory, Item item)

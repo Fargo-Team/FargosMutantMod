@@ -1182,24 +1182,19 @@ MatthewVanity: {
 	// Tooltip: "'Might bite'"
 }
 
-LumberHat: {
-	DisplayName: Chapéu do Lenhador
-	Tooltip: ""
+LumberJackHat: {
+	// DisplayName: LumberJack's Hat
+	// Tooltip: ""
 }
 
-LumberjackBody: {
-	DisplayName: Corpo do Lenhador
-	Tooltip: ""
+LumberJackBody: {
+	// DisplayName: LumberJack's Shirt
+	// Tooltip: ""
 }
 
-LumberjackMask: {
-	DisplayName: Máscara do Lenhador
-	Tooltip: ""
-}
-
-LumberjackPants: {
-	DisplayName: Calçass do Lenhador
-	Tooltip: ""
+LumberJackPants: {
+	// DisplayName: LumberJack's Pants
+	// Tooltip: ""
 }
 
 LumberJaxe: {
@@ -1692,24 +1687,4 @@ PolyphemicLens: {
 StomachMouthVest: {
 	// DisplayName: Stomach Mouth Vest
 	// Tooltip: "'Will bite'"
-}
-
-LumberjackHat: {
-	// DisplayName: Lumberjack Hat
-	// Tooltip: ""
-}
-
-LumberJackBody: {
-	// DisplayName: Lumber Jack Body
-	// Tooltip: ""
-}
-
-LumberJackHat: {
-	// DisplayName: Lumber Jack Hat
-	// Tooltip: ""
-}
-
-LumberJackPants: {
-	// DisplayName: Lumber Jack Pants
-	// Tooltip: ""
 }

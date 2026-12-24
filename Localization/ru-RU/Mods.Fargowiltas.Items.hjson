@@ -1117,24 +1117,19 @@ MatthewVanity: {
 	Tooltip: «Кусается»
 }
 
-LumberHat: {
-	DisplayName: Шапка ДревоБилла
-	Tooltip: ""
+LumberJackHat: {
+	// DisplayName: LumberJack's Hat
+	// Tooltip: ""
 }
 
-LumberjackBody: {
-	DisplayName: Рубашка древопила
-	Tooltip: ""
+LumberJackBody: {
+	// DisplayName: LumberJack's Shirt
+	// Tooltip: ""
 }
 
-LumberjackMask: {
-	DisplayName: Маска древопила
-	Tooltip: ""
-}
-
-LumberjackPants: {
-	DisplayName: Штаны древопила
-	Tooltip: ""
+LumberJackPants: {
+	// DisplayName: LumberJack's Pants
+	// Tooltip: ""
 }
 
 LumberJaxe: {
@@ -1632,24 +1627,4 @@ PolyphemicLens: {
 StomachMouthVest: {
 	// DisplayName: Stomach Mouth Vest
 	// Tooltip: "'Will bite'"
-}
-
-LumberjackHat: {
-	// DisplayName: Lumberjack Hat
-	// Tooltip: ""
-}
-
-LumberJackBody: {
-	// DisplayName: Lumber Jack Body
-	// Tooltip: ""
-}
-
-LumberJackHat: {
-	// DisplayName: Lumber Jack Hat
-	// Tooltip: ""
-}
-
-LumberJackPants: {
-	// DisplayName: Lumber Jack Pants
-	// Tooltip: ""
 }

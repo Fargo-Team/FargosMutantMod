@@ -1632,3 +1632,5 @@ ShimmerDowser: {
 	Tooltip: 手持时，距离[s:Fargowiltas/Shimmer]以太湖越近，振动越剧烈、光芒越明亮
 	NoShimmer: "[c/AAAAAA:[这根探测杖似乎感受不到] [s:Fargowiltas/Shimmer] [c/AAAAAA:这个世界的以太……][c/AAAAAA:]]"
 }
+
+// SpawnBooster.ConditionTooltip: Buff icon turns purple when spawn conditions are met

@@ -1631,3 +1631,5 @@ ShimmerDowser: {
 	Tooltip: Удерживайте в руках, чтобы искать [s:Fargowiltas/Shimmer] эфир. Вибрирует и ярко светится, если вы приближаетесь к нему
 	NoShimmer: "[c/AAAAAA:[Кажется, лоза не может найти] [s:Fargowiltas/Shimmer] [c/AAAAAA:эфир в этом мире...][c/AAAAAA:]]"
 }
+
+// SpawnBooster.ConditionTooltip: Buff icon turns purple when spawn conditions are met

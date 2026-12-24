@@ -4,6 +4,7 @@ using Fargowiltas.Content.Items.Summons.Deviantt;
 using Fargowiltas.Content.Items.Tiles;
 using Fargowiltas.Content.NPCs.AbominationnNPC;
 using Fargowiltas.Content.NPCs.DevianttNPC.Vanity;
+using Fargowiltas.Content.NPCs.LumberJackNPC;
 using Fargowiltas.Content.NPCs.MutantNPC;
 using Fargowiltas.Content.Projectiles;
 using Fargowiltas.Content.UI.Emotes;

@@ -34,8 +34,13 @@ public class LumberJaxe : ModItem
         if (Main.myPlayer == player.whoAmI)
         {
             //player.head and etc only check armor slots due to probably update order bullshit, so vanity slots are also checked directly
-            if (((player.head == EquipLoader.GetEquipSlot(Mod, "LumberjackMask", EquipType.Head) || player.head == EquipLoader.GetEquipSlot(Mod, "LumberHat", EquipType.Head)) && player.body == EquipLoader.GetEquipSlot(Mod, "LumberjackBody", EquipType.Body) && player.legs == EquipLoader.GetEquipSlot(Mod, "LumberjackPants", EquipType.Legs)) 
-                || ((player.armor[10].headSlot == EquipLoader.GetEquipSlot(Mod, "LumberjackMask", EquipType.Head) || player.armor[10].headSlot == EquipLoader.GetEquipSlot(Mod, "LumberHat", EquipType.Head)) && player.armor[11].bodySlot == EquipLoader.GetEquipSlot(Mod, "LumberjackBody", EquipType.Body) && player.armor[12].legSlot == EquipLoader.GetEquipSlot(Mod, "LumberjackPants", EquipType.Legs)))
+            int headID = EquipLoader.GetEquipSlot(Mod, "LumberjackHat", EquipType.Head);
+            int bodyID = EquipLoader.GetEquipSlot(Mod, "LumberjackBody", EquipType.Body);
+            int legID = EquipLoader.GetEquipSlot(Mod, "LumberjackPants", EquipType.Legs);
+            bool head = player.head == headID || player.armor[10].headSlot == headID;
+            bool body = player.body == bodyID || player.armor[11].bodySlot == bodyID;
+            bool legs = player.legs == legID || player.armor[12].legSlot == legID;
+            if (head && body && legs)
             {
                 ModContent.GetInstance<LumberjaxeAchievement>().Condition.Complete();
             }

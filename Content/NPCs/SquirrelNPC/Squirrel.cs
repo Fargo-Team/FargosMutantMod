@@ -4,6 +4,7 @@ using Fargowiltas.Content.Achievements;
 using Fargowiltas.Content.Items.CaughtNPCs;
 using Fargowiltas.Content.Items.Misc;
 using Fargowiltas.Content.Items.Tiles;
+using Fargowiltas.Content.NPCs.LumberJackNPC;
 using Fargowiltas.Content.UI.Emotes;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;

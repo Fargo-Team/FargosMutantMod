@@ -1627,10 +1627,30 @@ Fintail: {
 
 PolyphemicLens: {
 	// DisplayName: Polyphemic Lens
-	// Tooltip: "''"
+	// Tooltip: ""
 }
 
 StomachMouthVest: {
 	// DisplayName: Stomach Mouth Vest
 	// Tooltip: "'Will bite'"
+}
+
+LumberjackHat: {
+	// DisplayName: Lumberjack Hat
+	// Tooltip: ""
+}
+
+LumberJackBody: {
+	// DisplayName: Lumber Jack Body
+	// Tooltip: ""
+}
+
+LumberJackHat: {
+	// DisplayName: Lumber Jack Hat
+	// Tooltip: ""
+}
+
+LumberJackPants: {
+	// DisplayName: Lumber Jack Pants
+	// Tooltip: ""
 }

@@ -1,10 +1,11 @@
 ﻿using Terraria.ID;
 using Terraria.ModLoader;
 
-namespace Fargowiltas.Content.Items.Vanity;
+namespace Fargowiltas.Content.NPCs.LumberJackNPC.Vanity;
 
+[LegacyName("LumberjackPants")]
 [AutoloadEquip(EquipType.Legs)]
-public class LumberjackPants : ModItem
+public class LumberJackPants : ModItem
 {
     public override void SetDefaults()
     {

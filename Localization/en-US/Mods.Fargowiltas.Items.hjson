@@ -1117,23 +1117,18 @@ MatthewVanity: {
 	Tooltip: "'Might bite'"
 }
 
-LumberHat: {
-	DisplayName: Lumberjack's Hat
+LumberJackHat: {
+	DisplayName: LumberJack's Hat
 	Tooltip: ""
 }
 
-LumberjackBody: {
-	DisplayName: Lumberjack Body
+LumberJackBody: {
+	DisplayName: LumberJack's Shirt
 	Tooltip: ""
 }
 
-LumberjackMask: {
-	DisplayName: Lumberjack Mask
-	Tooltip: ""
-}
-
-LumberjackPants: {
-	DisplayName: Lumberjack Pants
+LumberJackPants: {
+	DisplayName: LumberJack's Pants
 	Tooltip: ""
 }
 

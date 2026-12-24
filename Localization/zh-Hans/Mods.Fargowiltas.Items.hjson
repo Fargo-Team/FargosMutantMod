@@ -1139,21 +1139,6 @@ LumberjackPants: {
 	Tooltip: ""
 }
 
-MutantBody: {
-	DisplayName: 远古突变躯体
-	Tooltip: ""
-}
-
-MutantMask: {
-	DisplayName: 远古突变面具
-	Tooltip: ""
-}
-
-MutantPants: {
-	DisplayName: 远古突变裤
-	Tooltip: ""
-}
-
 LumberJaxe: {
 	DisplayName: 伐木斧
 	Tooltip:
@@ -1634,3 +1619,18 @@ ShimmerDowser: {
 }
 
 // SpawnBooster.ConditionTooltip: Buff icon turns purple when spawn conditions are met
+
+Fintail: {
+	// DisplayName: Fintail
+	// Tooltip: ""
+}
+
+PolyphemicLens: {
+	// DisplayName: Polyphemic Lens
+	// Tooltip: "''"
+}
+
+StomachMouthVest: {
+	// DisplayName: Stomach Mouth Vest
+	// Tooltip: "'Will bite'"
+}

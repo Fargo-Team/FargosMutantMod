@@ -5,7 +5,7 @@ using Fargowiltas.Content.Buffs;
 using Fargowiltas.Content.Dusts;
 using Fargowiltas.Content.Items;
 using Fargowiltas.Content.Items.Misc;
-using Fargowiltas.Content.Items.Vanity;
+using Fargowiltas.Content.NPCs.MutantNPC.Vanity;
 using Fargowiltas.Content.UI;
 using Fargowiltas.Content.UI.PotionBag;
 using Fargowiltas.Content.UI.StatSheet;
@@ -793,6 +793,7 @@ public class FargoPlayer : ModPlayer
 
     }
 
+    /*
     public override IEnumerable<Item> AddStartingItems(bool mediumCoreDeath)
     {
         static Item createItem(int type)
@@ -800,26 +801,8 @@ public class FargoPlayer : ModPlayer
             Item i = new(type);
             return i;
         }
-
-        bool midnight = Player.name.Equals("midnight", StringComparison.OrdinalIgnoreCase);
-        midnight |= Player.name.Equals("midnight.", StringComparison.OrdinalIgnoreCase);
-        midnight |= Player.name.Equals("midnight295", StringComparison.OrdinalIgnoreCase);
-        midnight |= Player.name.Equals("midnight295.", StringComparison.OrdinalIgnoreCase);
-
-        if (!mediumCoreDeath && midnight)
-        {
-            yield return createItem(ModContent.ItemType<MutantPants>());
-            yield return createItem(ModContent.ItemType<MutantBody>());
-            yield return createItem(ModContent.ItemType<MutantMask>());
-        }
-
-        /*
-        if (!mediumCoreDeath && Player.name.Contains("javyz", StringComparison.OrdinalIgnoreCase))
-        {
-            yield return createItem(ItemType<CrabSizedGlasses>());
-        }
-        */
     }
+    */
 
     public override void AnglerQuestReward(float rareMultiplier, List<Item> rewardItems)
     {

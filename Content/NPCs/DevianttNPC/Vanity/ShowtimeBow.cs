@@ -18,7 +18,7 @@ public class ShowtimeBow : ModItem
 
         Player player = drawInfo.drawPlayer;
         float yOffset = Main.OffsetsPlayerHeadgear[player.bodyFrame.Y / player.bodyFrame.Height].Y;
-        Vector2 offset = new(14 * -player.direction, (-4 + yOffset) * player.gravDir);
+        Vector2 offset = new(10 * -player.direction, (-4 + yOffset) * player.gravDir);
         drawInfo.DrawDataCache.Add(drawData with { position = drawData.position + offset, sourceRect = rect, origin = origin });
         return false;
     }

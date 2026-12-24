@@ -1617,7 +1617,7 @@ ShimmerDowser: {
 	NoShimmer: "[c/AAAAAA:[Кажется, лоза не может найти] [s:Fargowiltas/Shimmer] [c/AAAAAA:эфир в этом мире...][c/AAAAAA:]]"
 }
 
-// SpawnBooster.ConditionTooltip: Buff icon turns purple when spawn conditions are met
+SpawnBooster.ConditionTooltip: Иконка эффекта становится фиолетовой, когда соблюдены условия появления существа
 
 Fintail: {
 	// DisplayName: Fintail

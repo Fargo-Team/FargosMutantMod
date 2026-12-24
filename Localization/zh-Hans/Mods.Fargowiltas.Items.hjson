@@ -1618,39 +1618,35 @@ ShimmerDowser: {
 	NoShimmer: "[c/AAAAAA:[这根探测杖似乎感受不到] [s:Fargowiltas/Shimmer] [c/AAAAAA:这个世界的以太……][c/AAAAAA:]]"
 }
 
-// SpawnBooster.ConditionTooltip: Buff icon turns purple when spawn conditions are met
+SpawnBooster.ConditionTooltip: 满足生成条件时，增益图标变为紫色
 
 Fintail: {
-	// DisplayName: Fintail
-	// Tooltip: ""
+	DisplayName: 鳍尾
+	Tooltip: ""
 }
 
 PolyphemicLens: {
-	// DisplayName: Polyphemic Lens
-	// Tooltip: ""
+	DisplayName: 独眼之瞳
+	Tooltip: ""
 }
 
 StomachMouthVest: {
-	// DisplayName: Stomach Mouth Vest
-	// Tooltip: "'Will bite'"
+	DisplayName: 胃口背心
+	Tooltip: "会咬人"
 }
 
 LumberjackHat: {
-	// DisplayName: Lumberjack Hat
-	// Tooltip: ""
+	DisplayName: 伐木工帽
+	Tooltip: ""
 }
 
 LumberJackBody: {
-	// DisplayName: Lumber Jack Body
-	// Tooltip: ""
+	DisplayName: 伐木工上衣
+	Tooltip: ""
 }
 
-LumberJackHat: {
-	// DisplayName: Lumber Jack Hat
-	// Tooltip: ""
-}
 
 LumberJackPants: {
-	// DisplayName: Lumber Jack Pants
-	// Tooltip: ""
+	DisplayName: 伐木工裤
+	Tooltip: ""
 }

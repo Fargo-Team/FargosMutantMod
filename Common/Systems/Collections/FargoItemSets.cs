@@ -13,10 +13,9 @@ namespace Fargowiltas.Common.Systems.Collections;
 [ReinitializeDuringResizeArrays]
 public static class FargoItemSets
 {
-    public static SetFactory ItemFactory = new(ItemLoader.ItemCount, "Fargowiltas/ItemID", Search);
-    public static IdDictionary Search = IdDictionary.Create<ItemID, int>();
-
-    public static bool[] MechanicalAccessory = ItemFactory.CreateBoolSet(false,
+    public static bool[] IsMechanicalAccessory = ItemID.Sets.Factory.CreateNamedSet("IsMechanicalAccessory")
+        .Description("Used to determine which mechanical accessories to place a 'Works in Piggy Bank' tooltip on")
+        .RegisterBoolSet(false,
         ItemID.MechanicalLens,
         ItemID.WireKite,
         //ItemID.Ruler,
@@ -35,7 +34,9 @@ public static class FargoItemSets
         ItemID.DontHurtNatureBookInactive,
         ItemID.LucyTheAxe);
 
-    public static bool[] InfoAccessory = ItemFactory.CreateBoolSet(false,
+    public static bool[] IsInfoAccessory = ItemID.Sets.Factory.CreateNamedSet("IsInfoAccessory")
+        .Description("Used to determine which info accessories to place a 'Works in Piggy Bank' tooltip on")
+        .RegisterBoolSet(false,
         ItemID.CopperWatch,
         ItemID.TinWatch,
         ItemID.SilverWatch,
@@ -64,12 +65,12 @@ public static class FargoItemSets
         ItemID.FishFinder,
         ItemID.REK);
 
-    public static List<int>[] ShimmerTransformsFromItem = ItemFactory.CreateCustomSet<List<int>>(null);
+    public static List<int>[] ShimmerTransformsFromItem = ItemID.Sets.Factory.CreateCustomSet<List<int>>(null);
 
-    public static bool[] HerbFertilizerItem = ItemFactory.CreateBoolSet(HerbFertilizer.ValidItems.ToArray());
+    public static bool[] HerbFertilizerItem = ItemID.Sets.Factory.CreateBoolSet(HerbFertilizer.ValidItems.ToArray());
 
 
-    public static DupeType[] DuplicatableItems = ItemFactory.CreateCustomSet<DupeType>(DupeType.NotDupable,
+    public static DupeType[] DuplicatableItems = ItemID.Sets.Factory.CreateCustomSet<DupeType>(DupeType.NotDupable,
         ItemID.CellPhone, DupeType.MaterialsDupable,
         ItemID.PDA, DupeType.MaterialsDupable,
         ItemID.GPS, DupeType.MaterialsDupable,
@@ -154,7 +155,7 @@ public static class FargoItemSets
 
     public static Dictionary<int, List<int>> DuplicatableRecipes = [];
 
-    public static bool[] NonBuffPotion = ItemFactory.CreateBoolSet(false,
+    public static bool[] NonBuffPotion = ItemID.Sets.Factory.CreateBoolSet(false,
         ItemID.RecallPotion,
         ItemID.PotionOfReturn,
         ItemID.WormholePotion,
@@ -162,128 +163,16 @@ public static class FargoItemSets
         ItemType<BlackHolePotion>());
 
     //public static bool[] PotionCannotBeInfinite;
-    public static int[] BuffStation = ItemFactory.CreateIntSet(-1,
+    public static int[] BuffStation = ItemID.Sets.Factory.CreateIntSet(-1,
         ItemID.SharpeningStation, BuffID.Sharpened,
         ItemID.AmmoBox, BuffID.AmmoBox,
         ItemID.CrystalBall, BuffID.Clairvoyance,
         ItemID.BewitchingTable, BuffID.Bewitched,
         ItemID.WarTable, BuffID.WarTable);
-    public static List<ShopTooltip>[] RegisteredShopTooltips = ItemFactory.CreateCustomSet<List<ShopTooltip>>(null);
+    public static List<ShopTooltip>[] RegisteredShopTooltips = ItemID.Sets.Factory.CreateCustomSet<List<ShopTooltip>>(null);
 
-    public static int[] SacrificeCountDefault = Squirrel.SetDefaultSacrificeCount(ItemFactory);
-    public static bool[] HardmodeSacrifice = ItemFactory.CreateBoolSet(false,
-        ItemID.DualHook,
-        ItemID.MagicDagger,
-        ItemID.PhilosophersStone,
-        ItemID.TitanGlove,
-        ItemID.StarCloak,
-        ItemID.CrossNecklace,
-
-        // ice mimic
-        ItemID.Frostbrand,
-        ItemID.IceBow,
-        ItemID.FlowerofFrost,
-
-        // corrupt mimic
-        ItemID.ClingerStaff,
-        ItemID.DartRifle,
-        ItemID.ChainGuillotines,
-        ItemID.PutridScent,
-        ItemID.WormHook,
-
-        // crimson mimic
-        ItemID.SoulDrain,
-        ItemID.DartPistol,
-        ItemID.FetidBaghnakhs,
-        ItemID.FleshKnuckles,
-        ItemID.TendonHook,
-
-        // hallowed mimic
-        ItemID.DaedalusStormbow,
-        ItemID.FlyingKnife,
-        ItemID.CrystalVileShard,
-        ItemID.IlluminantHook,
-
-        // queenie
-        ItemID.CrystalNinjaHelmet,
-        ItemID.CrystalNinjaChestplate,
-        ItemID.CrystalNinjaLeggings,
-        ItemID.Smolstar,
-        ItemID.QueenSlimeMountSaddle,
-        ItemID.QueenSlimeHook,
-
-        // plantera
-        ItemID.GrenadeLauncher,
-        ItemID.VenusMagnum,
-        ItemID.NettleBurst,
-        ItemID.LeafBlower,
-        ItemID.FlowerPow,
-        ItemID.WaspGun,
-        ItemID.Seedler,
-        ItemID.PygmyStaff,
-        ItemID.ThornHook,
-
-        // golem
-        ItemID.Stynger,
-        ItemID.PossessedHatchet,
-        ItemID.SunStone,
-        ItemID.EyeoftheGolem,
-        ItemID.HeatRay,
-        ItemID.StaffofEarth,
-        ItemID.GolemFist,
-
-        // oger
-        ItemID.BookStaff, // tome of infinite wisdom
-        ItemID.DD2PhoenixBow, // phantom phoenix
-        ItemID.DD2SquireDemonSword, // brand of the inferno
-        ItemID.MonkStaffT1, // sleepy octopod
-        ItemID.MonkStaffT2, // gassy glaive
-
-        // betsy
-        ItemID.DD2BetsyBow, // aerial bane
-        ItemID.DD2SquireBetsySword, // flying dragon
-        ItemID.MonkStaffT3, // sky dragons fury
-        ItemID.ApprenticeStaffT3, // betsy's wrath
-
-        // eol
-        ItemID.FairyQueenMagicItem, // nightglow
-        ItemID.PiercingStarlight,
-        ItemID.RainbowWhip,
-        ItemID.FairyQueenRangedItem, // eventide
-
-        // duke
-        ItemID.Flairon,
-        ItemID.BubbleGun,
-        ItemID.RazorbladeTyphoon,
-        ItemID.TempestStaff,
-        ItemID.Tsunami,
-
-        // enemy drops
-        ItemID.BeamSword,
-        ItemID.Marrow,
-        ItemID.Uzi,
-        ItemID.UnholyTrident,
-        ItemID.IceSickle,
-        ItemID.FrostStaff,
-        // dungeon
-        ItemID.Keybrand,
-        ItemID.ShadowbeamStaff,
-        ItemID.SpectreStaff,
-        ItemID.InfernoFork,
-        ItemID.RocketLauncher,
-        ItemID.SniperRifle,
-        ItemID.ShadowJoustingLance,
-        ItemID.TacticalShotgun,
-        ItemID.PaladinsHammer,
-        ItemID.MagnetSphere,
-        ItemID.MaceWhip,
-
-        // materials
-        ItemID.TurtleShell,
-        ItemID.UnicornHorn);
-
-    public static bool[] TreeTreasureObtainable = ItemFactory.CreateBoolSet(false);
-    public static bool[] ChizardHats = ItemFactory.CreateBoolSet(false, ItemID.GreenCap,
+    public static bool[] TreeTreasureObtainable = ItemID.Sets.Factory.CreateBoolSet(false);
+    public static bool[] ChizardHats = ItemID.Sets.Factory.CreateBoolSet(false, ItemID.GreenCap,
         ItemID.PharaohsMask,
         ItemID.CenxsTiara,
         ItemID.DevilHorns,

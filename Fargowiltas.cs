@@ -705,7 +705,7 @@ public class Fargowiltas : Mod
                         bool broadcast = reader.ReadBoolean();
                         player.SetPotionToggleValue(itemID, togglebool);
 
-                        if (Main.netMode == NetmodeID.Server) // broadcast to other clients
+                        if (Main.netMode == NetmodeID.Server && broadcast) // broadcast to other clients
                         {
                             ModPacket packet = Fargowiltas.Instance.GetPacket();
 

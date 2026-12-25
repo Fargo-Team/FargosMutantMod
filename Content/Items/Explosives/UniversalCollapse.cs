@@ -193,6 +193,13 @@ public class UniversalCollapseBomb : ModProjectile
         }
     }
 
+    public override bool TileCollideStyle(ref int width, ref int height, ref bool fallThrough, ref Vector2 hitboxCenterFrac)
+    {
+        width = 30; //these must be smaller than 32x32 to prevent clipping through blocks below the player 
+        height = 30;
+        return base.TileCollideStyle(ref width, ref height, ref fallThrough, ref hitboxCenterFrac);
+    }
+
     public override bool PreDraw(ref Color lightColor)
     {
         Texture2D texture = TextureAssets.Projectile[Type].Value;

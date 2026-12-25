@@ -55,8 +55,8 @@ InstaBridge: {
 	DisplayName: 速建平台
 	Tooltip:
 		'''
-		在光标位置生成一座长度不限的平台桥
-		不会破坏任何物块，碰到实心物块时停止
+		在光标位置生成一座无限长度的平台桥
+		碰到实心物块时停止，并返还少于配方数量的未放置平台
 		'''
 }
 
@@ -64,8 +64,8 @@ InstaTrack: {
 	DisplayName: 速建轨道
 	Tooltip:
 		'''
-		在光标位置生成一条长度不限的矿车轨道
-		不会破坏任何物块，碰到实心物块时停止
+		在光标位置生成一条无限长度的矿车轨道
+		碰到实心物块时停止，并返还少于配方数量的未放置轨道
 		'''
 }
 
@@ -93,8 +93,8 @@ MiniInstaBridge: {
 	DisplayName: 迷你速建平台
 	Tooltip:
 		'''
-		在光标位置生成一座最长400格的平台桥
-		不会破坏任何物块，碰到实心物块时停止
+		在光标位置生成一座平台桥
+		碰到实心物块时停止，并返还少于配方数量的未放置平台
 		'''
 }
 
@@ -102,8 +102,8 @@ ObsidianInstaBridge: {
 	DisplayName: 黑曜石速建平台
 	Tooltip:
 		'''
-		在光标位置生成一座长度不限的黑曜石平台桥
-		不会破坏任何物块，碰到实心物块时停止
+		在光标位置生成一座无限长度的黑曜石平台桥
+		碰到实心物块时停止，并返还少于配方数量的未放置平台
 		'''
 }
 
@@ -1120,8 +1120,8 @@ MatthewVanity: {
 }
 
 LumberJackHat: {
-	// DisplayName: LumberJack's Hat
-	// Tooltip: ""
+	DisplayName: 伐木工帽
+	Tooltip: ""
 }
 
 LumberJackBody: {
@@ -1368,7 +1368,7 @@ MiniDirtInstaBridge: {
 	Tooltip:
 		'''
 		在光标处建造一条小型泥土平台
-		不会破坏任何方块
+		碰到实心物块时停止，并返还少于配方数量的未放置泥土
 		'''
 }
 
@@ -1557,7 +1557,7 @@ MiniObsidianInstaBridge: {
 	Tooltip:
 		'''
 		在光标位置生成一座黑曜石平台桥
-		不会破坏任何物块，碰到实心物块时停止
+		碰到实心物块时停止，并返还少于配方数量的未放置泥土
 		'''
 }
 
@@ -1576,6 +1576,7 @@ WarHorn: {
 		'''
 		左键单击切换大幅提高生成率
 		右键单击切换大幅降低生成率
+		事件期间效果减弱
 		无法与以下物品叠加：[i:BattlePotion][i:CalmingPotion][i:WaterCandle][i:PeaceCandle][i:Fargowiltas/BattleCry]
 		也可以在物品栏中右键单击该物品来切换模式
 		'''

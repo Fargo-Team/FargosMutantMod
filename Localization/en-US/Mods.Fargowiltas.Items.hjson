@@ -54,8 +54,8 @@ InstaBridge: {
 	DisplayName: Instabridge
 	Tooltip:
 		'''
-		Creates a bridge of platforms at your cursor with no length limit
-		Will not break any blocks and stops when it hits a solid block
+		Creates an infinitely long bridge of platforms at your cursor
+		Stops when it hits a solid block, and refunds any platforms it cannot place
 		'''
 }
 
@@ -63,8 +63,8 @@ InstaTrack: {
 	DisplayName: Instatrack
 	Tooltip:
 		'''
-		Creates a minecart track at your cursor with no length limit
-		Will not break any blocks and stops when it hits a solid block
+		Creates an infinitely long minecart track at your cursor
+		Stops when it hits a solid block, and refunds any tracks it cannot place
 		'''
 }
 
@@ -92,8 +92,8 @@ MiniInstaBridge: {
 	DisplayName: Mini Instabridge
 	Tooltip:
 		'''
-		Creates an up to 400 tile long bridge of platforms at your cursor
-		Will not break any blocks and stops when it hits a solid block
+		Creates a long bridge of platforms at your cursor
+		Stops when it hits a solid block, and refunds any platforms it cannot place
 		'''
 }
 
@@ -101,8 +101,8 @@ ObsidianInstaBridge: {
 	DisplayName: Obsidian Instabridge
 	Tooltip:
 		'''
-		Creates a bridge of obsidian platforms at your cursor with no length limit
-		Will not break any blocks and stops when it hits a solid block
+		Creates an infinitely long bridge of obsidian platforms at your cursor
+		Stops when it hits a solid block, and refunds any platforms it cannot place
 		'''
 }
 
@@ -1366,7 +1366,7 @@ MiniDirtInstaBridge: {
 	Tooltip:
 		'''
 		Creates a small bridge of dirt at your cursor
-		Will not break any blocks
+		Stops when it hits a solid block, and refunds any dirt it cannot place
 		'''
 }
 
@@ -1555,7 +1555,7 @@ MiniObsidianInstaBridge: {
 	Tooltip:
 		'''
 		Creates a long bridge of obsidian platforms at your cursor
-		Will not break any blocks and stops when it hits a solid block
+		Stops when it hits a solid block, and refunds any platforms it cannot place
 		'''
 }
 

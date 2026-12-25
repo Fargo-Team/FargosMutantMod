@@ -1,9 +1,11 @@
 ﻿using Fargowiltas.Common.Configs;
 using Fargowiltas.Common.Systems;
+using Fargowiltas.Content.Items.Tiles;
 using Fargowiltas.Content.Projectiles.Explosives;
 using Microsoft.Xna.Framework;
 using System;
 using Terraria;
+using Terraria.Audio;
 using Terraria.DataStructures;
 using Terraria.ID;
 using Terraria.ModLoader;
@@ -55,7 +57,7 @@ public class MiniObsidianInstaBridge : ModItem
             InstaVisual.DrawOrigin origin = side > 0 ? InstaVisual.DrawOrigin.Left : InstaVisual.DrawOrigin.Right;
             if (side == -1)
                 mouse.X += side * 16;
-            InstaVisual.DrawInstaVisual(player, mouse, new(1000, 1), origin);
+            InstaVisual.DrawInstaVisual(player, mouse, new(200, 1), origin);
         }
     }
 
@@ -71,10 +73,83 @@ public class MiniObsidianInstaBridge : ModItem
     public override void AddRecipes()
     {
         CreateRecipe()
-            .AddIngredient(ItemID.Dynamite)
-            .AddIngredient(ItemID.ObsidianPlatform, 100)
+            .AddIngredient(ItemID.ObsidianPlatform, 200)
             .AddIngredient(ItemID.FallenStar)
-            .AddTile(TileID.Anvils)
+            .AddTile(TileID.WorkBenches)
             .Register();
+    }
+}
+public class MiniObsInstaBridgeProj : ModProjectile
+{
+    public override string Texture => "Fargowiltas/Content/Items/Explosives/MiniObsidianInstaBridge";
+    public override void SetDefaults()
+    {
+        Projectile.width = 20;
+        Projectile.height = 36;
+        Projectile.aiStyle = ProjAIStyleID.Explosive;
+        Projectile.friendly = true;
+        Projectile.penetrate = -1;
+        Projectile.timeLeft = 1;
+    }
+
+    public override bool? CanDamage()
+    {
+        return false;
+    }
+
+    public override void OnKill(int timeLeft)
+    {
+        Vector2 position = Projectile.Center;
+        SoundEngine.PlaySound(SoundID.Item14, position);
+
+        if (Main.netMode == NetmodeID.MultiplayerClient)
+        {
+            return;
+        }
+
+        // All the way across
+        const int length = 200;
+        bool goLeft = Projectile.Center.X < Main.player[Projectile.owner].Center.X;
+        int min = 0;
+        int max = length;
+
+        for (int x = min; x < max; x++)
+        {
+            int xPos = goLeft ? -x : x;
+            int xPosition = (int)(xPos + position.X / 16.0f);
+            int yPosition = (int)(position.Y / 16.0f);
+
+            if (xPosition < 0 || xPosition >= Main.maxTilesX || yPosition < 0 || yPosition >= Main.maxTilesY)
+                continue;
+
+            Tile tile = Main.tile[xPosition, yPosition];
+
+            if (tile == null)
+            {
+                continue;
+            }
+
+            if (FargoUtils.InstasCanDeleteTile(tile.TileType))
+            {
+                FargoGlobalTile.ClearEverything(xPosition, yPosition, false, true);
+            }
+            else if (x > min && tile.HasTile && Main.tileSolid[tile.TileType])
+            {
+                if (Projectile.owner == Main.myPlayer) //refund platforms if less than used to craft were placed
+                {
+                    int count = length - x;
+                    if (count > 0)
+                        Item.NewItem(Item.GetSource_NaturalSpawn(), Main.player[Projectile.owner].Hitbox, ItemID.ObsidianPlatform, count);
+                }
+                break;
+            }
+
+            // Spawn platforms
+            WorldGen.PlaceTile(xPosition, yPosition, TileID.Platforms, false, false, -1, 13);
+            NetMessage.SendTileSquare(-1, xPosition, yPosition, 1);
+        }
+
+        //int xx = goLeft ? -min - max : min;
+        //NetMessage.SendTileSquare(-1, (int)(xx + position.X / 16.0f), (int)(position.Y / 16.0f), max - min + 1, 1);
     }
 }

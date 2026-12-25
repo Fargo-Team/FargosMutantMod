@@ -154,6 +154,13 @@ public class GalacticReformerBomb : ModProjectile
         return base.OnTileCollide(oldVelocity);
     }
 
+    public override bool TileCollideStyle(ref int width, ref int height, ref bool fallThrough, ref Vector2 hitboxCenterFrac)
+    {
+        width = 30; //these must be smaller than 32x32 to prevent clipping through blocks below the player 
+        height = 30;
+        return base.TileCollideStyle(ref width, ref height, ref fallThrough, ref hitboxCenterFrac);
+    }
+
     private const int radius = 300; //bigger = boomer
 
     public override void OnKill(int timeLeft)

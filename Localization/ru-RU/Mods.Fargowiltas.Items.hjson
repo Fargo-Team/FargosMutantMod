@@ -1114,7 +1114,7 @@ Bloodress: {
 
 MatthewVanity: {
 	DisplayName: Дуглас
-	Tooltip: "«Кусается»"
+	Tooltip: "«Может укусить»"
 }
 
 LumberJackHat: {
@@ -1576,7 +1576,6 @@ WarHorn: {
 		Нажмите ЛКМ, чтобы увеличить скорость появления существ
 		Нажмите ПКМ, чтобы уменьшить скорость появления существ
 		Эффект слабее во время событий
-		Не складывается с [i:BattlePotion][i:CalmingPotion][i:WaterCandle][i:PeaceCandle][i:Fargowiltas/BattleCry]
 		Также режим можно переключить, нажав ПКМ по предмету в инвентаре
 		'''
 	War: Клич войны

@@ -3,6 +3,7 @@ using Fargowiltas.Content.Items.Tiles;
 using Fargowiltas.Content.NPCs.SquirrelNPC;
 using ReLogic.Reflection;
 using System.Collections.Generic;
+using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
 using static Fargowiltas.Content.Items.FargoGlobalItem;

@@ -1617,7 +1617,7 @@ MiniObsidianInstaBridge: {
 	/* Tooltip:
 		'''
 		Creates a long bridge of obsidian platforms at your cursor
-		Will not break any blocks and stops when it hits a solid block
+		Stops when it hits a solid block, and refunds any platforms it cannot place
 		''' */
 }
 

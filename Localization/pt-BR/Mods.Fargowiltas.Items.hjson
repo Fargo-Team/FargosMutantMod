@@ -1182,39 +1182,19 @@ MatthewVanity: {
 	// Tooltip: "'Might bite'"
 }
 
-LumberHat: {
-	DisplayName: Chapéu do Lenhador
-	Tooltip: ""
+LumberJackHat: {
+	// DisplayName: LumberJack's Hat
+	// Tooltip: ""
 }
 
-LumberjackBody: {
-	DisplayName: Corpo do Lenhador
-	Tooltip: ""
+LumberJackBody: {
+	// DisplayName: LumberJack's Shirt
+	// Tooltip: ""
 }
 
-LumberjackMask: {
-	DisplayName: Máscara do Lenhador
-	Tooltip: ""
-}
-
-LumberjackPants: {
-	DisplayName: Calçass do Lenhador
-	Tooltip: ""
-}
-
-MutantBody: {
-	DisplayName: Corpo do Mutant
-	Tooltip: ""
-}
-
-MutantMask: {
-	DisplayName: Máscara do Mutant
-	Tooltip: ""
-}
-
-MutantPants: {
-	DisplayName: Calçass do Mutant
-	Tooltip: ""
+LumberJackPants: {
+	// DisplayName: LumberJack's Pants
+	// Tooltip: ""
 }
 
 LumberJaxe: {
@@ -1690,4 +1670,21 @@ ShimmerDowser: {
 	// DisplayName: Aether Dowsing Rod
 	// Tooltip: When held, vibrates and glows brighter the closer you are to an [s:Fargowiltas/Shimmer] Aether Lake
 	// NoShimmer: "[c/AAAAAA:[It seems the rod can't sense] [s:Fargowiltas/Shimmer] [c/AAAAAA:The Aether in this world...][c/AAAAAA:]]"
+}
+
+// SpawnBooster.ConditionTooltip: Buff icon turns purple when spawn conditions are met
+
+Fintail: {
+	// DisplayName: Fintail
+	// Tooltip: ""
+}
+
+PolyphemicLens: {
+	// DisplayName: Polyphemic Lens
+	// Tooltip: ""
+}
+
+StomachMouthVest: {
+	// DisplayName: Stomach Mouth Vest
+	// Tooltip: "'Will bite'"
 }

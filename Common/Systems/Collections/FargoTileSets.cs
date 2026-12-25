@@ -8,17 +8,15 @@ namespace Fargowiltas.Common.Systems.Collections;
 [ReinitializeDuringResizeArrays]
 public static class FargoTileSets
 {
-    public static SetFactory TileFactory = new(TileLoader.TileCount, "Fargowiltas/TileID", Search);
-    public static IdDictionary Search = IdDictionary.Create<TileID, int>();
 
-    public static bool[] InstaCannotDestroy = TileFactory.CreateBoolSet(false);
-
-    public static bool[] DungeonTile = TileFactory.CreateBoolSet(false,
+    public static bool[] InstaCannotDestroy = TileID.Sets.Factory.CreateNamedSet(nameof(InstaCannotDestroy)).RegisterBoolSet();
+    public static bool[] DungeonTile = TileID.Sets.Factory.CreateBoolSet(false,
         TileID.BlueDungeonBrick,
         TileID.GreenDungeonBrick,
         TileID.PinkDungeonBrick);
 
-    public static bool[] HardmodeOre = TileFactory.CreateBoolSet(false,
+    public static bool[] HardmodeOre = TileID.Sets.Factory.CreateNamedSet(nameof(HardmodeOre))
+        .RegisterBoolSet(
         TileID.Cobalt,
         TileID.Palladium,
         TileID.Mythril,
@@ -26,10 +24,10 @@ public static class FargoTileSets
         TileID.Adamantite,
         TileID.Titanium);
 
-    public static bool[] EvilAltars = TileFactory.CreateBoolSet(false,
+    public static bool[] EvilAltars = TileID.Sets.Factory.CreateBoolSet(false,
         TileID.DemonAltar);
 
-    public static int[] BuffStationTileToItem = TileFactory.CreateIntSet(-1,
+    public static int[] BuffStationTileToItem = TileID.Sets.Factory.CreateIntSet(-1,
         TileID.SharpeningStation, ItemID.SharpeningStation,
         TileID.AmmoBox, ItemID.AmmoBox,
         TileID.CrystalBall, ItemID.CrystalBall,
@@ -48,7 +46,7 @@ public class FargoTileToItemSetSystem : ModSystem
         int[] bSTileToItem = FargoTileSets.BuffStationTileToItem;
         if (buffStation.Length - buffStation.Count(-1) == bSTileToItem.Length - bSTileToItem.Count(-1))
             return;
-        int[] ItemToTile = FargoItemSets.ItemFactory.CreateIntSet(-1);
+        int[] ItemToTile = ItemID.Sets.Factory.CreateIntSet(-1);
         for (int i = 0; i < bSTileToItem.Length; i++)
         {
             if (bSTileToItem[i] != -1)

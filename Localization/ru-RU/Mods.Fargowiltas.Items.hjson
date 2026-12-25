@@ -1117,39 +1117,19 @@ MatthewVanity: {
 	Tooltip: «Кусается»
 }
 
-LumberHat: {
-	DisplayName: Шапка ДревоБилла
-	Tooltip: ""
+LumberJackHat: {
+	// DisplayName: LumberJack's Hat
+	// Tooltip: ""
 }
 
-LumberjackBody: {
-	DisplayName: Рубашка древопила
-	Tooltip: ""
+LumberJackBody: {
+	// DisplayName: LumberJack's Shirt
+	// Tooltip: ""
 }
 
-LumberjackMask: {
-	DisplayName: Маска древопила
-	Tooltip: ""
-}
-
-LumberjackPants: {
-	DisplayName: Штаны древопила
-	Tooltip: ""
-}
-
-MutantBody: {
-	DisplayName: Древнее тело Мутанта
-	Tooltip: ""
-}
-
-MutantMask: {
-	DisplayName: Древняя маска Мутанта
-	Tooltip: ""
-}
-
-MutantPants: {
-	DisplayName: Древние штаны Мутанта
-	Tooltip: ""
+LumberJackPants: {
+	// DisplayName: LumberJack's Pants
+	// Tooltip: ""
 }
 
 LumberJaxe: {
@@ -1630,4 +1610,21 @@ ShimmerDowser: {
 	DisplayName: Лоза для поиска эфира
 	Tooltip: Удерживайте в руках, чтобы искать [s:Fargowiltas/Shimmer] эфир. Вибрирует и ярко светится, если вы приближаетесь к нему
 	NoShimmer: "[c/AAAAAA:[Кажется, лоза не может найти] [s:Fargowiltas/Shimmer] [c/AAAAAA:эфир в этом мире...][c/AAAAAA:]]"
+}
+
+SpawnBooster.ConditionTooltip: Иконка эффекта становится фиолетовой, когда соблюдены условия появления существа
+
+Fintail: {
+	// DisplayName: Fintail
+	// Tooltip: ""
+}
+
+PolyphemicLens: {
+	// DisplayName: Polyphemic Lens
+	// Tooltip: ""
+}
+
+StomachMouthVest: {
+	// DisplayName: Stomach Mouth Vest
+	// Tooltip: "'Will bite'"
 }

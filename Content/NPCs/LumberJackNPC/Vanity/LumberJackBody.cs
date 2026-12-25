@@ -1,10 +1,11 @@
 ﻿using Terraria.ID;
 using Terraria.ModLoader;
 
-namespace Fargowiltas.Content.Items.Vanity;
+namespace Fargowiltas.Content.NPCs.LumberJackNPC.Vanity;
 
+[LegacyName("LumberjackBody")]
 [AutoloadEquip(EquipType.Body)]
-public class LumberjackBody : ModItem
+public class LumberJackBody : ModItem
 {
     public override void SetDefaults()
     {

@@ -1119,38 +1119,18 @@ MatthewVanity: {
 	Tooltip: “‘可能会咬人’”
 }
 
-LumberHat: {
-	DisplayName: 伐木工帽
+LumberJackHat: {
+	// DisplayName: LumberJack's Hat
+	// Tooltip: ""
+}
+
+LumberJackBody: {
+	DisplayName: 伐木工上衣
 	Tooltip: ""
 }
 
-LumberjackBody: {
-	DisplayName: 伐木工身体
-	Tooltip: ""
-}
-
-LumberjackMask: {
-	DisplayName: 伐木工面具
-	Tooltip: ""
-}
-
-LumberjackPants: {
+LumberJackPants: {
 	DisplayName: 伐木工裤
-	Tooltip: ""
-}
-
-MutantBody: {
-	DisplayName: 远古突变躯体
-	Tooltip: ""
-}
-
-MutantMask: {
-	DisplayName: 远古突变面具
-	Tooltip: ""
-}
-
-MutantPants: {
-	DisplayName: 远古突变裤
 	Tooltip: ""
 }
 
@@ -1631,4 +1611,21 @@ ShimmerDowser: {
 	DisplayName: 以太探测杖
 	Tooltip: 手持时，距离[s:Fargowiltas/Shimmer]以太湖越近，振动越剧烈、光芒越明亮
 	NoShimmer: "[c/AAAAAA:[这根探测杖似乎感受不到] [s:Fargowiltas/Shimmer] [c/AAAAAA:这个世界的以太……][c/AAAAAA:]]"
+}
+
+SpawnBooster.ConditionTooltip: 满足生成条件时，增益图标变为紫色
+
+Fintail: {
+	DisplayName: 鳍尾
+	Tooltip: ""
+}
+
+PolyphemicLens: {
+	DisplayName: 独眼之瞳
+	Tooltip: ""
+}
+
+StomachMouthVest: {
+	DisplayName: 胃口背心
+	Tooltip: 会咬人
 }

@@ -1,4 +1,4 @@
-﻿using Fargowiltas.Content.NPCs;
+﻿using Fargowiltas.Content.NPCs.LumberJackNPC;
 using Microsoft.Xna.Framework;
 using System;
 using System.Linq;

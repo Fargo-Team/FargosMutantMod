@@ -1,5 +1,5 @@
 ﻿using Fargowiltas.Content.Achievements;
-using Fargowiltas.Content.NPCs;
+using Fargowiltas.Content.NPCs.LumberJackNPC;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using ReLogic.Content;

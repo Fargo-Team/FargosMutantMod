@@ -1114,22 +1114,22 @@ Bloodress: {
 
 MatthewVanity: {
 	DisplayName: Дуглас
-	Tooltip: «Кусается»
+	Tooltip: "«Кусается»"
 }
 
 LumberJackHat: {
-	// DisplayName: LumberJack's Hat
-	// Tooltip: ""
+	DisplayName: Шапка ДревоБилла
+	Tooltip: ""
 }
 
 LumberJackBody: {
-	// DisplayName: LumberJack's Shirt
-	// Tooltip: ""
+	DisplayName: Рубашка ДревоБилла
+	Tooltip: ""
 }
 
 LumberJackPants: {
-	// DisplayName: LumberJack's Pants
-	// Tooltip: ""
+	DisplayName: Штаны ДревоБилла
+	Tooltip: ""
 }
 
 LumberJaxe: {
@@ -1575,6 +1575,7 @@ WarHorn: {
 		'''
 		Нажмите ЛКМ, чтобы увеличить скорость появления существ
 		Нажмите ПКМ, чтобы уменьшить скорость появления существ
+		Эффект слабее во время событий
 		Не складывается с [i:BattlePotion][i:CalmingPotion][i:WaterCandle][i:PeaceCandle][i:Fargowiltas/BattleCry]
 		Также режим можно переключить, нажав ПКМ по предмету в инвентаре
 		'''
@@ -1615,16 +1616,16 @@ ShimmerDowser: {
 SpawnBooster.ConditionTooltip: Иконка эффекта становится фиолетовой, когда соблюдены условия появления существа
 
 Fintail: {
-	// DisplayName: Fintail
-	// Tooltip: ""
+	DisplayName: Плавниковый хвост
+	Tooltip: ""
 }
 
 PolyphemicLens: {
-	// DisplayName: Polyphemic Lens
-	// Tooltip: ""
+	DisplayName: Полифемический глаз
+	Tooltip: ""
 }
 
 StomachMouthVest: {
-	// DisplayName: Stomach Mouth Vest
-	// Tooltip: "'Will bite'"
+	DisplayName: Брюшная пасть
+	Tooltip: "«Укусит»"
 }

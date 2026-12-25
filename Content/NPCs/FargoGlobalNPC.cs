@@ -413,27 +413,27 @@ public class FargoGlobalNPC : GlobalNPC
 
         if (fargoPlayer.WarCry)
         {
-            float bonus = IsEventOccurring ? 2f : 4f;
+            float bonus = IsEventOccurring ? 2-25f : 5f;
             if (player.HasBuff(BuffID.Battle))
-                bonus /= 1.8f;
+                bonus /= 1.5f;
             if (player.HasBuff(BuffID.WaterCandle))
                 bonus /= 1.25f;
 
             float multiplier = 1f + bonus;
             spawnRate = (int)(spawnRate / multiplier);
-            maxSpawns = (int)(maxSpawns * multiplier * 0.6f);
+            maxSpawns = (int)(maxSpawns * multiplier * 0.7f);
         }
         else if (fargoPlayer.BattleCry)
         {
             float bonus = IsEventOccurring ? 1f : 2f;
             if (player.HasBuff(BuffID.Battle))
-                bonus /= 1.8f;
+                bonus /= 1.5f;
             if (player.HasBuff(BuffID.WaterCandle))
                 bonus /= 1.25f;
 
             float multiplier = 1f + bonus;
             spawnRate = (int)(spawnRate / multiplier);
-            maxSpawns = (int)(maxSpawns * multiplier * 0.6f);
+            maxSpawns = (int)(maxSpawns * multiplier * 0.7f);
         }
 
         if (fargoPlayer.PeaceCry)

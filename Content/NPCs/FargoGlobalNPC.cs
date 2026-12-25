@@ -413,7 +413,7 @@ public class FargoGlobalNPC : GlobalNPC
 
         if (fargoPlayer.WarCry)
         {
-            float bonus = IsEventOccurring ? 2-25f : 5f;
+            float bonus = IsEventOccurring ? 2.25f : 5f;
             if (player.HasBuff(BuffID.Battle))
                 bonus /= 1.5f;
             if (player.HasBuff(BuffID.WaterCandle))

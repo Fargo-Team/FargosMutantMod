@@ -1,14 +1,17 @@
 NEW UPDATE - V {ModVersion}
-- Added Golf Score as a viewable stat in stat sheet
-- Added Enchanted Tree item sprite
-- Bewitching Wand: Now causes all minions to be resummoned immediately shortly after respawning or entering a world, instead of respawning minions one-by-one over time. No longer spends mana to summon minions
+- Instabridges:
+- - All Instabridges no longer require Dynamite in their recipes, and are crafted at a Work Bench instead of an Anvil
+- - Mini Instabridges now require and place 200 platforms instead of requiring 100 platforms and placing 400
+- - Fixed Instatrack requiring more Gizmo Parts than Instabridge
+- - Fixed Mini Dirt Instabridges requiring less dirt than it creates
+- - Fixed dirt instabridge only removing blocks on one side
 
-- Potion Cooler tooltip now mentions that it cannot store potions with a buff duration below 2 minutesx
-- Potion Cooler buff application now runs in PreUpdateBuffs instead of PostUpdateBuffs, working more consistently with normal buff application
-- Enchanted Tree: Now prevents using items while dragging an item on the tree
-- Duplicated items from the Enchanted Tree no longer float in the air after already being duplicated
-- Fixed Spawn Boosters not working in multiplayer
-- Fixed Angler Quest Instant Refresh configuration not working in singleplayer
-- Fixed Mutant not respawning
-- Fixed grammatical error in Squirrel's Souls bestiary entry
-- Updated Battle/War Cry tooltip
+- Battle Cry: stacks better with battle potion, increased war cry bonus, increased max spawns increase, fixed war horn tooltip
+- Redesigned Mutant vanity
+- Removed Lumberjack Mask, he now simply sells his hat instead
+- Added a line to spawn boosters' tooltips that states their buff icon turns purple when spawn conditions are met
+- Fixed City Buster, Galactic Reformer, and Universal Collapse occasionally passing through tiles when initially thrown
+- Fixed 4-wide combined crafting stations only requiring 3 tiles under them to be placed
+- Fixed visible gap between player and showtime bow
+- Fixed the player constantly pooping themself while sitting on a toilet with an infinite duration of a food buff active
+- Fixed typos and outdated text

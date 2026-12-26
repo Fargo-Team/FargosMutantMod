@@ -60,6 +60,8 @@ public class EnchantedTreeTileEntity : ModTileEntity
     }
     public override bool IsTileValidForEntity(int x, int y)
     {
+        if (x < 0 || y < 0 || x >= Main.tile.Width || y >= Main.tile.Height)
+            return false;
         Tile tile = Main.tile[x, y];
         return tile.HasTile && tile.TileType == ModContent.TileType<EnchantedTreeSheet>();
     }

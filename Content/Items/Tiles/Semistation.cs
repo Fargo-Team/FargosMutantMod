@@ -39,8 +39,6 @@ public class Semistation : ModItem
 
 public class SemistationSheet : ModTile
 {
-    public virtual Color color => new(221, 85, 125);
-
     public override void SetStaticDefaults()
     {
         Main.tileLighted[Type] = true;
@@ -49,10 +47,11 @@ public class SemistationSheet : ModTile
         TileObjectData.newTile.CopyFrom(TileObjectData.Style2xX);
         TileObjectData.newTile.Height = 3;
         TileObjectData.newTile.CoordinateHeights = [16, 16, 16, 16];
+        TileObjectData.newTile.DrawYOffset = 2;
         TileObjectData.addTile(Type);
 
         LocalizedText name = CreateMapEntryName();
-        AddMapEntry(color, name);
+        AddMapEntry(new(221, 85, 125), name);
     }
 
     public override bool CanDrop(int i, int j) => false;

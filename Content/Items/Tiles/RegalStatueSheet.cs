@@ -18,6 +18,7 @@ public class RegalStatueSheet : ModTile
         TileObjectData.newTile.CopyFrom(TileObjectData.Style3x4);
         TileObjectData.newTile.Height = 4;
         TileObjectData.newTile.CoordinateHeights = [16, 16, 16, 16];
+        TileObjectData.newTile.DrawYOffset = 2;
         TileObjectData.addTile(Type);
 
         LocalizedText name = CreateMapEntryName();

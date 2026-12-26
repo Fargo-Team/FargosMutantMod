@@ -1,7 +1,9 @@
 using Fargowiltas.Content.Items.Misc;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
+using ReLogic.Content;
 using Terraria;
+using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
@@ -66,6 +68,14 @@ public class OmnistationSheet : ModTile
 {
     public virtual Color color => new(221, 85, 125);
 
+    private static Asset<Texture2D> _glowTexture;
+
+    public override void Load()
+    {
+        if (!Main.dedServ)
+            _glowTexture = ModContent.Request<Texture2D>(Texture + "_Glow");
+    }
+
     public override void SetStaticDefaults()
     {
         Main.tileLighted[Type] = true;
@@ -74,6 +84,7 @@ public class OmnistationSheet : ModTile
         TileObjectData.newTile.CopyFrom(TileObjectData.Style2xX);
         TileObjectData.newTile.Height = 4;
         TileObjectData.newTile.CoordinateHeights = [16, 16, 16, 16];
+        TileObjectData.newTile.DrawYOffset = 2;
         TileObjectData.addTile(Type);
 
         LocalizedText name = CreateMapEntryName();
@@ -111,42 +122,44 @@ public class OmnistationSheet : ModTile
         }
     }
 
-    public override void PostDraw(int i, int j, SpriteBatch spriteBatch)
+    public override void PostDraw(int i, int j, SpriteBatch sb)
     {
         Tile tile = Main.tile[i, j];
-        Texture2D texture2D13 = Terraria.GameContent.TextureAssets.Tile[Type].Value;
-        int num156 = Terraria.GameContent.TextureAssets.Tile[Type].Value.Height / 42; //ypos of lower right corner of sprite to draw
+        int num156 = TextureAssets.Tile[Type].Value.Height / 42; //ypos of lower right corner of sprite to draw
         int y3 = num156 * Main.tileFrame[Type]; //ypos of upper left corner of sprite to draw
         Rectangle rectangle = new(tile.TileFrameX, tile.TileFrameY + y3, 16, 16);
-        Vector2 origin2 = rectangle.Size() / 2f;
-        Vector2 zero = new(Main.offScreenRange, Main.offScreenRange);
-        //Rectangle frame = new(tile.TileFrameX, tile.TileFrameY + Main.tileFrame[Type], texture2D13.Width, texture2D13.Height);
-        if (Main.drawToScreen)
-        {
-            zero = Vector2.Zero;
-        }
-        Main.spriteBatch.Draw(ModContent.Request<Texture2D>(Texture + "_Glow").Value, new Vector2(i * 16 - (int)Main.screenPosition.X, j * 16 - (int)Main.screenPosition.Y) + zero, new Rectangle?(rectangle), Color.White, 0f, Vector2.Zero, 1f, SpriteEffects.None, 0f);
+        Vector2 zero = Main.drawToScreen ? Vector2.Zero : new Vector2(Main.offScreenRange);
+
+        TileObjectData data = TileObjectData.GetTileData(tile);
+
+        Vector2 position = new Vector2(i * 16 + data.DrawXOffset, j * 16 + data.DrawYOffset) - Main.screenPosition + zero;
+        sb.Draw(_glowTexture.Value, position, rectangle, Color.White, 0f, Vector2.Zero, 1f, SpriteEffects.None, 0f);
     }
 }
 
-public class OmnistationSheet2 : OmnistationSheet
-{
+public class OmnistationSheet2 : OmnistationSheet 
+{ 
     public override Color color => new(102, 116, 130);
 
-    public override void PostDraw(int i, int j, SpriteBatch spriteBatch)
+    private static Asset<Texture2D> _glowTexture;
+
+    public override void Load()
+    {
+        if (!Main.dedServ)
+            _glowTexture = ModContent.Request<Texture2D>(Texture + "_Glow");
+    }
+
+    public override void PostDraw(int i, int j, SpriteBatch sb)
     {
         Tile tile = Main.tile[i, j];
-        Texture2D texture2D13 = Terraria.GameContent.TextureAssets.Tile[Type].Value;
-        int num156 = Terraria.GameContent.TextureAssets.Tile[Type].Value.Height / 42; //ypos of lower right corner of sprite to draw
+        int num156 = TextureAssets.Tile[Type].Value.Height / 42; //ypos of lower right corner of sprite to draw
         int y3 = num156 * Main.tileFrame[Type]; //ypos of upper left corner of sprite to draw
         Rectangle rectangle = new(tile.TileFrameX, tile.TileFrameY + y3, 16, 16);
-        Vector2 origin2 = rectangle.Size() / 2f;
-        Vector2 zero = new(Main.offScreenRange, Main.offScreenRange);
-        //Rectangle frame = new(tile.TileFrameX, tile.TileFrameY + Main.tileFrame[Type], texture2D13.Width, texture2D13.Height);
-        if (Main.drawToScreen)
-        {
-            zero = Vector2.Zero;
-        }
-        Main.spriteBatch.Draw(ModContent.Request<Texture2D>(Texture + "_Glow").Value, new Vector2(i * 16 - (int)Main.screenPosition.X, j * 16 - (int)Main.screenPosition.Y) + zero, new Rectangle?(rectangle), Color.White, 0f, Vector2.Zero, 1f, SpriteEffects.None, 0f);
+        Vector2 zero = Main.drawToScreen ? Vector2.Zero : new Vector2(Main.offScreenRange);
+
+        TileObjectData data = TileObjectData.GetTileData(tile);
+
+        Vector2 position = new Vector2(i * 16 + data.DrawXOffset, j * 16 + data.DrawYOffset) - Main.screenPosition + zero;
+        sb.Draw(_glowTexture.Value, position, rectangle, Color.White, 0f, Vector2.Zero, 1f, SpriteEffects.None, 0f);
     }
 }

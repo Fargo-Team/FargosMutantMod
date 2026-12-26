@@ -71,6 +71,7 @@ public class MultitaskCenterSheet : ModTile
         TileObjectData.newTile.Width = 4;
         TileObjectData.newTile.CoordinateHeights = [16, 16, 16];
         TileObjectData.newTile.AnchorBottom = new AnchorData(AnchorType.SolidTile | AnchorType.SolidWithTop | AnchorType.SolidSide, TileObjectData.newTile.Width, 0);
+        TileObjectData.newTile.DrawYOffset = 2;
         TileObjectData.addTile(Type);
 
         LocalizedText name = CreateMapEntryName();
@@ -132,8 +133,11 @@ public class MultitaskCenterSheet : ModTile
         Vector2 zero = Main.drawToScreen ? Vector2.Zero : new Vector2(Main.offScreenRange);
         Color color = Lighting.GetColor(i, j);
 
-        Main.spriteBatch.Draw(TextureAssets.Tile[Type].Value, new Vector2(i * 16 - (int)Main.screenPosition.X, j * 16 - (int)Main.screenPosition.Y) + zero, new Rectangle?(rectangle), color, 0f, Vector2.Zero, 1f, SpriteEffects.None, 0f);
-        Main.spriteBatch.Draw(glowTexture.Value, new Vector2(i * 16 - (int)Main.screenPosition.X, j * 16 - (int)Main.screenPosition.Y) + zero, new Rectangle?(rectangle), Color.White, 0f, Vector2.Zero, 1f, SpriteEffects.None, 0f);
+        TileObjectData data = TileObjectData.GetTileData(tile);
+
+        Vector2 position = new Vector2(i * 16 + data.DrawXOffset, j * 16 + data.DrawYOffset) - Main.screenPosition + zero;
+        spriteBatch.Draw(TextureAssets.Tile[Type].Value, position, rectangle, color, 0f, Vector2.Zero, 1f, SpriteEffects.None, 0f);
+        spriteBatch.Draw(glowTexture.Value, position, rectangle, Color.White, 0f, Vector2.Zero, 1f, SpriteEffects.None, 0f);
 
         Color highlightColor;
         if (TileID.Sets.HasOutlines[Type] && Main.InSmartCursorHighlightArea(i, j, out var actuallySelected) && !true)
@@ -142,7 +146,7 @@ public class MultitaskCenterSheet : ModTile
             if (avgBrightness > 10)
             {
                 highlightColor = Colors.GetSelectionGlowColor(actuallySelected, avgBrightness);
-                Main.spriteBatch.Draw(TextureAssets.HighlightMask[Type].Value, new Vector2(i * 16 - (int)Main.screenPosition.X, j * 16 - (int)Main.screenPosition.Y) + zero, new Rectangle?(rectangle), highlightColor, 0f, Vector2.Zero, 1f, SpriteEffects.None, 0);
+                Main.spriteBatch.Draw(TextureAssets.HighlightMask[Type].Value, position, rectangle, highlightColor, 0f, Vector2.Zero, 1f, SpriteEffects.None, 0);
             }
         }
         return false;

@@ -340,7 +340,7 @@ public class RecipeGroups : ModSystem
         group = new RecipeGroup(() => ItemXOrY(ItemID.OceanCrate, ItemID.OceanCrateHard), ItemID.OceanCrate, ItemID.OceanCrateHard);
         AnyOceanCrate = RecipeGroup.RegisterGroup("Fargowiltas:AnyOceanCrate", group);
 
-        group = new RecipeGroup(() => RecipeHelper.GenerateAnyItemRecipeGroupText(ItemID.WhitePearl), [ItemID.WhitePearl, ItemID.BlackPearl, ItemID.PinkPearl]);
+        group = new RecipeGroup(() => RecipeHelper.GenerateAnyItemRecipeGroupText("Pearl"), ItemID.WhitePearl, ItemID.BlackPearl, ItemID.PinkPearl);
         AnyPearl = RecipeGroup.RegisterGroup("Fargowiltas:AnyPearl", group);
     }
 }

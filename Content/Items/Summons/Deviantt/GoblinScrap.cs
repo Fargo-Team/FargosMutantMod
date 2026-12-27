@@ -26,7 +26,7 @@ public class GoblinScrap : BaseSpawnBooster
 }
 public class GoblinScrapBuff : BaseSpawnBoosterBuff
 {
-    public GoblinScrapBuff() : base(() => [NPCID.GoblinScout], () => Main.LocalPlayer.ZoneOverworldHeight && !Main.LocalPlayer.ZoneGraveyard && ((Math.Abs(Main.LocalPlayer.Center.X / 16f - Main.spawnTileX) > Main.maxTilesX / 3) || Main.remixWorld), 0.2f)
+    public GoblinScrapBuff() : base(() => [NPCID.GoblinScout], (player) => player.ZoneOverworldHeight && !player.ZoneGraveyard && ((Math.Abs(player.Center.X / 16f - Main.spawnTileX) > Main.maxTilesX / 3) || Main.remixWorld), 0.2f)
     {
     }
 }

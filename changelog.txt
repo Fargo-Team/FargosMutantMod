@@ -1,21 +1,8 @@
 NEW UPDATE - V {ModVersion}
-- Battle Cry overhaul:
-- Spawn rate bonus is 3x (slightly stronger than Battle Potion + Water Candle), (2x during events)
-- - War Horn increases this to 5x (3x during events)
-- - Stacks with Battle Potion and Water Candle but with diminishing returns
-- - Does not increase spawn cap as much as it increases spawn rates
 
-- Calming Cry:
-- - Base effect is 2.25x spawn reduction (slightly stronger than Calming Potion + Peace Candle), 1.5x during events
-- - No longer reduces max spawns
-- - Peace Cry increases this to 2.5x (1.75x during events)
-- - Stacks with Calming Potion and Peace Candle but with diminishing returns
-- - Does not decrease spawn cap as much as it decreases spawn rates
-
-- Galactic Reformer uses 20 Shroomite Bars in recipe instead of 5 Chlorophyte Bars
-
-- Fixed Potion Cooler multiplayer sync (should fix untoggleable Battle Potion issue)
-- Fixed Boss and Enemy Health Multiplier configurations not working correctly
-- Fixed Abomination cape offset
-- Fixed Energizers being shimmerable
-- Fixed Portugese language making you unable to talk to Deviantt
+- All Insta/City Buster/Renewal line items can no longer be used in subworlds
+- City Buster and the likes no longer destroy tiles if you somehow manage to spawn one in a subworld
+- Made The Ancient Master's Map of the Lost King's Great Ancestors unable to be used in any subworld
+- Fixed extremely niche detail with all of our tiles where they weren't being visually offset a pixel downwards into the ground like most other tiles in the game
+- Fixed lumberjack achievement condition
+- 

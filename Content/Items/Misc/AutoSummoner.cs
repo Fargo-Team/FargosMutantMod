@@ -54,91 +54,55 @@ public class AutoSummoner : ModItem
         if (!fargoPlayer.AutoSummon)
             return;
 
-        if (++fargoPlayer.AutoSummonCD < 30)
-            return;
-
-        fargoPlayer.AutoSummonCD = 0;
-
-        bool anyBoss = FargoUtils.AnyBossAlive();
-        if (anyBoss)
+        for (int e = 0; e < player.maxMinions * 6; e++)
         {
-            //during boss, can only summon so many times and then no more
-            if (fargoPlayer.AutoSummonCap <= 0)
-                return;
-            
-            //dont summon when mutant in phase change or desp
-            if (Fargowiltas.SoulsMod?.TryFind("MutantBoss", out ModNPC mutantBoss) == true)
+            int weaponsUsed = 0;
+
+            for (int i = 0; i < 10; i++) //hotbar
             {
-                foreach (NPC npc in Main.ActiveNPCs)
+                Item item = player.inventory[i];
+
+                // need stardust dragon exception because head costs zero minionSlots
+                if (item != null && item.DamageType == DamageClass.Summon && item.damage > 0 && item.shoot > ProjectileID.None && item.ammo <= 0 && !item.channel
+                    && ((ContentSamples.ProjectilesByType[item.shoot].minion && (ContentSamples.ProjectilesByType[item.shoot].minionSlots > 0f || item.shoot == ProjectileID.StardustDragon1) && ItemID.Sets.StaffMinionSlotsRequired[item.type] <= emptySlots)))
                 {
-                    if (npc.type == mutantBoss.Type && npc.dontTakeDamage)
-                        return;
-                }
-            }
-        }
+                    if (!player.HasAmmo(item))
+                        continue;
 
-        int weaponsUsed = 0;
+                    if (!CombinedHooks.CanUseItem(player, item))
+                        continue;
 
-        //only way to check if max sentries have been reached graaaaah
-        int sentrycount = 0;
-        foreach (Projectile p in Main.ActiveProjectiles)
-        {
-            if (p.WipableTurret)
-                sentrycount++;
-        }
+                    weaponsUsed++;
+                    if (weaponsUsed > 1)
+                        break;
 
-        for (int i = 0; i < 10; i++) //hotbar
-        {
-            Item item = player.inventory[i];
+                    int damage = player.GetWeaponDamage(item);
 
-            // need stardust dragon exception because head costs zero minionSlots
-            if (item != null && item.DamageType == DamageClass.Summon && item.damage > 0 && item.shoot > ProjectileID.None && item.ammo <= 0 && !item.channel
-                && ((ContentSamples.ProjectilesByType[item.shoot].minion && (ContentSamples.ProjectilesByType[item.shoot].minionSlots > 0f || item.shoot == ProjectileID.StardustDragon1) && ItemID.Sets.StaffMinionSlotsRequired[item.type] <= emptySlots)
-                || (item.sentry && ContentSamples.ProjectilesByType[item.shoot].sentry && sentrycount < player.maxTurrets && !DD2Event.Ongoing)))
-            {
-                if (!player.HasAmmo(item) || (item.mana > 0 && !player.CheckMana(item, -1, false, true)))
-                    continue;
+                    int itemtime = player.itemTime;
+                    int itemtimemax = player.itemTimeMax;
+                    int reusedelay = player.reuseDelay;
+                    int direction = player.direction;
+                    FargoPlayer.AutoSummonShootMethod.Invoke(player, [player.whoAmI, item, damage]); // all the OnSpawn stuff already runs here
+                    player.itemTime = itemtime;
+                    player.itemTimeMax = itemtimemax;
+                    player.reuseDelay = reusedelay;
+                    player.direction = direction;
+                    player.AddBuff(item.buffType, 3600);
 
-                if (!CombinedHooks.CanUseItem(player, item))
-                    continue;
+                    fargoPlayer.AutoSummonCap -= ItemID.Sets.StaffMinionSlotsRequired[item.type];
 
-                weaponsUsed++;
-                if (weaponsUsed > 1)
-                    break;
+                    SoundEngine.PlaySound(item.UseSound);
 
-                int damage = player.GetWeaponDamage(item);
-
-                int itemtime = player.itemTime;
-                int itemtimemax = player.itemTimeMax;
-                int reusedelay = player.reuseDelay;
-                int direction = player.direction;
-                FargoPlayer.AutoSummonShootMethod.Invoke(player, [player.whoAmI, item, damage]); // all the OnSpawn stuff already runs here
-                player.itemTime = itemtime;
-                player.itemTimeMax = itemtimemax;
-                player.reuseDelay = reusedelay;
-                player.direction = direction;
-                player.AddBuff(item.buffType, 3600);
-
-                fargoPlayer.AutoSummonCap -= ItemID.Sets.StaffMinionSlotsRequired[item.type];
-
-                SoundEngine.PlaySound(item.UseSound);
-
-                if (item.mana > 0)
-                {
-                    if (player.CheckMana(item, -1, true, false))
+                    if (item.consumable)
                     {
-                        player.manaRegenDelay = player.maxRegenDelay;
+                        item.stack--;
                     }
-                }
-                if (item.consumable)
-                {
-                    item.stack--;
-                }
 
-                break;
+                    break;
+                }
             }
-        }
 
-        fargoPlayer.AutoSummonCap = anyBoss ? Math.Min(fargoPlayer.AutoSummonCap, emptySlots) : emptySlots;
+            fargoPlayer.AutoSummonCap = emptySlots;
+        }
     }
 }

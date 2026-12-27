@@ -1,4 +1,5 @@
-﻿using Fargowiltas.Content.Items.Tiles;
+﻿using Fargowiltas.Common;
+using Fargowiltas.Content.Items.Tiles;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using ReLogic.Content;
@@ -40,6 +41,15 @@ public class UniversalCollapse : ModItem
         Item.noMelee = true;
         Item.shoot = ModContent.ProjectileType<UniversalCollapseBomb>();
         Item.shootSpeed = 5f;
+    }
+
+    public override bool CanUseItem(Player player)
+    {
+        if (player.HasBuff(BuffID.NoBuilding))
+            return false;
+        if (SubworldHelper.AnySubworld())
+            return false;
+        return base.CanUseItem(player);
     }
 
     public override void AddRecipes()
@@ -151,6 +161,8 @@ public class UniversalCollapseBomb : ModProjectile
 
     public override void OnKill(int timeLeft)
     {
+        if (SubworldHelper.AnySubworld())
+            return;
         for (int i = 0; i < Main.maxTilesX; i++)
         {
             for (int j = 0; j < Main.maxTilesY; j++)
@@ -191,6 +203,13 @@ public class UniversalCollapseBomb : ModProjectile
         {
             SoundEngine.PlaySound(ExplosionSound with { PauseBehavior = PauseBehavior.PauseWithGame }, Projectile.Center);
         }
+    }
+
+    public override bool TileCollideStyle(ref int width, ref int height, ref bool fallThrough, ref Vector2 hitboxCenterFrac)
+    {
+        width = 30; //these must be smaller than 32x32 to prevent clipping through blocks below the player 
+        height = 30;
+        return base.TileCollideStyle(ref width, ref height, ref fallThrough, ref hitboxCenterFrac);
     }
 
     public override bool PreDraw(ref Color lightColor)

@@ -32,7 +32,7 @@ public class ForbiddenForbiddenFragment : BaseSpawnBooster
 }
 public class ForbiddenForbiddenFragmentBuff : BaseSpawnBoosterBuff
 {
-    public ForbiddenForbiddenFragmentBuff() : base(() => [NPCID.SandElemental], () => Main.LocalPlayer.ZoneSandstorm && Sandstorm.Happening && Main.hardMode && (Main.LocalPlayer.ZoneOverworldHeight || Main.LocalPlayer.ZoneSkyHeight), 0.2f)
+    public ForbiddenForbiddenFragmentBuff() : base(() => [NPCID.SandElemental], (player) => player.ZoneSandstorm && Sandstorm.Happening && Main.hardMode && (player.ZoneOverworldHeight || player.ZoneSkyHeight), 0.2f)
     {
     }
 }

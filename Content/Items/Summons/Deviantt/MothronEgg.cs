@@ -11,7 +11,7 @@ public class MothronEgg : BaseSpawnBooster
 }
 public class MothronEggBuff : BaseSpawnBoosterBuff
 {
-    public MothronEggBuff() : base(() => [NPCID.Mothron], () => Main.eclipse && NPC.downedPlantBoss && (Main.LocalPlayer.ZoneOverworldHeight || (Main.remixWorld && Main.LocalPlayer.ZoneRockLayerHeight)), 0.2f)
+    public MothronEggBuff() : base(() => [NPCID.Mothron], (player) => Main.eclipse && NPC.downedPlantBoss && (player.ZoneOverworldHeight || (Main.remixWorld && player.ZoneRockLayerHeight)), 0.2f)
     {
     }
 }

@@ -15,7 +15,7 @@ WoodDrop: {
 
 BigSuckBuff: {
 	DisplayName: Чёрная дыра
-	Description: Вы притягиваете к себе все предметы
+	Description: Вы притягиваете к себе предметы
 }
 
 CoolCrabBuff: {

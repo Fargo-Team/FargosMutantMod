@@ -290,7 +290,7 @@ public class FargoGlobalItem : GlobalItem
                 tooltips.Add(line);
             }
 
-            if (fargoServerConfig.PiggyBankAcc && (FargoItemSets.InfoAccessory[item.type] || FargoItemSets.MechanicalAccessory[item.type]))
+            if (fargoServerConfig.PiggyBankAcc && (FargoItemSets.IsInfoAccessory[item.type] || FargoItemSets.IsMechanicalAccessory[item.type]))
             {
                 line = new TooltipLine(Mod, "TooltipUnlim", $"[s:Fargowiltas/WorksInPiggy] [c/AAAAAA:{ExpandedTooltipLoc("WorksFromBanks")}]");
                 tooltips.Add(line);
@@ -479,7 +479,7 @@ public class FargoGlobalItem : GlobalItem
     {
         if (FromEnchantedTree)
         {
-            maxFallSpeed = 0;
+            //maxFallSpeed = 0;
             if (Main.myPlayer == Grabbed && Main.netMode != NetmodeID.Server)
             {
                 item.Center = Vector2.Lerp(item.Center, Main.MouseWorld, 0.07f);

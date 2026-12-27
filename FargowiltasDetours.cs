@@ -51,6 +51,7 @@ public class FargowiltasDetours : ModSystem
         On_Player.SummonItemCheck += AllowMultipleBosses;
         On_Player.TakeUnityPotion += OnTakeUnityPotion;
         On_Player.GetAnglerReward += AnglerInstantReset;
+        On_Player.TryToPoop += DownWithPoop;
 
         On_Recipe.FindRecipes += FindRecipes_ElementalAssemblerGraveyardHack;
 
@@ -123,6 +124,13 @@ public class FargowiltasDetours : ModSystem
             }
         }
         orig(self, angler, questItemType);
+    }
+
+    private void DownWithPoop(On_Player.orig_TryToPoop orig, Player self)
+    {
+        if (self.FargoMutant().ActivePotions.Any(t => t == BuffID.WellFed || t == BuffID.WellFed2 || t == BuffID.WellFed3))
+            return;
+        orig(self);
     }
 
     private static void DisableTombstones(On_Player.orig_DropTombstone orig, Player self, long coinsOwned, NetworkText deathText, int hitDirection)

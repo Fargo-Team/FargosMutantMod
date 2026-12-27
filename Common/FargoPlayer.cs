@@ -5,7 +5,7 @@ using Fargowiltas.Content.Buffs;
 using Fargowiltas.Content.Dusts;
 using Fargowiltas.Content.Items;
 using Fargowiltas.Content.Items.Misc;
-using Fargowiltas.Content.Items.Vanity;
+using Fargowiltas.Content.NPCs.MutantNPC.Vanity;
 using Fargowiltas.Content.UI;
 using Fargowiltas.Content.UI.PotionBag;
 using Fargowiltas.Content.UI.StatSheet;
@@ -75,7 +75,7 @@ public class FargoPlayer : ModPlayer
     public bool CoolCrab;
 
     public bool AutoSummon;
-    public int AutoSummonCD;
+    public int AutoSummonCD = 30;
     public float AutoSummonCap;
     public static MethodInfo? AutoSummonShootMethod = typeof(Player).GetMethod("ItemCheck_Shoot", BindingFlags.NonPublic | BindingFlags.Instance);
 
@@ -85,8 +85,6 @@ public class FargoPlayer : ModPlayer
 
     public bool[] ItemHasBeenOwned; // If you've owned this item type ever
     public HashSet<ItemDefinition> ItemHasBeenOwnedCache = []; // Only used for saving and loading
-    public int[] SacrificeCount;
-    public Dictionary<ItemDefinition, int> SacrificeCountCache; // Only used for saving and loading
 
     public int DeathCamTimer = 0;
     public int SpectatePlayer = 0;
@@ -155,8 +153,6 @@ public class FargoPlayer : ModPlayer
     public override void Initialize()
     {
         ItemHasBeenOwned = ItemID.Sets.Factory.CreateBoolSet(false);
-        SacrificeCount = FargoItemSets.SacrificeCountDefault.Clone() as int[];
-        SacrificeCountCache = [];
     }
     public override void SaveData(TagCompound tag)
     {
@@ -224,26 +220,6 @@ public class FargoPlayer : ModPlayer
         }
         tag.Add("AnglerPitty", AnglerPittyCache.ToList());
 
-        HashSet<ItemDefinition> keys = [];
-        List<int> values = [];
-        for (int i = 0; i < SacrificeCount.Length; i++)
-        {
-            if (SacrificeCount[i] == FargoItemSets.SacrificeCountDefault[i])
-                continue;
-            keys.Add(new(i));
-            values.Add(SacrificeCount[i]);
-        }
-        foreach (KeyValuePair<ItemDefinition, int> pair in SacrificeCountCache)
-        {
-            if (pair.Key.Type == -1)
-            {
-                keys.Add(pair.Key);
-                values.Add(pair.Value);
-            }
-        }
-        tag.Add("SacrificeCountKeys", keys.ToList());
-        tag.Add("SacrificeCountValues", values);
-
         tag.Add("PinnedStats", PinnedStats.Select(p => $"{p.ModName}|{p.Name}").ToList());
     }
     public override void LoadData(TagCompound tag)
@@ -282,16 +258,6 @@ public class FargoPlayer : ModPlayer
             AnglerPittyCache = pittyList.ToHashSet();
             var validTypes = AnglerPittyCache.Where(i => i.Type != -1).Select(s => s.Type);
             AnglerPityAmounts = AnglerPityAmounts.Where(pair => validTypes.Contains(pair.Key)).ToDictionary();
-        }
-
-        if (tag.TryGet<IList<ItemDefinition>>("SacrificeCountKeys", out var sacrificeKeys) && tag.TryGet<IList<int>>("SacrificeCountValues", out var sacrificeValues))
-        {
-            for (int i = 0; i < sacrificeKeys.Count; i++)
-            {
-                SacrificeCountCache.Add(sacrificeKeys[i], sacrificeValues[i]);
-                if (sacrificeKeys[i].Type != -1)
-                    SacrificeCount[sacrificeKeys[i].Type] = sacrificeValues[i];
-            }
         }
 
         if (tag.TryGet<IList<string>>("PinnedStats", out var PinnedStatsList))
@@ -428,7 +394,8 @@ public class FargoPlayer : ModPlayer
         HasDrawnDebuffLayer = false;
         bigSuck = false;
         CoolCrab = false;
-        AutoSummon = false;
+        if (!Player.dead)
+            AutoSummon = false;
         if (!Player.controlUseItem)
         {
             grabbedFruit = null;
@@ -488,26 +455,6 @@ public class FargoPlayer : ModPlayer
     }
     public override void PreUpdateBuffs()
     {
-        /*
-        foreach (var potToggle in PotionToggleLoader.LoadedToggles.Values)
-        {
-            if (Player.HasBuff(potToggle.BuffID))
-                ActivePotions.Add(potToggle.BuffID);
-
-            if (!Player.GetPotionToggleValue(potToggle.ItemID))
-            {
-                Player.ClearBuff(potToggle.BuffID);
-                Player.buffImmune[potToggle.BuffID] = true;
-            }
-        }
-        */
-    }
-    public override void PostUpdateEquips()
-    {
-
-    }
-    public override void PostUpdateBuffs()
-    {
         if (FargoServerConfig.Instance.UnlimitedPotionBuffs is UnlimitedBuffSelections.On || (FargoServerConfig.Instance.UnlimitedPotionBuffs is UnlimitedBuffSelections.BossOnly && FargoUtils.AnyBossAlive()))
         {
             foreach (Item item in Player.bank.item)
@@ -547,6 +494,17 @@ public class FargoPlayer : ModPlayer
 
         PotionBagSystem.ApplyCoolerBuffs(Player);
     }
+    public override void PostUpdateEquips()
+    {
+        if (AutoSummonCD-- == 0)
+        {
+            AutoSummoner.TryAutoSummoner(Player);
+        }
+    }
+    public override void PostUpdateBuffs()
+    {
+
+    }
     public override void DrawEffects(PlayerDrawSet drawInfo, ref float r, ref float g, ref float b, ref float a, ref bool fullBright)
     {
         if (bigSuck && drawInfo.shadow == 0)
@@ -557,15 +515,14 @@ public class FargoPlayer : ModPlayer
             drawInfo.DustCache.Add(d.dustIndex);
         }
     }
-    public override void PreUpdateMovement()
+    public override void OnRespawn()
     {
-        AutoSummoner.TryAutoSummoner(Player);
+        AutoSummonCD = 30;
     }
     public override void UpdateDead()
     {
         ResetEffects();
         StationSoundCooldown = 0;
-        AutoSummonCD = 0;
         if (FargoClientConfig.Instance.MultiplayerDeathSpectate && Player.dead && Main.netMode != NetmodeID.SinglePlayer && Main.player.Any(p => p != null && !p.dead && !p.ghost))
         {
             Spectate();
@@ -824,11 +781,19 @@ public class FargoPlayer : ModPlayer
         }
     }
 
+    public override bool CanUseItem(Item item)
+    {
+        if (grabbedFruit != null)
+            return false;
+        return base.CanUseItem(item);
+    }
+
     public override void PostBuyItem(NPC vendor, Item[] shopInventory, Item item)
     {
 
     }
 
+    /*
     public override IEnumerable<Item> AddStartingItems(bool mediumCoreDeath)
     {
         static Item createItem(int type)
@@ -836,26 +801,8 @@ public class FargoPlayer : ModPlayer
             Item i = new(type);
             return i;
         }
-
-        bool midnight = Player.name.Equals("midnight", StringComparison.OrdinalIgnoreCase);
-        midnight |= Player.name.Equals("midnight.", StringComparison.OrdinalIgnoreCase);
-        midnight |= Player.name.Equals("midnight295", StringComparison.OrdinalIgnoreCase);
-        midnight |= Player.name.Equals("midnight295.", StringComparison.OrdinalIgnoreCase);
-
-        if (!mediumCoreDeath && midnight)
-        {
-            yield return createItem(ModContent.ItemType<MutantPants>());
-            yield return createItem(ModContent.ItemType<MutantBody>());
-            yield return createItem(ModContent.ItemType<MutantMask>());
-        }
-
-        /*
-        if (!mediumCoreDeath && Player.name.Contains("javyz", StringComparison.OrdinalIgnoreCase))
-        {
-            yield return createItem(ItemType<CrabSizedGlasses>());
-        }
-        */
     }
+    */
 
     public override void AnglerQuestReward(float rareMultiplier, List<Item> rewardItems)
     {

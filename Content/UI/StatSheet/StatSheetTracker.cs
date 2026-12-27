@@ -72,6 +72,7 @@ public class StatTracker
             .FargoStat("ExtraPlacementRange", () => Main.LocalPlayer.blockRange)
             .FargoStat("SpawnRate", () => Math.Round(10000f / Math.Max(Main.LocalPlayer.FargoMutant().spawnRate, 1)) / 100) // Only contain 2 decimal digits
             .FargoStat("MaxSpawns", () => Main.LocalPlayer.FargoMutant().maxSpawns)
+            .FargoStat("GolfScore", () => Main.LocalPlayer.golferScoreAccumulated)
             .RegisterCategory();
 
         // Melee

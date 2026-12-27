@@ -213,6 +213,14 @@ public static class FargoUtils
         entity = null;
         return false;
     }
+
+    public static List<int> InstasCanDeleteTiles = //just trees really
+    [
+        TileID.Cactus, TileID.Trees, TileID.RollingCactus
+    ];
+
+    public static bool InstasCanDeleteTile(int type) => Main.tileCut[type] || InstasCanDeleteTiles.Contains(type);
+
     #endregion
 
     /// <summary>

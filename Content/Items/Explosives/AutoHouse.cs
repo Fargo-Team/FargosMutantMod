@@ -1,3 +1,4 @@
+using Fargowiltas.Common;
 using Fargowiltas.Common.Configs;
 using Fargowiltas.Common.Systems;
 using Microsoft.Xna.Framework;
@@ -32,6 +33,15 @@ public class AutoHouse : ModItem
         Item.useTime = 20;
         Item.value = Item.buyPrice(0, 0, 3);
         Item.createTile = ModContent.TileType<AutoHouseTile>();
+    }
+
+    public override bool CanUseItem(Player player)
+    {
+        if (player.HasBuff(BuffID.NoBuilding))
+            return false;
+        if (SubworldHelper.AnySubworld())
+            return false;
+        return base.CanUseItem(player);
     }
 
     public override void HoldItem(Player player)

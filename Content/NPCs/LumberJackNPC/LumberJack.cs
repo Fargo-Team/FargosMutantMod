@@ -1,7 +1,7 @@
 using Fargowiltas.Common.Configs;
 using Fargowiltas.Content.Items.Tiles;
-using Fargowiltas.Content.Items.Vanity;
 using Fargowiltas.Content.Items.Weapons;
+using Fargowiltas.Content.NPCs.LumberJackNPC.Vanity;
 using Fargowiltas.Content.NPCs.SquirrelNPC;
 using Fargowiltas.Content.Projectiles;
 using Fargowiltas.Content.UI;
@@ -23,7 +23,7 @@ using Terraria.Localization;
 using Terraria.ModLoader;
 using static Terraria.ModLoader.ModContent;
 
-namespace Fargowiltas.Content.NPCs;
+namespace Fargowiltas.Content.NPCs.LumberJackNPC;
 
 [AutoloadHead]
 public class LumberJack : ModNPC
@@ -231,9 +231,9 @@ public class LumberJack : ModNPC
             .Add(new Item(ItemID.LeafWand) { shopCustomPrice = Item.buyPrice(copper: 12500) })
             .Add(new Item(ItemID.LivingMahoganyWand) { shopCustomPrice = Item.buyPrice(copper: 12500) }, OwnsRegionalWood(ItemID.RichMahogany))
             .Add(new Item(ItemID.LivingMahoganyLeafWand) { shopCustomPrice = Item.buyPrice(copper: 12500) }, OwnsRegionalWood(ItemID.RichMahogany))
-            .Add(new Item(ItemType<LumberjackMask>()) { shopCustomPrice = Item.buyPrice(copper: 10000) })
-            .Add(new Item(ItemType<LumberjackBody>()) { shopCustomPrice = Item.buyPrice(copper: 10000) })
-            .Add(new Item(ItemType<LumberjackPants>()) { shopCustomPrice = Item.buyPrice(copper: 10000) })
+            .Add(new Item(ItemType<LumberJackHat>()) { shopCustomPrice = Item.buyPrice(copper: 10000) })
+            .Add(new Item(ItemType<LumberJackBody>()) { shopCustomPrice = Item.buyPrice(copper: 10000) })
+            .Add(new Item(ItemType<LumberJackPants>()) { shopCustomPrice = Item.buyPrice(copper: 10000) })
             .Add(new Item(ItemType<LumberJaxe>()) { shopCustomPrice = Item.buyPrice(copper: 10000) })
             .Add(new Item(ItemID.SharpeningStation) { shopCustomPrice = Item.buyPrice(copper: 100000) }, Condition.DownedEyeOfCthulhu)
             .Add(new Item(ItemType<WoodenToken>()) { shopCustomPrice = Item.buyPrice(copper: 10000) })
@@ -267,11 +267,6 @@ public class LumberJack : ModNPC
     public override void OnKill()
     {
         FargoWorld.DownedBools["lumberjack"] = true;
-    }
-
-    public override void ModifyNPCLoot(NPCLoot npcLoot)
-    {
-        npcLoot.Add(ItemDropRule.Common(ItemType<LumberHat>(), 3));
     }
 
     public override void HitEffect(NPC.HitInfo hit)
@@ -315,27 +310,27 @@ public class LumberJackProfile : ITownNPCProfile
     public Asset<Texture2D> GetTextureNPCShouldUse(NPC npc)
     {
         if (npc.IsABestiaryIconDummy && !npc.ForcePartyHatOn)
-            return Request<Texture2D>("Fargowiltas/Content/NPCs/LumberJack");
+            return Request<Texture2D>("Fargowiltas/Content/NPCs/LumberJackNPC/LumberJack");
         if (npc.IsABestiaryIconDummy && npc.ForcePartyHatOn)
-            return Request<Texture2D>("Fargowiltas/Content/NPCs/LumberJack_Party");
+            return Request<Texture2D>("Fargowiltas/Content/NPCs/LumberJackNPC/LumberJack_Party");
 
         if (npc.IsShimmerVariant)
         {
             if (npc.altTexture == 1)
             {
-                return Request<Texture2D>("Fargowiltas/Content/NPCs/Lumberjack_Shimmer_Party");
+                return Request<Texture2D>("Fargowiltas/Content/NPCs/LumberJackNPC/LumberJack_Shimmer_Party");
             }
             else
             {
-                return Request<Texture2D>("Fargowiltas/Content/NPCs/Lumberjack_Shimmer");
+                return Request<Texture2D>("Fargowiltas/Content/NPCs/LumberJackNPC/LumberJack_Shimmer");
             }
         }
 
         if (npc.altTexture == 1)
-            return Request<Texture2D>("Fargowiltas/Content/NPCs/LumberJack_Party");
+            return Request<Texture2D>("Fargowiltas/Content/NPCs/LumberJackNPC/LumberJack_Party");
 
-        return Request<Texture2D>("Fargowiltas/Content/NPCs/LumberJack");
+        return Request<Texture2D>("Fargowiltas/Content/NPCs/LumberJackNPC/LumberJack");
     }
 
-    public int GetHeadTextureIndex(NPC npc) => GetModHeadSlot("Fargowiltas/Content/NPCs/LumberJack_Head");
+    public int GetHeadTextureIndex(NPC npc) => GetModHeadSlot("Fargowiltas/Content/NPCs/LumberJackNPC/LumberJack_Head");
 }

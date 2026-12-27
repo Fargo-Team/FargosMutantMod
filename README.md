@@ -23,7 +23,7 @@ Bug reports and suggestions can be submitted through the repository's [Issues](h
 
 Unofficial versions are not endorsed, supported, or maintained by the Fargo Team. We have no intention of supporting or maintaining adaptations outside our official development and distribution channels.
 
-This project is licensed under the GNU General Public License v3.0. See LICENSE for the full license text.
+This project is licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE) for the full license text.
 
 The rights granted under the GPL do not imply any endorsement, affiliation, or official association with the Fargo Team. Unofficial versions must not misrepresent themselves as official Fargo Team releases.
 

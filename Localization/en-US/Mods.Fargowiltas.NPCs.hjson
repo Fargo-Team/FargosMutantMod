@@ -110,7 +110,7 @@ Abominationn: {
 		Generic16: Go away, you're messing up my low% social interaction challenge.
 		Generic17: I bet I can hold more items than you.
 		NoDeaths: You haven't died yet. I'm right here if you wanna change that.
-		YesDeaths: You've died {0} times, and I'm alive, I'm pretty sure that makes me better than you.
+		YesDeaths: You've died {0} times, and I'm alive. I'm pretty sure that makes me better than you.
 		PostAbomDeaths: You've died {0} times, and I didn't die when you beat me, I'm pretty sure that still makes me better than you.
 		// npcs
 		Mutant1: My sibling always tells me that I can't get stronger through gear alone. They just don't get it…

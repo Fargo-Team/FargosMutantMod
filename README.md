@@ -38,6 +38,3 @@ For information about project ownership, see [FARGO_TEAM.md](FARGO_TEAM.md).
 - [Fargo Discord](https://discord.gg/Rgen4Vv)
 - [Fargo Wiki](https://fargosmods.wiki.gg)
 
-## License
-
-This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.

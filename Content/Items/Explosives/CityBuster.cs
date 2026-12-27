@@ -1,4 +1,5 @@
-﻿using Fargowiltas.Common.Configs;
+﻿using Fargowiltas.Common;
+using Fargowiltas.Common.Configs;
 using Fargowiltas.Content.Items.Misc;
 using Fargowiltas.Content.Items.Tiles;
 using Fargowiltas.Content.Projectiles;
@@ -49,6 +50,8 @@ public class CityBuster : ModItem
     public override bool CanUseItem(Player player)
     {
         if (player.HasBuff(BuffID.NoBuilding))
+            return false;
+        if (SubworldHelper.AnySubworld())
             return false;
         return base.CanUseItem(player);
     }
@@ -211,7 +214,7 @@ public class CityBusterBomb : ModProjectile
             SoundEngine.PlaySound(ExplosionSound with { Volume = 0.8f, PauseBehavior = PauseBehavior.PauseWithGame }, Projectile.Center);
         }
 
-        if (Main.netMode == NetmodeID.MultiplayerClient)
+        if (Main.netMode == NetmodeID.MultiplayerClient || SubworldHelper.AnySubworld())
         {
             return;
         }

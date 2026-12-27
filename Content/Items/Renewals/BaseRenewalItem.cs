@@ -1,4 +1,6 @@
-﻿using Terraria;
+﻿using Fargowiltas.Common;
+using Terraria;
+using Terraria.Graphics.Renderers;
 using Terraria.ID;
 using Terraria.ModLoader;
 
@@ -42,6 +44,11 @@ public abstract class BaseRenewalItem : ModItem
         Item.noMelee = true;
         Item.shoot = ProjectileID.WoodenArrowFriendly;
         Item.shootSpeed = 5f;
+    }
+
+    public override bool CanUseItem(Player player)
+    {
+        return !SubworldHelper.AnySubworld();
     }
 
     public override void AddRecipes()

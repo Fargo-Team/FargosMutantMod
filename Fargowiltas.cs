@@ -122,6 +122,8 @@ public class Fargowiltas : Mod
     public static Mod AlchemistNPCMod;
     public static Mod AlchemistNPCLiteMod;
 
+    public static Mod SubworldLibrary;
+
     public override void Load()
     {
         Instance = this;
@@ -178,6 +180,7 @@ public class Fargowiltas : Mod
         ModLoader.TryGetMod("NoxusBoss", out WoTG);
         ModLoader.TryGetMod("AlchemistNPC", out AlchemistNPCMod);
         ModLoader.TryGetMod("AlchemistNPCLite", out AlchemistNPCLiteMod);
+        ModLoader.TryGetMod("SubworldLibrary", out SubworldLibrary);
     }
 
     public override void Unload()

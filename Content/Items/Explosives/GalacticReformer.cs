@@ -1,4 +1,5 @@
-﻿using Microsoft.Xna.Framework;
+﻿using Fargowiltas.Common;
+using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using ReLogic.Content;
 using System;
@@ -39,6 +40,15 @@ public class GalacticReformer : ModItem
         Item.noMelee = true;
         Item.shoot = ModContent.ProjectileType<GalacticReformerBomb>();
         Item.shootSpeed = 5f;
+    }
+
+    public override bool CanUseItem(Player player)
+    {
+        if (player.HasBuff(BuffID.NoBuilding))
+            return false;
+        if (SubworldHelper.AnySubworld())
+            return false;
+        return base.CanUseItem(player);
     }
 
     public override void AddRecipes()
@@ -165,6 +175,8 @@ public class GalacticReformerBomb : ModProjectile
 
     public override void OnKill(int timeLeft)
     {
+        if (SubworldHelper.AnySubworld())
+            return; 
         Vector2 position = Projectile.Center;
 
         for (int x = -radius; x <= radius; x++)

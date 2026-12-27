@@ -1,4 +1,5 @@
-﻿using Fargowiltas.Common.Configs;
+﻿using Fargowiltas.Common;
+using Fargowiltas.Common.Configs;
 using Fargowiltas.Common.Systems;
 using Fargowiltas.Content.Items.Misc;
 using Fargowiltas.Content.Projectiles.Explosives;
@@ -38,6 +39,15 @@ public class InstaPond : ModItem
         Item.noMelee = true;
         Item.shoot = ModContent.ProjectileType<InstaPondProj>();
         Item.shootSpeed = 5f;
+    }
+
+    public override bool CanUseItem(Player player)
+    {
+        if (player.HasBuff(BuffID.NoBuilding))
+            return false;
+        if (SubworldHelper.AnySubworld())
+            return false;
+        return base.CanUseItem(player);
     }
     public override void HoldItem(Player player)
     {

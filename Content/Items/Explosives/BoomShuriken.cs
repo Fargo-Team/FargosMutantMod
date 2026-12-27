@@ -1,4 +1,5 @@
-﻿using Fargowiltas.Content.Projectiles.Explosives;
+﻿using Fargowiltas.Common;
+using Fargowiltas.Content.Projectiles.Explosives;
 using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
@@ -31,6 +32,14 @@ public class BoomShuriken : ModItem
         Item.rare = ItemRarityID.Blue;
         Item.shoot = ModContent.ProjectileType<ShurikenProj>();
         Item.shootSpeed = 11f;
+    }
+    public override bool CanUseItem(Player player)
+    {
+        if (player.HasBuff(BuffID.NoBuilding))
+            return false;
+        if (SubworldHelper.AnySubworld())
+            return false;
+        return base.CanUseItem(player);
     }
     public override float UseSpeedMultiplier(Player player)
     {

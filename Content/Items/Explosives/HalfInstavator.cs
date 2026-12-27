@@ -1,3 +1,4 @@
+using Fargowiltas.Common;
 using Fargowiltas.Common.Configs;
 using Fargowiltas.Common.Systems;
 using Fargowiltas.Content.Projectiles.Explosives;
@@ -37,6 +38,8 @@ public class HalfInstavator : ModItem
     public override bool CanUseItem(Player player)
     {
         if (player.HasBuff(BuffID.NoBuilding))
+            return false;
+        if (SubworldHelper.AnySubworld())
             return false;
         return base.CanUseItem(player);
     }

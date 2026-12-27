@@ -1,4 +1,5 @@
-﻿using Fargowiltas.Common.Configs;
+﻿using Fargowiltas.Common;
+using Fargowiltas.Common.Configs;
 using Fargowiltas.Common.Systems;
 using Fargowiltas.Content.Items.Misc;
 using Fargowiltas.Content.Items.Tiles;
@@ -39,6 +40,15 @@ public class InstaTrack : ModItem
         Item.noUseGraphic = true;
         Item.noMelee = true;
         Item.shoot = ModContent.ProjectileType<InstatrackProj>();
+    }
+
+    public override bool CanUseItem(Player player)
+    {
+        if (player.HasBuff(BuffID.NoBuilding))
+            return false;
+        if (SubworldHelper.AnySubworld())
+            return false;
+        return base.CanUseItem(player);
     }
 
     public override void HoldItem(Player player)

@@ -1,4 +1,5 @@
-﻿using Fargowiltas.Content.Items.Tiles;
+﻿using Fargowiltas.Common;
+using Fargowiltas.Content.Items.Tiles;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using ReLogic.Content;
@@ -40,6 +41,15 @@ public class UniversalCollapse : ModItem
         Item.noMelee = true;
         Item.shoot = ModContent.ProjectileType<UniversalCollapseBomb>();
         Item.shootSpeed = 5f;
+    }
+
+    public override bool CanUseItem(Player player)
+    {
+        if (player.HasBuff(BuffID.NoBuilding))
+            return false;
+        if (SubworldHelper.AnySubworld())
+            return false;
+        return base.CanUseItem(player);
     }
 
     public override void AddRecipes()
@@ -151,6 +161,8 @@ public class UniversalCollapseBomb : ModProjectile
 
     public override void OnKill(int timeLeft)
     {
+        if (SubworldHelper.AnySubworld())
+            return;
         for (int i = 0; i < Main.maxTilesX; i++)
         {
             for (int j = 0; j < Main.maxTilesY; j++)

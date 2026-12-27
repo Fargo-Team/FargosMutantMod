@@ -21,7 +21,7 @@ public class HolyGrail : BaseSpawnBooster
 }
 public class HolyGrailBuff : BaseSpawnBoosterBuff
 {
-    public HolyGrailBuff() : base(() => [NPCID.Tim], () => Main.LocalPlayer.ZoneRockLayerHeight && (double)Main.LocalPlayer.Center.Y / 16 > (Main.rockLayer + Main.maxTilesY) / 2.0, Main.LocalPlayer.hasGemRobe ? 0.15f : 0.1f)
+    public HolyGrailBuff() : base(() => [NPCID.Tim], (player) => player.ZoneRockLayerHeight && (double)player.Center.Y / 16 > (Main.rockLayer + Main.maxTilesY) / 2.0, 0.1f)
     {
     }
 }

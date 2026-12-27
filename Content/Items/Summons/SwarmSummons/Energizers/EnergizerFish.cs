@@ -21,6 +21,7 @@ public class EnergizerFish : ModItem
             .AddIngredient(ItemID.SharkFin, 20)
             .AddIngredient(ItemID.LunarOre, 50)
             .AddTile<LuminiteOmniforgeTile>()
+            .DisableDecraft()
             .Register();
     }
 }

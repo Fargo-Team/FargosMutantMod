@@ -108,14 +108,16 @@ public class BridgeAtomizer : ModItem
                                 if (Main.tile[pos].HasTile && Main.tile[pos].TileType > TileID.Dirt && TileID.Sets.Platforms[Main.tile[pos].TileType] && FargoGlobalProjectile.OkayToDestroyTileAt(pos.X, pos.Y))
                                 {
                                     WorldGen.KillTile(pos.X, pos.Y, noItem: true);
+                                    if (Main.netMode != NetmodeID.SinglePlayer)
+                                        NetMessage.SendTileSquare(-1, pos.X, pos.Y, 1);
                                     continue;
                                 }
                                 break;
                             }
                         }
 
-                        if (Main.netMode != NetmodeID.SinglePlayer)
-                            NetMessage.SendTileSquare(-1, tileCenter.X - left, tileCenter.Y, left + right, 1, TileChangeType.None);
+                        //if (Main.netMode != NetmodeID.SinglePlayer)
+                        //    NetMessage.SendTileSquare(-1, tileCenter.X - left, tileCenter.Y, left + right, 1, TileChangeType.None);
                     }
                     
                 }

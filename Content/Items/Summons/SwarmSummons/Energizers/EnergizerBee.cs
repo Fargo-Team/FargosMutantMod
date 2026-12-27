@@ -22,6 +22,7 @@ public class EnergizerBee : ModItem
             .AddIngredient(ItemID.Stinger, 222)
             .AddIngredient(ItemID.LunarOre, 50)
             .AddTile<LuminiteOmniforgeTile>()
+            .DisableDecraft()
             .Register();
     }
 }

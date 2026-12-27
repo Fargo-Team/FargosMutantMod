@@ -78,6 +78,7 @@ public class InstaPondProj : ModProjectile
                 if (y == height || Math.Abs(x) == width / 2)
                 {
                     WorldGen.PlaceTile(xPosition, yPosition, TileID.StoneSlab);
+                    NetMessage.SendTileSquare(-1, xPosition, yPosition, 1);
                 }
                 else
                 {

@@ -21,6 +21,7 @@ public class EnergizerWall : ModItem
             .AddIngredient(ItemID.HellstoneBar, 75)
             .AddIngredient(ItemID.LunarOre, 50)
             .AddTile<LuminiteOmniforgeTile>()
+            .DisableDecraft()
             .Register();
     }
 }

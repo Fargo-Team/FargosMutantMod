@@ -54,8 +54,8 @@ InstaBridge: {
 	DisplayName: Instabridge
 	Tooltip:
 		'''
-		Creates a bridge of platforms at your cursor with no length limit
-		Will not break any blocks and stops when it hits a solid block
+		Creates an infinitely long bridge of platforms at your cursor
+		Stops when it hits a solid block, and refunds any platforms it cannot place
 		'''
 }
 
@@ -63,8 +63,8 @@ InstaTrack: {
 	DisplayName: Instatrack
 	Tooltip:
 		'''
-		Creates a minecart track at your cursor with no length limit
-		Will not break any blocks and stops when it hits a solid block
+		Creates an infinitely long minecart track at your cursor
+		Stops when it hits a solid block, and refunds any tracks it cannot place
 		'''
 }
 
@@ -92,8 +92,8 @@ MiniInstaBridge: {
 	DisplayName: Mini Instabridge
 	Tooltip:
 		'''
-		Creates an up to 400 tile long bridge of platforms at your cursor
-		Will not break any blocks and stops when it hits a solid block
+		Creates a long bridge of platforms at your cursor
+		Stops when it hits a solid block, and refunds any platforms it cannot place
 		'''
 }
 
@@ -101,8 +101,8 @@ ObsidianInstaBridge: {
 	DisplayName: Obsidian Instabridge
 	Tooltip:
 		'''
-		Creates a bridge of obsidian platforms at your cursor with no length limit
-		Will not break any blocks and stops when it hits a solid block
+		Creates an infinitely long bridge of obsidian platforms at your cursor
+		Stops when it hits a solid block, and refunds any platforms it cannot place
 		'''
 }
 
@@ -133,7 +133,6 @@ BattleCry: {
 		Left click to toggle increased spawn rates
 		Right click to toggle decreased spawn rates
 		Decreased effect during events
-		Does not stack with [i:BattlePotion][i:CalmingPotion][i:WaterCandle][i:PeaceCandle][i:Fargowiltas/WarHorn]
 		May also be toggled between modes by right clicking the item in the inventory
 		'''
 	Battle: Battle
@@ -1118,38 +1117,18 @@ MatthewVanity: {
 	Tooltip: "'Might bite'"
 }
 
-LumberHat: {
-	DisplayName: Lumberjack's Hat
+LumberJackHat: {
+	DisplayName: LumberJack's Hat
 	Tooltip: ""
 }
 
-LumberjackBody: {
-	DisplayName: Lumberjack Body
+LumberJackBody: {
+	DisplayName: LumberJack's Shirt
 	Tooltip: ""
 }
 
-LumberjackMask: {
-	DisplayName: Lumberjack Mask
-	Tooltip: ""
-}
-
-LumberjackPants: {
-	DisplayName: Lumberjack Pants
-	Tooltip: ""
-}
-
-MutantBody: {
-	DisplayName: Ancient Mutant Body
-	Tooltip: ""
-}
-
-MutantMask: {
-	DisplayName: Ancient Mutant Mask
-	Tooltip: ""
-}
-
-MutantPants: {
-	DisplayName: Ancient Mutant Pants
+LumberJackPants: {
+	DisplayName: LumberJack's Pants
 	Tooltip: ""
 }
 
@@ -1387,7 +1366,7 @@ MiniDirtInstaBridge: {
 	Tooltip:
 		'''
 		Creates a small bridge of dirt at your cursor
-		Will not break any blocks
+		Stops when it hits a solid block, and refunds any dirt it cannot place
 		'''
 }
 
@@ -1467,10 +1446,9 @@ AutoSummoner: {
 	DisplayName: Bewitching Wand
 	Tooltip:
 		'''
-		Automatically summons minions for you
-		Effect works passively from inventory or vanity slots
+		Automatically summons minions for you shortly after respawning or entering a world
+		Effect works from inventory or vanity slots
 		Uses the leftmost minion weapon in your hotbar
-		Mana is spent as normal
 		'''
 }
 
@@ -1519,6 +1497,7 @@ PotionCooler: {
 		Stores potions and grants you their buffs
 		Potions stored within are shared between all players
 		Toggles are not shared between players
+		Cannot store potions with a buff duration below 2 minutes
 		'Cracking open a cold one'
 		'''
 }
@@ -1576,7 +1555,7 @@ MiniObsidianInstaBridge: {
 	Tooltip:
 		'''
 		Creates a long bridge of obsidian platforms at your cursor
-		Will not break any blocks and stops when it hits a solid block
+		Stops when it hits a solid block, and refunds any platforms it cannot place
 		'''
 }
 
@@ -1595,7 +1574,7 @@ WarHorn: {
 		'''
 		Left click to toggle greatly increased spawn rates
 		Right click to toggle greatly decreased spawn rates
-		Does not stack with [i:BattlePotion][i:CalmingPotion][i:WaterCandle][i:PeaceCandle][i:Fargowiltas/BattleCry]
+		Decreased effect during events
 		May also be toggled between modes by right clicking the item in the inventory
 		'''
 	War: War
@@ -1630,4 +1609,21 @@ ShimmerDowser: {
 	DisplayName: Aether Dowsing Rod
 	Tooltip: When held, vibrates and glows brighter the closer you are to an [s:Fargowiltas/Shimmer] Aether Lake
 	NoShimmer: "[c/AAAAAA:[It seems the rod can't sense] [s:Fargowiltas/Shimmer] [c/AAAAAA:The Aether in this world...][c/AAAAAA:]]"
+}
+
+SpawnBooster.ConditionTooltip: Buff icon turns purple when spawn conditions are met
+
+Fintail: {
+	DisplayName: Fintail
+	Tooltip: ""
+}
+
+PolyphemicLens: {
+	DisplayName: Polyphemic Lens
+	Tooltip: ""
+}
+
+StomachMouthVest: {
+	DisplayName: Stomach Mouth Vest
+	Tooltip: "'Will bite'"
 }

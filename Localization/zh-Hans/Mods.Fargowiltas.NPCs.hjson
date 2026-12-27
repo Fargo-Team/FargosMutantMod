@@ -242,9 +242,9 @@ Deviantt: {
 		DownedEridanus: 谢谢你，谢谢你，太谢谢你把那个讨厌鬼好好教训了一顿！我确实还得赚钱，不过要不是这样，我保证所有商品和门票都会给你打折！
 		DownedAbom: 天哪，真不敢相信你比我还先打败了我大哥！倒不是我生气了，这其实真的很酷。继续加油！
 		DownedMutant: 嘿，既然你现在是这儿最强的人，介意把你的名字和肖像卖给我吗？……什么？我是不是在写一出关于你旅程的戏剧？哦，那主意可好多了！
-		// MatthewMissing1: If you can find my hat for me, I'll help you out!
-		// MatthewMissing2: I really need my hat back before I can help you with anything! Go look around!
-		// MatthewMissing3: My hat shouldn't be far from here... Please find him for me!
+		MatthewMissing1: 如果你能帮我找到我的帽子，我就来助你！
+		MatthewMissing2: 在能帮你之前，我必须先把帽子拿回来！去四处找找看吧！
+		MatthewMissing3: 我的帽子应该就在附近……帮我找找它！
 		// other
 		BloodMoon: 天哪，幸好我不会变成那样。
 		Hardmode: 我不知道地狱里那个肉乎乎的大家伙怎么得罪你了，不过你杀了它之后，放出了一堆很酷的怪物让我找，所以谢啦！

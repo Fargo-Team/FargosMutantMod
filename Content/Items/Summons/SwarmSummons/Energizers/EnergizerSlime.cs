@@ -21,6 +21,7 @@ public class EnergizerSlime : ModItem
             .AddIngredient(ItemID.Gel, 1000)
             .AddIngredient(ItemID.LunarOre, 50)
             .AddTile<LuminiteOmniforgeTile>()
+            .DisableDecraft()
             .Register();
     }
 }

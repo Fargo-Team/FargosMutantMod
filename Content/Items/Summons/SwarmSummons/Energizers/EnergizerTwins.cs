@@ -22,6 +22,7 @@ public class EnergizerTwins : ModItem
             .AddIngredient(ItemID.SoulofLight, 66)
             .AddIngredient(ItemID.LunarOre, 50)
             .AddTile<LuminiteOmniforgeTile>()
+            .DisableDecraft()
             .Register();
     }
 }

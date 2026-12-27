@@ -91,9 +91,11 @@ public class InstaProj : ModProjectile
                 {
                     WorldGen.PlaceTile(xPosition, y, TileID.Rope);
                 }
+
+                NetMessage.SendTileSquare(-1, xPosition, y, 1);
             }
         }
 
-        NetMessage.SendTileSquare(-1, (int)(position.X / 16.0f) - 3, yStart, 7, yEnd - yStart + 1);
+        //NetMessage.SendTileSquare(-1, (int)(position.X / 16.0f) - 3, yStart, 7, yEnd - yStart + 1);
     }
 }

@@ -22,7 +22,7 @@ public class DilutedRainbowMatter : BaseSpawnBooster
 }
 public class DilutedRainbowMatterBuff : BaseSpawnBoosterBuff
 {
-    public DilutedRainbowMatterBuff() : base(() => [NPCID.RainbowSlime], () => Main.LocalPlayer.ZoneHallow && Main.IsItRaining && (Main.LocalPlayer.ZoneOverworldHeight || Main.LocalPlayer.ZoneSkyHeight) && Main.hardMode, 0.2f)
+    public DilutedRainbowMatterBuff() : base(() => [NPCID.RainbowSlime], (player) => player.ZoneHallow && Main.IsItRaining && (player.ZoneOverworldHeight || player.ZoneSkyHeight) && Main.hardMode, 0.2f)
     {
     }
 }

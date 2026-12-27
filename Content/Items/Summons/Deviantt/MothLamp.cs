@@ -22,7 +22,7 @@ public class MothLamp : BaseSpawnBooster
 }
 public class MothLampBuff : BaseSpawnBoosterBuff
 {
-    public MothLampBuff() : base(() => [NPCID.Moth], () => Main.LocalPlayer.ZoneJungle && !Main.LocalPlayer.ZoneLihzhardTemple && !Main.LocalPlayer.ZoneCrimson && !Main.LocalPlayer.ZoneCorrupt && Main.hardMode && (Main.LocalPlayer.ZoneDirtLayerHeight || Main.LocalPlayer.ZoneRockLayerHeight), 0.08f)
+    public MothLampBuff() : base(() => [NPCID.Moth], (player) => player.ZoneJungle && !player.ZoneLihzhardTemple && !player.ZoneCrimson && !player.ZoneCorrupt && Main.hardMode && (player.ZoneDirtLayerHeight || player.ZoneRockLayerHeight), 0.08f)
     {
     }
 }

@@ -40,6 +40,7 @@ StatSheet: {
 	// PlacementSpeed: Placement Speed: {0}%
 	// SpawnRate: Spawn Rate: {0}%
 	// MaxSpawns: Max Spawns: {0}
+	// GolfScore: Golf Score: {0}
 	// melee
 	// Melee: Melee
 	// MeleeDamage: Melee Damage: {0}%

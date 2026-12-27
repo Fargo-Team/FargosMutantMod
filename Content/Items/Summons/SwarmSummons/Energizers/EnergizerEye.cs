@@ -21,6 +21,7 @@ public class EnergizerEye : ModItem
             .AddIngredient(ItemID.Lens, 120)
             .AddIngredient(ItemID.LunarOre, 50)
             .AddTile<LuminiteOmniforgeTile>()
+            .DisableDecraft()
             .Register();
     }
 }

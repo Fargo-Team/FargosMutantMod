@@ -21,6 +21,7 @@ public class EnergizerBrain : ModItem
             .AddIngredient(ItemID.Vertebrae, 60)
             .AddIngredient(ItemID.LunarOre, 50)
             .AddTile<LuminiteOmniforgeTile>()
+            .DisableDecraft()
             .Register();
     }
 }

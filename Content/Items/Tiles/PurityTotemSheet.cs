@@ -19,6 +19,7 @@ public class PurityTotemSheet : ModTile
         TileObjectData.newTile.CopyFrom(TileObjectData.Style2xX);
         TileObjectData.newTile.Height = 3;
         TileObjectData.newTile.CoordinateHeights = [16, 16, 16, 16];
+        TileObjectData.newTile.DrawYOffset = 2;
         TileObjectData.addTile(Type);
 
         LocalizedText name = CreateMapEntryName();

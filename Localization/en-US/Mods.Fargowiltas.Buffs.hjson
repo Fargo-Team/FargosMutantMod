@@ -15,7 +15,7 @@ WoodDrop: {
 
 BigSuckBuff: {
 	DisplayName: Black Hole
-	Description: Every item is being pulled into your inventory
+	Description: Items are being pulled into your inventory
 }
 
 CoolCrabBuff: {

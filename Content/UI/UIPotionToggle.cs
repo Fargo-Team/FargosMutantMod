@@ -39,7 +39,7 @@ public class UIPotionToggle : UIElement
             modPlayer.PotionToggler.Toggles[ItemID].ToggleBool = !modPlayer.PotionToggler.Toggles[ItemID].ToggleBool;
 
             if (Main.netMode == NetmodeID.MultiplayerClient)
-                modPlayer.SyncPotionToggle(ItemID);
+                modPlayer.SyncPotionToggle(ItemID, true);
         }
 
         bool toggled = Main.LocalPlayer.GetPotionToggleValue(ItemID);

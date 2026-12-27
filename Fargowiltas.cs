@@ -27,6 +27,7 @@ using Terraria.GameContent.Events;
 using Terraria.ID;
 using Terraria.Localization;
 using Terraria.ModLoader;
+using Terraria.ModLoader.IO;
 using static Fargowiltas.Content.Items.Tiles.EnchantedTreeTileEntity;
 
 [assembly: InternalsVisibleTo("FargowiltasSouls")]
@@ -121,6 +122,8 @@ public class Fargowiltas : Mod
     public static Mod AlchemistNPCMod;
     public static Mod AlchemistNPCLiteMod;
 
+    public static Mod SubworldLibrary;
+
     public override void Load()
     {
         Instance = this;
@@ -177,6 +180,7 @@ public class Fargowiltas : Mod
         ModLoader.TryGetMod("NoxusBoss", out WoTG);
         ModLoader.TryGetMod("AlchemistNPC", out AlchemistNPCMod);
         ModLoader.TryGetMod("AlchemistNPCLite", out AlchemistNPCLiteMod);
+        ModLoader.TryGetMod("SubworldLibrary", out SubworldLibrary);
     }
 
     public override void Unload()
@@ -311,9 +315,8 @@ public class Fargowiltas : Mod
 
                         string categoryKey = (string)args[1];
 
-
-                        string iconPath = args[3].GetType() == typeof(string) ? (string)args[3] : null;
-                        Func<bool> condition = args[4].GetType() == typeof(Func<bool>) ? (Func<bool>)args[4] : null;
+                        var iconPath = args[3] as string;
+                        var condition = args[4] as Func<bool>;
 
                         StatCategory.Create((string)args[1], (string)args[2], iconPath, condition).RegisterCategory();
                     }
@@ -700,7 +703,23 @@ public class Fargowiltas : Mod
                 case PacketID.SyncOnePotionToggle: // Sync one potion toggle
                     {
                         Player player = Main.player[reader.ReadByte()];
-                        player.SetPotionToggleValue(reader.ReadInt32(), reader.ReadBoolean());
+                        int itemID = reader.ReadInt32();
+                        bool togglebool = reader.ReadBoolean();
+                        bool broadcast = reader.ReadBoolean();
+                        player.SetPotionToggleValue(itemID, togglebool);
+
+                        if (Main.netMode == NetmodeID.Server && broadcast) // broadcast to other clients
+                        {
+                            ModPacket packet = Fargowiltas.Instance.GetPacket();
+
+                            packet.Write((byte)PacketID.SyncOnePotionToggle); // sync one toggle
+                            packet.Write((byte)player.whoAmI);
+                            packet.Write(itemID);
+                            packet.Write(togglebool);
+                            packet.Write(false);
+
+                            packet.Send(ignoreClient: player.whoAmI);
+                        }
                     }
                     break;
                 case PacketID.BetsySummon:

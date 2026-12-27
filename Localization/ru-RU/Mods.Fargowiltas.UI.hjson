@@ -40,6 +40,7 @@ StatSheet: {
 	PlacementSpeed: Скорость размещения: {0}%
 	SpawnRate: Скорость появления врагов: {0}%
 	MaxSpawns: Макс. кол-во врагов: {0}
+	GolfScore: Очки в гольфе: {0}
 	// melee
 	Melee: Ближние
 	MeleeDamage: Урон: {0}%
@@ -172,8 +173,8 @@ PotionCooler: {
 	FlaskWarn: "[c/FFFF99:Предупреждение:] Активен может быть только один флакон! (Активен: {0})"
 	Store: Хранить
 	Completion: Ещё {0} до заполнения
-	EnableAll: Включить всё
-	DisableAll: Выключить всё
+	EnableAll: Вкл. всё
+	DisableAll: Выкл. всё
 }
 
 EnchantedTree: {

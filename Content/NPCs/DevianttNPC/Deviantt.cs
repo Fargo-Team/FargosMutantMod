@@ -4,6 +4,7 @@ using Fargowiltas.Content.Items.Summons.Deviantt;
 using Fargowiltas.Content.Items.Tiles;
 using Fargowiltas.Content.NPCs.AbominationnNPC;
 using Fargowiltas.Content.NPCs.DevianttNPC.Vanity;
+using Fargowiltas.Content.NPCs.LumberJackNPC;
 using Fargowiltas.Content.NPCs.MutantNPC;
 using Fargowiltas.Content.Projectiles;
 using Fargowiltas.Content.UI.Emotes;
@@ -62,7 +63,7 @@ public class Deviantt : ModNPC
         NPC.Happiness.SetBiomeAffection<JungleBiome>(AffectionLevel.Hate);
 
         NPC.Happiness.SetNPCAffection<Mutant>(AffectionLevel.Love);
-        NPC.Happiness.SetNPCAffection<Abominationn>(AffectionLevel.Love);
+        NPC.Happiness.SetNPCAffection<Abominationn>(AffectionLevel.Like);
         //NPC.Happiness.SetNPCAffection(NPCID.BestiaryGirl, AffectionLevel.Like);
         //NPC.Happiness.SetNPCAffection(NPCID.Guide, AffectionLevel.Like);
         //NPC.Happiness.SetNPCAffection(NPCID.Princess, AffectionLevel.Like);

@@ -22,7 +22,7 @@ public class AmalgamatedSkull : BaseSpawnBooster
 }
 public class AmalgamatedSkullBuff : BaseSpawnBoosterBuff
 {
-    public AmalgamatedSkullBuff() : base(() => [NPCID.SkeletonSniper, NPCID.TacticalSkeleton, NPCID.SkeletonCommando], () => Main.LocalPlayer.ZoneDungeon && NPC.downedBoss3 && NPC.downedPlantBoss && Main.hardMode, 0.3f)
+    public AmalgamatedSkullBuff() : base(() => [NPCID.SkeletonSniper, NPCID.TacticalSkeleton, NPCID.SkeletonCommando], (player) => player.ZoneDungeon && NPC.downedBoss3 && NPC.downedPlantBoss && Main.hardMode, 0.3f)
     {
     }
 }

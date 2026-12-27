@@ -21,6 +21,7 @@ public class EnergizerWorm : ModItem
             .AddIngredient(ItemID.RottenChunk, 60)
             .AddIngredient(ItemID.LunarOre, 50)
             .AddTile<LuminiteOmniforgeTile>()
+            .DisableDecraft()
             .Register();
     }
 }

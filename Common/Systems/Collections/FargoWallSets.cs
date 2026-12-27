@@ -7,10 +7,8 @@ namespace Fargowiltas.Common.Systems.Collections;
 [ReinitializeDuringResizeArrays]
 public static class FargoWallSets
 {
-    public static SetFactory WallFactory = new(WallLoader.WallCount, "Fargowiltas/WallID", Search);
-    public static IdDictionary Search = IdDictionary.Create<WallID, int>();
-    public static bool[] InstaCannotDestroy = WallFactory.CreateBoolSet(false);
-    public static bool[] DungeonWall = WallFactory.CreateBoolSet(false,
+    public static bool[] InstaCannotDestroy = WallID.Sets.Factory.CreateNamedSet(nameof(InstaCannotDestroy)).RegisterBoolSet();
+    public static bool[] DungeonWall = WallID.Sets.Factory.CreateNamedSet(nameof(DungeonWall)).RegisterBoolSet(false,
         WallID.BlueDungeonSlabUnsafe,
         WallID.BlueDungeonTileUnsafe,
         WallID.BlueDungeonUnsafe,

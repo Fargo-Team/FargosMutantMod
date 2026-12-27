@@ -21,6 +21,7 @@ public class EnergizerDeer : ModItem
             .AddIngredient(ItemID.FlinxFur, 30)
             .AddIngredient(ItemID.LunarOre, 50)
             .AddTile<LuminiteOmniforgeTile>()
+            .DisableDecraft()
             .Register();
     }
 }

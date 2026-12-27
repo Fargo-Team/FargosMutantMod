@@ -1,4 +1,5 @@
-﻿using Microsoft.Xna.Framework;
+﻿using Fargowiltas.Common;
+using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using ReLogic.Content;
 using System;
@@ -41,10 +42,20 @@ public class GalacticReformer : ModItem
         Item.shootSpeed = 5f;
     }
 
+    public override bool CanUseItem(Player player)
+    {
+        if (player.HasBuff(BuffID.NoBuilding))
+            return false;
+        if (SubworldHelper.AnySubworld())
+            return false;
+        return base.CanUseItem(player);
+    }
+
     public override void AddRecipes()
     {
         CreateRecipe()
         .AddIngredient(ItemID.Dynamite, 500)
+        .AddIngredient(ItemID.ShroomiteBar, 20)
         .AddTile(TileID.Hellforge)
 
         .Register();
@@ -153,10 +164,19 @@ public class GalacticReformerBomb : ModProjectile
         return base.OnTileCollide(oldVelocity);
     }
 
+    public override bool TileCollideStyle(ref int width, ref int height, ref bool fallThrough, ref Vector2 hitboxCenterFrac)
+    {
+        width = 30; //these must be smaller than 32x32 to prevent clipping through blocks below the player 
+        height = 30;
+        return base.TileCollideStyle(ref width, ref height, ref fallThrough, ref hitboxCenterFrac);
+    }
+
     private const int radius = 300; //bigger = boomer
 
     public override void OnKill(int timeLeft)
     {
+        if (SubworldHelper.AnySubworld())
+            return; 
         Vector2 position = Projectile.Center;
 
         for (int x = -radius; x <= radius; x++)

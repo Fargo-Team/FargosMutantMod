@@ -21,6 +21,7 @@ public class EnergizerBetsy : ModItem
             .AddIngredient(ItemID.DefenderMedal, 150)
             .AddIngredient(ItemID.LunarOre, 50)
             .AddTile<LuminiteOmniforgeTile>()
+            .DisableDecraft()
             .Register();
     }
 }

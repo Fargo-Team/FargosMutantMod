@@ -21,6 +21,7 @@ public class EnergizerCultist : ModItem
             .AddIngredient(ItemID.Ectoplasm, 50)
             .AddIngredient(ItemID.LunarOre, 50)
             .AddTile<LuminiteOmniforgeTile>()
+            .DisableDecraft()
             .Register();
     }
 }

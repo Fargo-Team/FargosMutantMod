@@ -1,4 +1,5 @@
-﻿using Microsoft.Xna.Framework;
+﻿using Fargowiltas.Common;
+using Microsoft.Xna.Framework;
 using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
@@ -16,6 +17,11 @@ public class MapViewer : ModItem
         Item.useAnimation = 30;
         Item.useTime = 30;
         Item.useStyle = ItemUseStyleID.Shoot;
+    }
+
+    public override bool CanUseItem(Player player)
+    {
+        return !SubworldHelper.AnySubworld();
     }
 
     public override bool? UseItem(Player player)

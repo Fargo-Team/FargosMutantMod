@@ -27,6 +27,7 @@ public class EnergizerDarkMage : ModItem
             .AddIngredient(ItemID.DefenderMedal, 50)
             .AddIngredient(ItemID.LunarOre, 50)
             .AddTile<LuminiteOmniforgeTile>()
+            .DisableDecraft()
             .Register();
     }
 }

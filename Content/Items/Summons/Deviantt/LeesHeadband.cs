@@ -21,7 +21,7 @@ public class LeesHeadband : BaseSpawnBooster
 }
 public class LeesHeadbandBuff : BaseSpawnBoosterBuff
 {
-    public LeesHeadbandBuff() : base(() => [NPCID.BoneLee], () => Main.LocalPlayer.ZoneDungeon && NPC.downedBoss3 && NPC.downedPlantBoss && Main.hardMode, 0.4f)
+    public LeesHeadbandBuff() : base(() => [NPCID.BoneLee], (player) => player.ZoneDungeon && NPC.downedBoss3 && NPC.downedPlantBoss && Main.hardMode, 0.4f)
     {
     }
 }

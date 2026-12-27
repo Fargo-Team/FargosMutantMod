@@ -24,6 +24,7 @@ public class EnergizerMoon : ModItem
             .AddIngredient(ItemID.FragmentStardust, 40)
             .AddIngredient(ItemID.LunarOre, 200)
             .AddTile<LuminiteOmniforgeTile>()
+            .DisableDecraft()
             .Register();
     }
 }

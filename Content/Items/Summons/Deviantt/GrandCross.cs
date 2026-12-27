@@ -21,7 +21,7 @@ public class GrandCross : BaseSpawnBooster
 }
 public class GrandCrossBuff : BaseSpawnBoosterBuff
 {
-    public GrandCrossBuff() : base(() => [NPCID.Paladin], () => Main.LocalPlayer.ZoneDungeon && NPC.downedBoss3 && NPC.downedPlantBoss && Main.hardMode, 0.3f)
+    public GrandCrossBuff() : base(() => [NPCID.Paladin], (player) => player.ZoneDungeon && NPC.downedBoss3 && NPC.downedPlantBoss && Main.hardMode, 0.3f)
     {
     }
 }

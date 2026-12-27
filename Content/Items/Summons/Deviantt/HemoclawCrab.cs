@@ -34,7 +34,7 @@ public class HemoclawCrab : BaseSpawnBooster
 
 public class HemoclawFishingPlayer : ModPlayer
 {
-    public override bool? CanConsumeBait(Item bait) => bait.type == ModContent.ItemType<HemoclawCrab>() ? true : base.CanConsumeBait(bait);
+    public override bool? CanConsumeBait(Item bait) => bait.type == ModContent.ItemType<HemoclawCrab>() ? true : null;
 
     public override void CatchFish(FishingAttempt attempt, ref int itemDrop, ref int npcSpawn, ref AdvancedPopupRequest sonar, ref Vector2 sonarPosition)
     {

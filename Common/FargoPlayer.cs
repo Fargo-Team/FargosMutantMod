@@ -273,8 +273,9 @@ public class FargoPlayer : ModPlayer
     }
     public void SyncPotionToggle(int itemID, bool direct = false)
     {
-        if (!PotionTogglesToSync.ContainsKey(itemID))
-            PotionTogglesToSync.Add(itemID, Player.GetPotionToggle(itemID).ToggleBool);
+        if (Main.netMode != NetmodeID.MultiplayerClient)
+            return;
+        PotionTogglesToSync[itemID] = Player.GetPotionToggle(itemID).ToggleBool;
 
         if (direct)
         {
@@ -336,7 +337,13 @@ public class FargoPlayer : ModPlayer
     {
         FargoPlayer clone = (FargoPlayer)targetCopy;
         clone.DeathFruitHealth = DeathFruitHealth;
-        clone.PotionToggler = PotionToggler;
+        clone.PotionToggler.Toggles = PotionToggler.Toggles.ToDictionary(
+            pair => pair.Key,
+            pair => new PotionToggle(pair.Value.ItemID, pair.Value.BuffID)
+            {
+                ToggleBool = pair.Value.ToggleBool
+            }
+            );
     }
 
     public override void SendClientChanges(ModPlayer clientPlayer)
@@ -346,10 +353,15 @@ public class FargoPlayer : ModPlayer
         if (DeathFruitHealth != clone.DeathFruitHealth)
             SyncPlayer(toWho: -1, fromWho: Main.myPlayer, newPlayer: false);
 
-        if (clone.PotionToggler.Toggles != PotionToggler.Toggles)
+        if (clone.PotionToggler.Toggles.Count != PotionToggler.Toggles.Count ||
+            PotionToggler.Toggles.Any(pair =>
+            !clone.PotionToggler.Toggles.TryGetValue(pair.Key, out PotionToggle toggle) ||
+            toggle.ItemID != pair.Value.ItemID ||
+            toggle.BuffID != pair.Value.BuffID ||
+            toggle.ToggleBool != pair.Value.ToggleBool))
         {
             ModPacket packet = Mod.GetPacket();
-            packet.Write((byte)13);
+            packet.Write((byte)PacketID.SyncPotionToggles);
             packet.Write((byte)Player.whoAmI);
             packet.Write((byte)PotionToggler.Toggles.Count);
 

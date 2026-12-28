@@ -34,7 +34,13 @@ public class PotionToggleBackend : ToggleBackend
 
         Config = new Preferences(ConfigPath);
 
-        Toggles = PotionToggleLoader.LoadedToggles;
+        Toggles = PotionToggleLoader.LoadedToggles.ToDictionary(
+            pair => pair.Key,
+            pair => new PotionToggle(pair.Value.ItemID, pair.Value.BuffID)
+            {
+                ToggleBool = pair.Value.ToggleBool
+            }
+        );
 
         if (Main.netMode != NetmodeID.Server)
         {

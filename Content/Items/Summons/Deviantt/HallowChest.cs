@@ -1,3 +1,4 @@
+using Fargowiltas.Content.Items.Misc;
 using Terraria.ID;
 
 
@@ -16,6 +17,7 @@ public class HallowChest : BaseSummon
     public override void AddRecipes()
     {
         CreateRecipe()
+            .AddIngredient<MonsterMash>(2)
             .AddIngredient(ItemID.CrystalChest, 1)
             .AddIngredient(ItemID.LightKey, 1)
             .AddTile(TileID.MythrilAnvil)

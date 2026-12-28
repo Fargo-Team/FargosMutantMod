@@ -1,4 +1,5 @@
 using Fargowiltas.Content.Buffs;
+using Fargowiltas.Content.Items.Misc;
 using System;
 using Terraria;
 using Terraria.ID;
@@ -18,6 +19,7 @@ public class GoblinScrap : BaseSpawnBooster
     public override void AddRecipes()
     {
         CreateRecipe()
+            .AddIngredient<MonsterMash>(2)
             .AddIngredient(ItemID.Hay, 20) //do not fucking askkkkkkkk
             .AddIngredient(ItemID.ClayBlock, 20)
             .AddTile(TileID.Furnaces)

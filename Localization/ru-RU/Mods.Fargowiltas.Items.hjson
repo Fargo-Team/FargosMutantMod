@@ -1508,6 +1508,11 @@ GizmoParts: {
 	Tooltip: Используется для создания полезных устройств и станций
 }
 
+MonsterMash: {
+	// DisplayName: Monster Mash
+	// Tooltip: Used to craft rare spawn boosters
+}
+
 PotionCoolerInactive: {
 	DisplayName: Холодильник для зелий (Выкл.)
 	Tooltip:

@@ -1,4 +1,5 @@
 using Fargowiltas.Content.Buffs;
+using Fargowiltas.Content.Items.Misc;
 using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
@@ -12,6 +13,7 @@ public class GrandCross : BaseSpawnBooster
     public override void AddRecipes()
     {
         CreateRecipe()
+            .AddIngredient<MonsterMash>(2)
             .AddIngredient(ItemID.HallowedBar, 10)
             .AddIngredient(ItemID.Ectoplasm, 5)
             .AddIngredient(ItemID.SoulofMight, 3)

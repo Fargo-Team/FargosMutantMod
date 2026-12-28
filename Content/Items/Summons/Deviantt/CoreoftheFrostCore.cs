@@ -1,4 +1,5 @@
 using Fargowiltas.Content.Buffs;
+using Fargowiltas.Content.Items.Misc;
 using Terraria;
 using Terraria.DataStructures;
 using Terraria.ID;
@@ -21,6 +22,7 @@ public class CoreoftheFrostCore : BaseSpawnBooster
     public override void AddRecipes()
     {
         CreateRecipe()
+            .AddIngredient<MonsterMash>(2)
             .AddIngredient(ItemID.IceBlock, 100)
             .AddIngredient(ItemID.FlinxFur, 6)
             .AddIngredient(ItemID.SoulofLight, 3)

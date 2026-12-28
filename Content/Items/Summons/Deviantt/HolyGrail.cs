@@ -1,4 +1,5 @@
 using Fargowiltas.Content.Buffs;
+using Fargowiltas.Content.Items.Misc;
 using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
@@ -12,6 +13,7 @@ public class HolyGrail : BaseSpawnBooster
     public override void AddRecipes()
     {
         CreateRecipe()
+            .AddIngredient<MonsterMash>(2)
             .AddRecipeGroup("Fargowiltas:AnyGoldBar", 4)
             .AddIngredient(ItemID.ManaPotion, 6)
             .AddIngredient(ItemID.Ruby)

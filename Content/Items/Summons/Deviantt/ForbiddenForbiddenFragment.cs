@@ -1,4 +1,5 @@
 using Fargowiltas.Content.Buffs;
+using Fargowiltas.Content.Items.Misc;
 using Terraria;
 using Terraria.DataStructures;
 using Terraria.GameContent.Events;
@@ -22,6 +23,7 @@ public class ForbiddenForbiddenFragment : BaseSpawnBooster
     public override void AddRecipes()
     {
         CreateRecipe()
+            .AddIngredient<MonsterMash>(2)
             .AddIngredient(ItemID.Sandstone, 100)
             .AddIngredient(ItemID.AntlionMandible, 6)
             .AddIngredient(ItemID.SoulofLight, 3)

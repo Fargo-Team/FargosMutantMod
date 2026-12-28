@@ -1,4 +1,5 @@
 using Fargowiltas.Content.Buffs;
+using Fargowiltas.Content.Items.Misc;
 using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
@@ -12,11 +13,12 @@ public class RuneOrb : BaseSpawnBooster
     public override void AddRecipes()
     {
         CreateRecipe()
-              .AddIngredient(ItemID.LargeAmber)
-              .AddIngredient(ItemID.SoulofLight, 8)
-              .AddIngredient(ItemID.SoulofNight, 8)
-              .AddTile(TileID.CrystalBall)
-              .Register();
+            .AddIngredient<MonsterMash>(2)
+            .AddIngredient(ItemID.LargeAmber)
+            .AddIngredient(ItemID.SoulofLight, 8)
+            .AddIngredient(ItemID.SoulofNight, 8)
+            .AddTile(TileID.CrystalBall)
+            .Register();
     }
 }
 public class RuneOrbBuff : BaseSpawnBoosterBuff

@@ -1,5 +1,6 @@
 using Fargowiltas.Common.Systems.Recipes;
 using Fargowiltas.Content.Buffs;
+using Fargowiltas.Content.Items.Misc;
 using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
@@ -12,6 +13,7 @@ public class CloudSnack : BaseSpawnBooster
     public override void AddRecipes()
     {
         CreateRecipe()
+            .AddIngredient<MonsterMash>(2)
             .AddIngredient(ItemID.Cloud, 50)
             .AddRecipeGroup(RecipeGroups.AnyFoodT3)
             .AddIngredient(ItemID.SoulofLight, 3)

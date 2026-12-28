@@ -1,4 +1,5 @@
 using Fargowiltas.Content.Buffs;
+using Fargowiltas.Content.Items.Misc;
 using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
@@ -12,10 +13,11 @@ public class SlimyLockBox : BaseSpawnBooster
     public override void AddRecipes()
     {
         CreateRecipe()
-              .AddIngredient(ItemID.ChestLock)
-              .AddIngredient(ItemID.Gel, 30)
-              .AddTile(TileID.Solidifier)
-              .Register();
+            .AddIngredient<MonsterMash>(2)
+            .AddIngredient(ItemID.ChestLock)
+            .AddIngredient(ItemID.Gel, 30)
+            .AddTile(TileID.Solidifier)
+            .Register();
     }
 }
 public class SlimyLockBoxBuff : BaseSpawnBoosterBuff

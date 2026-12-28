@@ -1507,6 +1507,11 @@ GizmoParts: {
 	Tooltip: Used to craft convenient gadgets and stations
 }
 
+MonsterMash: {
+	DisplayName: Monster Mash
+	Tooltip: Used to craft rare spawn boosters
+}
+
 PotionCoolerInactive: {
 	DisplayName: Potion Cooler (Inactive)
 	Tooltip:

@@ -1,3 +1,4 @@
+using Fargowiltas.Content.Items.Misc;
 using Microsoft.Xna.Framework;
 using Terraria;
 using Terraria.DataStructures;
@@ -24,6 +25,7 @@ public class HemoclawCrab : BaseSpawnBooster
     public override void AddRecipes()
     {
         CreateRecipe()
+            .AddIngredient<MonsterMash>(2)
             .AddIngredient(ItemID.SeafoodDinner)
             .AddIngredient(ItemID.DeepRedPaint)
             .AddIngredient(ItemID.SoulofNight, 6)

@@ -1509,6 +1509,11 @@ GizmoParts: {
 	Tooltip: 用于制作便捷的小装置和增益站
 }
 
+MonsterMash: {
+	// DisplayName: Monster Mash
+	// Tooltip: Used to craft rare spawn boosters
+}
+
 PotionCoolerInactive: {
 	DisplayName: 药水冷藏箱（未激活）
 	Tooltip:

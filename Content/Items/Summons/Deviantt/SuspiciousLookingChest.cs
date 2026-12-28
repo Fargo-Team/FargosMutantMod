@@ -1,3 +1,4 @@
+using Fargowiltas.Content.Items.Misc;
 using System.Collections.Generic;
 using Terraria;
 using Terraria.ID;
@@ -30,10 +31,11 @@ public class SuspiciousLookingChest : BaseSummon
     public override void AddRecipes()
     {
         CreateRecipe()
-                .AddIngredient(ItemID.Chest, 1)
-                .AddRecipeGroup("Fargowiltas:AnyEvilBar", 10)
-                .AddIngredient(ItemID.GoldCoin, 10)
-                .AddTile(TileID.DemonAltar)
-                .Register();
+            .AddIngredient<MonsterMash>(2)
+            .AddIngredient(ItemID.Chest, 1)
+            .AddRecipeGroup("Fargowiltas:AnyEvilBar", 10)
+            .AddIngredient(ItemID.GoldCoin, 10)
+            .AddTile(TileID.DemonAltar)
+            .Register();
     }
 }

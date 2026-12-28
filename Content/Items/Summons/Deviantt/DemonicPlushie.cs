@@ -1,4 +1,5 @@
 using Fargowiltas.Content.Buffs;
+using Fargowiltas.Content.Items.Misc;
 using System;
 using Terraria;
 using Terraria.ID;
@@ -13,6 +14,7 @@ public class DemonicPlushie : BaseSpawnBooster
     public override void AddRecipes()
     {
         CreateRecipe()
+            .AddIngredient<MonsterMash>(2)
             .AddIngredient(ItemID.GuideVoodooDoll, 1)
             .AddIngredient(ItemID.HellstoneBar, 10)
             .AddIngredient(ItemID.SoulofNight, 6)

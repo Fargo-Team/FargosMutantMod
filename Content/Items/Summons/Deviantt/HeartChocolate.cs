@@ -1,5 +1,6 @@
 using Fargowiltas.Common.Systems.Recipes;
 using Fargowiltas.Content.Buffs;
+using Fargowiltas.Content.Items.Misc;
 using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
@@ -14,6 +15,7 @@ public class HeartChocolate : BaseSpawnBooster
     public override void AddRecipes()
     {
         CreateRecipe()
+            .AddIngredient<MonsterMash>(2)
             .AddIngredient(ItemID.LifeCrystal)
             .AddRecipeGroup(RecipeGroups.AnyFoodT2)
             .AddTile(TileID.CookingPots)

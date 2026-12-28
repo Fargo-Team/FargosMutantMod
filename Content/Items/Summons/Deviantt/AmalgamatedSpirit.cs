@@ -1,4 +1,5 @@
 using Fargowiltas.Content.Buffs;
+using Fargowiltas.Content.Items.Misc;
 using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
@@ -12,6 +13,7 @@ public class AmalgamatedSpirit : BaseSpawnBooster
     public override void AddRecipes()
     {
         CreateRecipe()
+            .AddIngredient<MonsterMash>(2)
             .AddIngredient(ItemID.AncientBattleArmorMaterial) //forbidden fragment
             .AddIngredient(ItemID.Ectoplasm, 12)
             .AddIngredient(ItemID.SoulofFright, 3)

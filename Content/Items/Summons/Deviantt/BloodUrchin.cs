@@ -25,7 +25,7 @@ public class BloodUrchin : BaseSummon
     public override void AddRecipes()
     {
         CreateRecipe()
-            .AddIngredient<GizmoParts>(2)
+            .AddIngredient<MonsterMash>(2)
             .AddIngredient(ItemID.BloodMoonStarter)
             .AddIngredient(ItemID.DeepRedPaint)
             .AddRecipeGroup(RecipeGroups.AnyFoodT3)

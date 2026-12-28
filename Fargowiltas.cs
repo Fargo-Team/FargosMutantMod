@@ -1047,6 +1047,14 @@ public class Fargowiltas : Mod
         || NPC.LunarApocalypseIsUp
         || ModEventActiveFuncs.Any(f => f.Invoke());
 
+    internal static bool IsInvasionEventOccurring =>
+        Main.invasionType != 0
+        || Main.pumpkinMoon
+        || Main.snowMoon
+        || DD2Event.Ongoing
+        || NPC.LunarApocalypseIsUp
+        || ModEventActiveFuncs.Any(f => f.Invoke());
+
     private static readonly List<Vector2>? dD2Event_deadGoblinSpots = typeof(DD2Event).GetField("_deadGoblinSpots", FargoUtils.UniversalBindingFlags).GetValue(null) as List<Vector2>;
     internal static bool TryClearEvents(out bool didClearSomething)
     {

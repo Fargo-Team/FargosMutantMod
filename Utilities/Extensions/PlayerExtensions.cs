@@ -1,5 +1,8 @@
 ﻿using Fargowiltas.Common.Systems;
+using Microsoft.Xna.Framework;
 using Terraria;
+using Terraria.Chat;
+using Terraria.Localization;
 
 namespace Fargowiltas.Utilities.Extensions;
 

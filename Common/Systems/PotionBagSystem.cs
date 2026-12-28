@@ -40,6 +40,10 @@ public class PotionBagSystem : ModSystem
         }
         base.LoadWorldData(tag);
     }
+    public override void ClearWorld()
+    {
+        _potions = [];
+    }
     #endregion
 
     private static Dictionary<ItemDefinition, int> _potions = [];

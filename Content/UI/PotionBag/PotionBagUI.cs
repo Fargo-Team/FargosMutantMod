@@ -10,6 +10,7 @@ using System.Collections.Generic;
 using System.Linq;
 using Terraria;
 using Terraria.Audio;
+using Terraria.Chat;
 using Terraria.GameContent;
 using Terraria.GameContent.UI.Elements;
 using Terraria.GameInput;
@@ -416,6 +417,8 @@ public class PotionBagUI : FargoUI
 
                 if (Main.netMode == NetmodeID.MultiplayerClient)
                     modPlayer.SyncPotionToggle(pair.Value.ItemID, true);
+
+                
             }
             base.LeftClick(evt);
         }
@@ -712,6 +715,8 @@ public class PotionBagUI : FargoUI
                     modPlayer.SyncPotionToggle(toggle.Value.ItemID, true);
                 }
             }
+
+
         }
     }
     private class PotionAddInfo : UIPanel

@@ -413,7 +413,7 @@ public class FargoGlobalNPC : GlobalNPC
 
         if (fargoPlayer.WarCry)
         {
-            float bonus = IsEventOccurring ? 2.25f : 5f;
+            float bonus = IsInvasionEventOccurring ? 2.25f : 5f;
             if (player.HasBuff(BuffID.Battle))
                 bonus /= 1.5f;
             if (player.HasBuff(BuffID.WaterCandle))
@@ -425,7 +425,7 @@ public class FargoGlobalNPC : GlobalNPC
         }
         else if (fargoPlayer.BattleCry)
         {
-            float bonus = IsEventOccurring ? 1f : 2f;
+            float bonus = IsInvasionEventOccurring ? 1f : 2f;
             if (player.HasBuff(BuffID.Battle))
                 bonus /= 1.5f;
             if (player.HasBuff(BuffID.WaterCandle))
@@ -438,7 +438,7 @@ public class FargoGlobalNPC : GlobalNPC
 
         if (fargoPlayer.PeaceCry)
         {
-            float bonus = IsEventOccurring ? 0.75f : 1.5f;
+            float bonus = IsInvasionEventOccurring ? 0.75f : 1.5f;
             if (player.HasBuff(BuffID.Calm))
             {
                 bonus *= 0.75f;
@@ -453,7 +453,7 @@ public class FargoGlobalNPC : GlobalNPC
         }
         else if (fargoPlayer.CalmingCry)
         {
-            float bonus = IsEventOccurring ? 0.5f : 1.25f;
+            float bonus = IsInvasionEventOccurring ? 0.5f : 1.25f;
             if (player.HasBuff(BuffID.Calm))
             {
                 bonus *= 0.75f;

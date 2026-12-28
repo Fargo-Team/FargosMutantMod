@@ -22,14 +22,14 @@ public class MonsterMash : ModItem
     {
         CreateRecipe()
             .AddIngredient(ItemID.Gel, 12)
-            .AddIngredient(ItemID.Vertebrae, 4)
+            .AddIngredient(ItemID.Vertebrae, 2)
             .AddTile(TileID.WorkBenches)
             .DisableDecraft()
             .Register();
 
         CreateRecipe()
             .AddIngredient(ItemID.Gel, 12)
-            .AddIngredient(ItemID.RottenChunk, 4)
+            .AddIngredient(ItemID.RottenChunk, 2)
             .AddTile(TileID.WorkBenches)
             .DisableDecraft()
             .Register();

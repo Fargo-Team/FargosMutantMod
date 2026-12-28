@@ -72,7 +72,7 @@ Instavator: {
 	DisplayName: Instavator
 	Tooltip:
 		'''
-		Drops a bomb that creates a hellevator instantly
+		Creates an elevator to hell instantly
 		Uses your best pickaxe's mining power
 		Use at your own risk
 		'''

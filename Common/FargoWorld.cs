@@ -92,7 +92,6 @@ public class FargoWorld : ModSystem
         "santank",
         "everscream"
    ];
-
     public override void PreWorldGen()
     {
 
@@ -141,6 +140,7 @@ public class FargoWorld : ModSystem
         {
             DownedBools[tag] = false;
         }
+        WoodChopped = 0;
         Matsuri = false;
         EternityMode = false;
         MasochistMode = false;

@@ -72,7 +72,7 @@ Instavator: {
 	DisplayName: Instavator
 	Tooltip:
 		'''
-		Creates an elevator to hell instantly
+		Creates an elevator to hell instantly at your cursor
 		Uses your best pickaxe's mining power
 		Use at your own risk
 		'''

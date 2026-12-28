@@ -578,7 +578,7 @@ public class Deviantt : ModNPC
     {
         int frame = frameX;
         bool faceRight = NPC.spriteDirection == 1;
-        if (NotWearingMatthew() && ModLoader.HasMod("FargowiltasSouls"))
+        if (NotWearingMatthew())
             frame += 2;
         if (faceRight)
             frame += 1;
@@ -588,8 +588,8 @@ public class Deviantt : ModNPC
     public static bool NotWearingMatthew()
     {
         Mod souls = Fargowiltas.SoulsMod;
-        bool wasMatthewDefeated = souls != null && (bool)souls.Call("DownedMatthew");
-        return !wasMatthewDefeated || MatthewWorld.IsSomeoneWearingMatthew;
+        bool wasMatthewDefeated = MatthewWorld.IsSomeoneWearingMatthew || souls != null && (bool)souls.Call("DownedMatthew");
+        return wasMatthewDefeated;
     }
 
     private static string DeviChat(string key, params object[] args) => Language.GetTextValue($"Mods.Fargowiltas.NPCs.Deviantt.Chat.{key}", args);

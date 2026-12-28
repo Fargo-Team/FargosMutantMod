@@ -588,8 +588,7 @@ public class Deviantt : ModNPC
     public static bool NotWearingMatthew()
     {
         Mod souls = Fargowiltas.SoulsMod;
-        bool wasMatthewDefeated = MatthewWorld.IsSomeoneWearingMatthew || souls != null && (bool)souls.Call("DownedMatthew");
-        return !wasMatthewDefeated;
+        return MatthewWorld.IsSomeoneWearingMatthew || souls != null && !(bool)souls.Call("DownedMatthew");
     }
 
     private static string DeviChat(string key, params object[] args) => Language.GetTextValue($"Mods.Fargowiltas.NPCs.Deviantt.Chat.{key}", args);

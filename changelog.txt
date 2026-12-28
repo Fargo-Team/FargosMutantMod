@@ -1,17 +1,8 @@
 NEW UPDATE - V {ModVersion}
-- Instabridges:
-- - All Instabridges no longer require Dynamite in their recipes, and are crafted at a Work Bench instead of an Anvil
-- - Mini Instabridges now require and place 200 platforms instead of requiring 100 platforms and placing 400
-- - Fixed Instatrack requiring more Gizmo Parts than Instabridge
-- - Fixed Mini Dirt Instabridges requiring less dirt than it creates
-- - Fixed dirt instabridge only removing blocks on one side
 
-- Battle Cry: stacks better with battle potion, increased war cry bonus, increased max spawns increase, fixed war horn tooltip
-- Redesigned Mutant vanity
-- Removed Lumberjack Mask, he now simply sells his hat instead
-- Added a line to spawn boosters' tooltips that states their buff icon turns purple when spawn conditions are met
-- Fixed City Buster, Galactic Reformer, and Universal Collapse occasionally passing through tiles when initially thrown
-- Fixed 4-wide combined crafting stations only requiring 3 tiles under them to be placed
-- Fixed visible gap between player and showtime bow
-- Fixed the player constantly pooping themself while sitting on a toilet with an infinite duration of a food buff active
-- Fixed typos and outdated text
+- All Insta/City Buster/Renewal line items can no longer be used in subworlds
+- City Buster and the likes no longer destroy tiles if you somehow manage to spawn one in a subworld
+- Made The Ancient Master's Map of the Lost King's Great Ancestors unable to be used in any subworld
+- Fixed extremely niche detail with all of our tiles where they weren't being visually offset a pixel downwards into the ground like most other tiles in the game
+- Fixed lumberjack achievement condition
+- 

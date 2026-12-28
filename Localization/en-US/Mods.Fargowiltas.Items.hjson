@@ -8,7 +8,7 @@ AltarExterminator: {
 }
 
 AutoHouse: {
-	DisplayName: InstaHouse
+	DisplayName: Instahouse
 	Tooltip: Places an NPC house instantly
 }
 

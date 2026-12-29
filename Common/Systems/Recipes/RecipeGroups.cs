@@ -2,6 +2,7 @@
 using Fargowiltas.Content.Items.Tiles;
 using Fargowiltas.Utilities;
 using System.Collections.Generic;
+using System.Linq;
 using Terraria;
 using Terraria.ID;
 using Terraria.Localization;
@@ -13,7 +14,7 @@ public class RecipeGroups : ModSystem
 {
     public static string ItemXOrY(int id1, int id2) => $"{Lang.GetItemName(id1)} {Language.GetTextValue($"Mods.Fargowiltas.RecipeGroups.Or")} {Lang.GetItemName(id2)}";
     internal static int AnyGoldBar, AnyEvilBar;
-    internal static int AnyDemonAltar, AnyAnvil, AnyHMAnvil, AnyForge, AnyBookcase, AnyCookingPot, AnyTombstone, AnyWoodenTable, AnyWoodenChair, AnyWoodenSink, AnyDecayChamber, AnyWoodenPlatform;
+    internal static int AnyDemonAltar, AnyAnvil, AnyHMAnvil, AnyForge, AnyBookcase, AnyCookingPot, AnyTombstone, AnyWoodenTable, AnyWoodenChair, AnyWoodenSink, AnyDecayChamber, AnyWoodenPlatform, AnyWorkbench;
     internal static int AnyButterfly, /*AnySquirrel,*/ AnyCommonFish, AnyDragonfly, AnyBird, AnyDuck;
     internal static int AnyFoodT2, AnyFoodT3, AnyGemRobe, AnyTwinsTrophy;
     internal static int AnyWoodCrate, AnyIronCrate, AnyGoldCrate, AnyJungleCrate, AnySkyCrate, AnyCorruptCrate, AnyCrimsonCrate, AnyHallowedCrate, AnyDungeonCrate, AnyFrozenCrate, AnySandCrate, AnyLavaCrate, AnyOceanCrate;
@@ -154,6 +155,13 @@ public class RecipeGroups : ModSystem
             ItemID.RichGravestone5
         );
         AnyTombstone = RecipeGroup.RegisterGroup("Fargowiltas:AnyTombstone", group);
+
+        //workbenches
+        group = new RecipeGroup(() => RecipeHelper.GenerateAnyItemRecipeGroupText(ItemID.WorkBench),
+            ItemID.Sets.Workbenches.Select(id => (int)id).ToArray()
+        );
+
+        AnyWorkbench = RecipeGroup.RegisterGroup("Fargowiltas:AnyWorkbench", group);
 
         //wooden tables
         group = new RecipeGroup(() => RecipeHelper.GenerateAnyItemRecipeGroupText(ItemID.WoodenTable),

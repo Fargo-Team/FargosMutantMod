@@ -285,6 +285,7 @@ public class PotionBagUI : FargoUI
         public int type;
         public int Count;
         public int buffType;
+        public bool InPanel;
 
         public PotionDisplayPanel(int type, int count, int buffType)
         {
@@ -381,7 +382,7 @@ public class PotionBagUI : FargoUI
 
             Asset<Texture2D> line = TextureAssets.Extra[ExtrasID.FairyQueenLance];
 
-            if (ContainsPoint(Main.MouseScreen))
+            if (ContainsPoint(Main.MouseScreen) && InPanel)
             {
                 Item hoverItem = new(type);
                 Main.LocalPlayer.mouseInterface = true;
@@ -585,6 +586,12 @@ public class PotionBagUI : FargoUI
                 item.Left.Set(0f, (index % 4) / 4f);
                 item.Top.Set(88 * (MathF.Floor(index / 4f) - _offset), 0f);
                 index++;
+
+                if (item is PotionDisplayPanel panel)
+                {
+                    panel.InPanel = item.Top.Pixels + item.Height.Pixels / 2 < Height.Pixels;
+                }
+                
             }
             rowCount = (int)MathF.Ceiling(index / 4f);
         }

@@ -3,6 +3,7 @@ NEW UPDATE - V {ModVersion}
 - Added Monster Mash, new item used by the crafting recipes of all spawn boosters
 - Battle Cry event nerf now only triggers during invasion events and modded events, and not during for example Sandstorm/Blood Moon
 - Deviantt is no longer hatless when Fargo's Souls is disabled
+- Multitask Center recipe Workbench -> Any Workbench
 - Potion Cooler states that deposits are permanent
 - Fixed Potion Cooler potions carrying over to newly generated worlds
 - Fixed changing Potion Cooler toggles affecting other players in multiplayer

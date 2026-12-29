@@ -1,8 +1,15 @@
 NEW UPDATE - V {ModVersion}
 
-- All Insta/City Buster/Renewal line items can no longer be used in subworlds
-- City Buster and the likes no longer destroy tiles if you somehow manage to spawn one in a subworld
-- Made The Ancient Master's Map of the Lost King's Great Ancestors unable to be used in any subworld
-- Fixed extremely niche detail with all of our tiles where they weren't being visually offset a pixel downwards into the ground like most other tiles in the game
-- Fixed lumberjack achievement condition
-- 
+- Added Monster Mash, new item used by the crafting recipes of all spawn boosters
+- Battle Cry event nerf now only triggers during invasion events and modded events, and not during for example Sandstorm/Blood Moon
+- Deviantt is no longer hatless when Fargo's Souls is disabled
+- Potion Cooler states that deposits are permanent
+- Fixed Potion Cooler potions carrying over to newly generated worlds
+- Fixed changing Potion Cooler toggles affecting other players in multiplayer
+- Fixed Potion Cooler potion slots outside of the panel being hoverable
+- Fixed wood chopped (for Lumberjack spawn) carrying over to newly generated worlds
+- Fixed Outsider's Portal not working correctly in multiplayer
+- Fixed Boom Shurikens in multiplayer
+- Fixed Enchanted Tree dropping one held item for each connected player when destroyed in multiplayer
+- Text tweaks
+- Removed old broken Portuguese localization

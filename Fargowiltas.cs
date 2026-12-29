@@ -521,6 +521,8 @@ public class Fargowiltas : Mod
         SyncPartyInvite,
         RequestEnchantedTreeStuff,
 
+        TriggerLunarApocalypse,
+
     }
 
     public override void HandlePacket(BinaryReader reader, int whoAmI)
@@ -671,20 +673,6 @@ public class Fargowiltas : Mod
                         {
                             FargoNet.SendEnchantedTreesListPacket();
                         }
-                    }
-                    break;
-                case PacketID.RequestEnchantedTreeStuff:
-                    if (Main.netMode == NetmodeID.Server)
-                    {
-                        bool fruits = reader.ReadBoolean();
-                        int plr = reader.ReadByte();
-                        if (fruits)
-                            for (int i = 0; i < EnchantedTreeSheet.EnchantedTrees.Count; i++)
-                            {
-                                FargoNet.SendEnchantedTreeFruitPacket(i, plr);
-                            }
-                        else
-                            FargoNet.SendEnchantedTreesListPacket(plr, true);
                     }
                     break;
                 case PacketID.SyncPotionToggles: // Sync potion toggles
@@ -1023,6 +1011,26 @@ public class Fargowiltas : Mod
                     {
                         PartyInvite.TryForParty();
                         NetMessage.SendData(MessageID.WorldData);
+                    }
+                    break;
+                case PacketID.RequestEnchantedTreeStuff:
+                    if (Main.netMode == NetmodeID.Server)
+                    {
+                        bool fruits = reader.ReadBoolean();
+                        int plr = reader.ReadByte();
+                        if (fruits)
+                            for (int i = 0; i < EnchantedTreeSheet.EnchantedTrees.Count; i++)
+                            {
+                                FargoNet.SendEnchantedTreeFruitPacket(i, plr);
+                            }
+                        else
+                            FargoNet.SendEnchantedTreesListPacket(plr, true);
+                    }
+                    break;
+                case PacketID.TriggerLunarApocalypse:
+                    if (Main.netMode == NetmodeID.Server)
+                    {
+                        WorldGen.TriggerLunarApocalypse();
                     }
                     break;
                 default:

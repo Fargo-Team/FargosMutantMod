@@ -32,7 +32,14 @@ public class PillarSummon : ModItem
 
     public override bool Shoot(Player player, EntitySource_ItemUse_WithAmmo source, Vector2 position, Vector2 velocity, int type, int damage, float knockback)
     {
-        WorldGen.TriggerLunarApocalypse();
+        if (Main.netMode == NetmodeID.SinglePlayer)
+            WorldGen.TriggerLunarApocalypse();
+        else
+        {
+            ModPacket packet = Mod.GetPacket();
+            packet.Write((byte)Fargowiltas.PacketID.TriggerLunarApocalypse);
+            packet.Send();
+        }
         SoundEngine.PlaySound(SoundID.Roar, player.position);
 
         return false;

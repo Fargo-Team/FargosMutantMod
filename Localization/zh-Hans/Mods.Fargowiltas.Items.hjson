@@ -1553,7 +1553,7 @@ HerbFertilizer: {
 }
 
 ShowtimeBow: {
-	DisplayName: 好戏之弓
+	DisplayName: 好戏蝴蝶结
 	Tooltip: ""
 }
 

@@ -73,7 +73,7 @@ Instavator: {
 	DisplayName: 地狱直通车
 	Tooltip:
 		'''
-		投下一枚炸弹，瞬间生成一条地狱直通车
+		在光标处瞬间建造一条地狱直通车
 		使用你最好的镐的挖掘力
 		使用后果自负
 		'''
@@ -1495,8 +1495,8 @@ PotionCooler: {
 		'''
 		放在物品栏中即可生效
 		按<right>打开
-		手持药水时在物品栏中按<right>，可直接将其存入冷藏箱
-		存放药水并为你提供其增益效果
+		手持药水时在物品栏中按<right>，可将其永久存入冷藏箱
+		存放足量药水后为你提供其增益效果
 		存放其中的药水由所有玩家共享
 		开关状态不在玩家之间共享
 		不能存放增益时长短于2分钟的药水
@@ -1510,8 +1510,8 @@ GizmoParts: {
 }
 
 MonsterMash: {
-	// DisplayName: Monster Mash
-	// Tooltip: Used to craft rare spawn boosters
+	DisplayName: 怪物肉泥
+	Tooltip: 用于制作稀有生成增幅物品
 }
 
 PotionCoolerInactive: {

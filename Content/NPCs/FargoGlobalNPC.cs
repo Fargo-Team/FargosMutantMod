@@ -881,15 +881,19 @@ public class FargoGlobalNPC : GlobalNPC
             modifiers.SourceDamage *= 20;
         }
     }
-
-    public override void OnChatButtonClicked(NPC npc, bool firstButton)
+    // actual resetting is done in FargowiltasDetours
+    public static void AnglerReset()
     {
-        // actual resetting is done in FargowiltasDetours
         if (FargoServerConfig.Instance.AnglerQuestInstantReset && Main.anglerQuestFinished)
         {
             Main.anglerWhoFinishedToday.Remove(Main.LocalPlayer.name);
             Main.anglerQuestFinished = false;
         }
+    }
+    public override void OnChatButtonClicked(NPC npc, bool firstButton)
+    {
+        AnglerReset();
+
 
         // No angler check enables luiafk compatibility
         /*if (FargoServerConfig.Instance.AnglerQuestInstantReset && FargoWorld.IsAnglerQuestComplete)

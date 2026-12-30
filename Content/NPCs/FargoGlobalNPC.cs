@@ -881,11 +881,18 @@ public class FargoGlobalNPC : GlobalNPC
             modifiers.SourceDamage *= 20;
         }
     }
-    
-    public override bool PreChatButtonClicked(NPC npc, bool firstButton)
+
+    public override void OnChatButtonClicked(NPC npc, bool firstButton)
     {
+        // actual resetting is done in FargowiltasDetours
+        if (FargoServerConfig.Instance.AnglerQuestInstantReset && Main.anglerQuestFinished)
+        {
+            Main.anglerWhoFinishedToday.Remove(Main.LocalPlayer.name);
+            Main.anglerQuestFinished = false;
+        }
+
         // No angler check enables luiafk compatibility
-        /*if (FargoServerConfig.Instance.AnglerQuestInstantReset && (FargoWorld.IsAnglerQuestComplete || Main.anglerQuestFinished))
+        /*if (FargoServerConfig.Instance.AnglerQuestInstantReset && FargoWorld.IsAnglerQuestComplete)
         {
             if (Main.netMode == NetmodeID.SinglePlayer)
             {
@@ -899,27 +906,6 @@ public class FargoGlobalNPC : GlobalNPC
                 netMessage.Send();
             }
         }*/
-        return base.PreChatButtonClicked(npc, firstButton);
-    }
-
-    public override void OnChatButtonClicked(NPC npc, bool firstButton)
-    {
-        // Done both in GetAnglerReward detour in FargowiltasDetours, and here, just to ensure it always happens
-        // No angler check enables luiafk compatibility
-        if (FargoServerConfig.Instance.AnglerQuestInstantReset && (FargoWorld.IsAnglerQuestComplete || Main.anglerQuestFinished))
-        {
-            if (Main.netMode == NetmodeID.SinglePlayer)
-            {
-                Main.AnglerQuestSwap();
-            }
-            else if (Main.netMode == NetmodeID.MultiplayerClient)
-            {
-                // Broadcast swap request to server
-                var netMessage = Mod.GetPacket();
-                netMessage.Write((byte)PacketID.AnglerReset);
-                netMessage.Send();
-            }
-        }
     }
 
     public override void DrawEffects(NPC npc, ref Color drawColor)

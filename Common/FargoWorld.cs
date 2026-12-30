@@ -32,8 +32,6 @@ public class FargoWorld : ModSystem
 
     internal static bool MasochistMode;
 
-    internal static bool IsAnglerQuestComplete;
-
     internal static bool[] CurrentSpawnRateTile;
     internal static Dictionary<string, bool> DownedBools = [];
 
@@ -207,8 +205,7 @@ public class FargoWorld : ModSystem
         LateHardmodeSwarmActive = bits[3];
         SwarmNoHyperActive = bits[4];
         EternityMode = bits[5];
-        IsAnglerQuestComplete = bits[6];
-        MasochistMode = bits[7];
+        MasochistMode = bits[6];
 
         SwarmSpeedReduction = reader.ReadUInt16();
         AbomClearCD = reader.ReadUInt16();
@@ -245,8 +242,7 @@ public class FargoWorld : ModSystem
         bits[3] = LateHardmodeSwarmActive;
         bits[4] = SwarmNoHyperActive;
         bits[5] = EternityMode;
-        bits[6] = IsAnglerQuestComplete;
-        bits[7] = MasochistMode;
+        bits[6] = MasochistMode;
         writer.Write(bits);
         writer.Write((ushort)SwarmSpeedReduction);
 
@@ -263,8 +259,6 @@ public class FargoWorld : ModSystem
 
         SetWorldBool(FargoServerConfig.Instance.Halloween, ref Main.halloween);
         SetWorldBool(FargoServerConfig.Instance.Christmas, ref Main.xMas);
-
-        IsAnglerQuestComplete = Main.anglerQuestFinished;
 
         if (Matsuri)
         {

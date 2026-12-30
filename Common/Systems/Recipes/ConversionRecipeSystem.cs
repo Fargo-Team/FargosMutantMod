@@ -5,6 +5,7 @@ using Fargowiltas.Utilities;
 using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
+using Terraria.ModLoader.IO;
 
 namespace Fargowiltas.Common.Systems.Recipes;
 
@@ -51,7 +52,7 @@ public class ConversionRecipeSystem : ModSystem
         AddConvertRecipe(ItemID.VileMushroom, ItemID.ViciousMushroom);
         AddConvertRecipe(ItemID.Bladetongue, ItemID.Toxikarp, evilOre);
         AddConvertRecipe(ItemID.VampireKnives, ItemID.ScourgeoftheCorruptor, evilOre);
-        AddConvertRecipe(ItemID.Ebonkoi, ItemID.CrimsonTigerfish);
+        RecipeHelper.CreateSimpleRecipe(ItemID.Ebonkoi, ItemID.CrimsonTigerfish, TileID.DemonAltar, disableDecraft: true);
         AddConvertRecipe(ItemID.Hemopiranha, ItemID.Ebonkoi);
         AddConvertRecipe(ItemID.BoneRattle, ItemID.EatersBone);
         AddConvertRecipe(ItemID.CrimsonSeeds, ItemID.CorruptSeeds);

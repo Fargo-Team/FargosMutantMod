@@ -77,7 +77,7 @@ public class OmniBridgifierProj : ModProjectile
                 Tile platformTile = Framing.GetTileSafely(xPosition, yPosition);
                 if (platformTile != null)
                 {
-                    if (platformTile.TileType == TileID.Platforms)
+                    if (platformTile.TileType == TileID.Platforms || TileID.Sets.Platforms[platformTile.TileType])
                     {
                         allowOneGap = true;
 

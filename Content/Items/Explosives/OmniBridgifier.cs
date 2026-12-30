@@ -59,7 +59,7 @@ public class OmniBridgifier : ModItem
     {
         CreateRecipe()
             .AddIngredient<GizmoParts>(2)
-            .AddIngredient(ModContent.ItemType<InstaBridge>())
+            .AddIngredient(ModContent.ItemType<MiniInstaBridge>())
             .AddTile(ModContent.TileType<OmnistationSheet>())
             .Register();
 
@@ -119,7 +119,7 @@ public class OmniBridgifier2 : ModItem
     {
         CreateRecipe()
             .AddIngredient<GizmoParts>(2)
-            .AddIngredient(ModContent.ItemType<InstaBridge>())
+            .AddIngredient(ModContent.ItemType<MiniInstaBridge>())
             .AddTile(ModContent.TileType<OmnistationSheet2>())
             .Register();
 

@@ -107,10 +107,9 @@ public class FargowiltasDetours : ModSystem
 
     private void AnglerInstantReset(On_Player.orig_GetAnglerReward orig, Player self, NPC angler, int questItemType)
     {
+        orig(self, angler, questItemType);
         if (FargoServerConfig.Instance.AnglerQuestInstantReset)
         {
-            FargoWorld.IsAnglerQuestComplete = Main.anglerQuestFinished = true;
-
             if (Main.netMode == NetmodeID.SinglePlayer)
             {
                 Main.AnglerQuestSwap();
@@ -123,7 +122,6 @@ public class FargowiltasDetours : ModSystem
                 netMessage.Send();
             }
         }
-        orig(self, angler, questItemType);
     }
 
     private void DownWithPoop(On_Player.orig_TryToPoop orig, Player self)

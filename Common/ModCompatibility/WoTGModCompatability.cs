@@ -8,7 +8,7 @@ using Terraria;
 using Terraria.Localization;
 using Terraria.ModLoader;
 
-namespace Fargowiltas.Common;
+namespace Fargowiltas.Common.ModCompatibility;
 
 public class WoTGModCompatability : GlobalNPC
 {

@@ -1,4 +1,5 @@
 ﻿using Fargowiltas.Common.Configs;
+using Fargowiltas.Common.Systems;
 using Fargowiltas.Content.NPCs;
 using Fargowiltas.Content.UI;
 using MonoMod.RuntimeDetour;
@@ -11,9 +12,9 @@ using System.Threading.Tasks;
 using Terraria;
 using Terraria.ModLoader;
 
-namespace Fargowiltas.Common.Systems;
+namespace Fargowiltas.Common.ModCompatibility;
 
-public class DialectCompat : ModSystem
+public class DialectCompatibility : ModSystem
 {
     private Hook? anglerOnClickHook;
     private Hook? reforgeOnClickHook;

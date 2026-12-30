@@ -13,6 +13,7 @@ using Terraria.DataStructures;
 using Terraria.GameContent;
 using Terraria.ID;
 using Terraria.ModLoader;
+using static System.Net.WebRequestMethods;
 
 namespace Fargowiltas.Content.Projectiles.Explosives;
 
@@ -123,7 +124,7 @@ public class ObsidianWreckingBallProj : ModProjectile
         //}
     }
 
-    private static bool IsValidHouseTile(Tile t) => t.HasTile && (t.TileType == TileID.ObsidianBrick || t.TileType == TileID.HellstoneBrick || t.TileType == TileID.ClosedDoor || t.TileType == TileID.OpenDoor || t.TileType == TileID.Platforms);
+    private static bool IsValidHouseTile(Tile t) => t.HasTile && (t.TileType == TileID.ObsidianBrick || t.TileType == TileID.HellstoneBrick || t.TileType == TileID.ClosedDoor || t.TileType == TileID.OpenDoor || t.TileType == TileID.Platforms || TileID.Sets.Platforms[t.TileType]);
 
     private static bool ChestHasItemsAt(int x, int y)
     {

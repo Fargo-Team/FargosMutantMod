@@ -1,6 +1,6 @@
 # Fargo's Mutant Mod
 
-Fargo's Souls Mod is a Quality of Life mod for **Terraria**.
+Fargo's Mutant Mod is a Quality of Life/content mod for **Terraria**.
 
 This repository contains the source code for Fargo's Mutant Mod, maintained by the Fargo Team.
 
@@ -8,12 +8,12 @@ This repository contains the source code for Fargo's Mutant Mod, maintained by t
 
 The recommended way to install Fargo's Mutant Mod is through the official Steam Workshop or the in-game tModLoader Mod Browser.
 
-- [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2570931073)
+- [Steam Workshop](https://steamcommunity.com/workshop/filedetails/?id=2570931073)
 
 
 ## Development
 
-Fargo's Mutant Mod is developed in C# using [tModLoader](https://github.com/tModLoader/tModLoader).
+Fargo's Souls Mod is developed in C# using [tModLoader](https://github.com/tModLoader/tModLoader).
 
 This repository is primarily intended for the development and maintenance of the official mod.
 
@@ -23,7 +23,7 @@ Bug reports and suggestions can be submitted through the repository's [Issues](h
 
 Unofficial versions are not endorsed, supported, or maintained by the Fargo Team. We have no intention of supporting or maintaining adaptations outside our official development and distribution channels.
 
-This project is licensed under the GNU General Public License v3.0. See LICENSE for the full license text.
+This project is licensed under the GNU General Public License v3.0. See [LICENSE](LICENSE) for the full license text.
 
 The rights granted under the GPL do not imply any endorsement, affiliation, or official association with the Fargo Team. Unofficial versions must not misrepresent themselves as official Fargo Team releases.
 

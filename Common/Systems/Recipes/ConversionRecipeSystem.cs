@@ -31,26 +31,26 @@ public class ConversionRecipeSystem : ModSystem
 
     private static void AddEvilConversions()
     {
-        int evilBar = RecipeGroups.AnyEvilBar;
+        int evilOre = RecipeGroups.AnyEvilOre;
         AddConvertRecipe(ItemID.Vertebrae, ItemID.RottenChunk);
         AddConvertRecipe(ItemID.ShadowScale, ItemID.TissueSample);
         AddConvertRecipe(ItemID.PurpleSolution, ItemID.RedSolution);
         AddConvertRecipe(ItemID.Ichor, ItemID.CursedFlame);
-        AddConvertRecipe(ItemID.PutridScent, ItemID.FleshKnuckles, evilBar);
-        AddConvertRecipe(ItemID.DartRifle, ItemID.DartPistol, evilBar);
-        AddConvertRecipe(ItemID.WormHook, ItemID.TendonHook, evilBar);
-        AddConvertRecipe(ItemID.ChainGuillotines, ItemID.FetidBaghnakhs, evilBar);
-        AddConvertRecipe(ItemID.ClingerStaff, ItemID.SoulDrain, evilBar);
+        AddConvertRecipe(ItemID.PutridScent, ItemID.FleshKnuckles, evilOre);
+        AddConvertRecipe(ItemID.DartRifle, ItemID.DartPistol, evilOre);
+        AddConvertRecipe(ItemID.WormHook, ItemID.TendonHook, evilOre);
+        AddConvertRecipe(ItemID.ChainGuillotines, ItemID.FetidBaghnakhs, evilOre);
+        AddConvertRecipe(ItemID.ClingerStaff, ItemID.SoulDrain, evilOre);
         AddConvertRecipe(ItemID.ShadowOrb, ItemID.CrimsonHeart);
-        AddConvertRecipe(ItemID.Musket, ItemID.TheUndertaker, evilBar);
+        AddConvertRecipe(ItemID.Musket, ItemID.TheUndertaker, evilOre);
         //AddConvertRecipe(ItemID.PanicNecklace, ItemID.BandofStarpower);
-        AddConvertRecipe(ItemID.BallOHurt, ItemID.TheRottedFork, evilBar);
-        AddConvertRecipe(ItemID.CrimsonRod, ItemID.Vilethorn, evilBar);
+        AddConvertRecipe(ItemID.BallOHurt, ItemID.TheRottedFork, evilOre);
+        AddConvertRecipe(ItemID.CrimsonRod, ItemID.Vilethorn, evilOre);
         AddConvertRecipe(ItemID.CrimstoneBlock, ItemID.EbonstoneBlock);
         AddConvertRecipe(ItemID.Shadewood, ItemID.Ebonwood);
         AddConvertRecipe(ItemID.VileMushroom, ItemID.ViciousMushroom);
-        AddConvertRecipe(ItemID.Bladetongue, ItemID.Toxikarp, evilBar);
-        AddConvertRecipe(ItemID.VampireKnives, ItemID.ScourgeoftheCorruptor, evilBar);
+        AddConvertRecipe(ItemID.Bladetongue, ItemID.Toxikarp, evilOre);
+        AddConvertRecipe(ItemID.VampireKnives, ItemID.ScourgeoftheCorruptor, evilOre);
         AddConvertRecipe(ItemID.Ebonkoi, ItemID.CrimsonTigerfish);
         AddConvertRecipe(ItemID.Hemopiranha, ItemID.Ebonkoi);
         AddConvertRecipe(ItemID.BoneRattle, ItemID.EatersBone);
@@ -79,12 +79,12 @@ public class ConversionRecipeSystem : ModSystem
         AddConvertRecipe(ItemID.DemoniteBar, ItemID.CrimtaneBar);
     }
 
-    private static void AddConvertRecipe(int itemID, int otherItemID, int extraGroup = -1)
+    private static void AddConvertRecipe(int itemID, int otherItemID, int extraGroup = -1, int extraGroupAmount = 10)
     {
         if (extraGroup >= 0)
         {
-            Recipe.Create(otherItemID).AddIngredient(itemID).AddRecipeGroup(extraGroup, 5).AddTile(TileID.DemonAltar).DisableDecraft().Register();
-            Recipe.Create(itemID).AddIngredient(otherItemID).AddRecipeGroup(extraGroup, 5).AddTile(TileID.DemonAltar).DisableDecraft().Register();
+            Recipe.Create(otherItemID).AddIngredient(itemID).AddRecipeGroup(extraGroup, extraGroupAmount).AddTile(TileID.DemonAltar).DisableDecraft().Register();
+            Recipe.Create(itemID).AddIngredient(otherItemID).AddRecipeGroup(extraGroup, extraGroupAmount).AddTile(TileID.DemonAltar).DisableDecraft().Register();
         }
         else
         {

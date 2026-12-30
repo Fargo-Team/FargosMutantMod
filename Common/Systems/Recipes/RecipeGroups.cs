@@ -13,7 +13,7 @@ namespace Fargowiltas.Common.Systems.Recipes;
 public class RecipeGroups : ModSystem
 {
     public static string ItemXOrY(int id1, int id2) => $"{Lang.GetItemName(id1)} {Language.GetTextValue($"Mods.Fargowiltas.RecipeGroups.Or")} {Lang.GetItemName(id2)}";
-    internal static int AnyGoldBar, AnyEvilBar;
+    internal static int AnyGoldBar, AnyEvilBar, AnyEvilOre;
     internal static int AnyDemonAltar, AnyAnvil, AnyHMAnvil, AnyForge, AnyBookcase, AnyCookingPot, AnyTombstone, AnyWoodenTable, AnyWoodenChair, AnyWoodenSink, AnyDecayChamber, AnyWoodenPlatform, AnyWorkbench;
     internal static int AnyButterfly, /*AnySquirrel,*/ AnyCommonFish, AnyDragonfly, AnyBird, AnyDuck;
     internal static int AnyFoodT2, AnyFoodT3, AnyGemRobe, AnyTwinsTrophy;
@@ -37,6 +37,10 @@ public class RecipeGroups : ModSystem
         //demonite bar
         group = new RecipeGroup(() => ItemXOrY(ItemID.DemoniteBar, ItemID.CrimtaneBar), ItemID.DemoniteBar, ItemID.CrimtaneBar);
         AnyEvilBar = RecipeGroup.RegisterGroup("Fargowiltas:AnyEvilBar", group);
+
+        //demonite ore
+        group = new RecipeGroup(() => ItemXOrY(ItemID.DemoniteOre, ItemID.CrimtaneOre), ItemID.DemoniteOre, ItemID.CrimtaneOre);
+        AnyEvilOre = RecipeGroup.RegisterGroup("Fargowiltas:AnyEvilOre", group);
 
         //demon altar
         List<int> demonaltars = new() { ModContent.ItemType<DemonAltar>(), ModContent.ItemType<CrimsonAltar>() };

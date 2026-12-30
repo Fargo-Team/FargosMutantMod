@@ -61,7 +61,7 @@ public class EnchantedTreeSheet : ModTile
     public override void KillMultiTile(int i, int j, int frameX, int frameY)
     {
         //drop item currently inside it
-        if (Main.netMode == NetmodeID.Server && FargoUtils.TryGetTileEntityAs(i, j, out EnchantedTreeTileEntity entity) == true && entity.ItemType >= 0)
+        if (Main.netMode != NetmodeID.MultiplayerClient && FargoUtils.TryGetTileEntityAs(i, j, out EnchantedTreeTileEntity entity) == true && entity.ItemType >= 0)
         {
             Item.NewItem(Item.GetSource_NaturalSpawn(), new Rectangle(i * 16 + 50, j * 16 + 50, 1, 1), entity.ItemType, 1, prefixGiven: entity.Prefix);
         }

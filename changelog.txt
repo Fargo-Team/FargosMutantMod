@@ -1,8 +1,2 @@
 NEW UPDATE - V {ModVersion}
 
-- Added Dialect compatibility for Angler quest refresh and Auto reforge
-- The following data now copies over into subworlds: Potion Cooler potions, Downed bools
-- Resprited Amalgamated Spirit
-- Fixed Bridgifiers not working on modded platforms
-- Bridgifier recipes require a Mini Instabridge instead of an Instabridge
-- Edited Bridge Atomizer tooltip to mention that it is infinitely reusable

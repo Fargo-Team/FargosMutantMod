@@ -17,6 +17,7 @@ using Terraria.ModLoader.IO;
 
 namespace Fargowiltas.Common.ModCompatibility;
 
+[ExtendsFromMod("SubworldLibrary")]
 [JITWhenModsEnabled("SubworldLibrary")]
 public class SubworldCompatibility : ICopyWorldData
 {

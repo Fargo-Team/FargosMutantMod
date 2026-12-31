@@ -5,4 +5,8 @@
 		<LangVersion>latest</LangVersion>
 	</PropertyGroup>
 
+	<ItemGroup>
+		<Reference Include="SubworldLibrary" HintPath="lib\refs\SubworldLibrary.dll" />
+	</ItemGroup>
+
 </Project>

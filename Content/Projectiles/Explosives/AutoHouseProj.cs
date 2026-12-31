@@ -134,10 +134,10 @@ public class AutoHouseProj : ModProjectile
         else //for blocks besides those on the left/right edges where doors are placed, its okay to have platform as floor
         {
             //dont act if the right blocks already above
-            if (y == -5 && (tile.TileType == TileID.Platforms || tile.TileType == tileType))
+            if (y == -5 && (tile.TileType == TileID.Platforms || TileID.Sets.Platforms[tile.TileType] || tile.TileType == tileType))
                 return;
 
-            if (y == 0 && (tile.TileType == TileID.Platforms || tile.TileType == tileType))
+            if (y == 0 && (tile.TileType == TileID.Platforms || TileID.Sets.Platforms[tile.TileType] || tile.TileType == tileType))
                 return;
         }
 

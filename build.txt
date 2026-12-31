@@ -1,6 +1,7 @@
 author = Fargowilta, Terry N. Muse and Javyz
-version = 3.4.0.7
+version = 3.4.0.8
 displayName = Fargo's Mutant Mod
 homepage = http://forums.terraria.org/index.php?threads/fargos-mutant-mod-summons-and-souls.42291/
-buildIgnore = *.csproj, *.user, obj\*, bin\*, .vs\*, lib\*, .git\*
+buildIgnore = *.csproj, *.user, obj\*, bin\*, .vs\*, lib\*, .git\*, lib\refs\*
 languageVersion = 6
+weakReferences = SubworldLibrary

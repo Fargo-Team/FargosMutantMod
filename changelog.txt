@@ -1,16 +1,8 @@
 NEW UPDATE - V {ModVersion}
 
-- Added Monster Mash, new item used by the crafting recipes of all spawn boosters
-- Battle Cry event nerf now only triggers during invasion events and modded events, and not during for example Sandstorm/Blood Moon
-- Deviantt is no longer hatless when Fargo's Souls is disabled
-- Multitask Center recipe Workbench -> Any Workbench
-- Potion Cooler states that deposits are permanent
-- Fixed Potion Cooler potions carrying over to newly generated worlds
-- Fixed changing Potion Cooler toggles affecting other players in multiplayer
-- Fixed Potion Cooler potion slots outside of the panel being hoverable
-- Fixed wood chopped (for Lumberjack spawn) carrying over to newly generated worlds
-- Fixed Outsider's Portal not working correctly in multiplayer
-- Fixed Boom Shurikens in multiplayer
-- Fixed Enchanted Tree dropping one held item for each connected player when destroyed in multiplayer
-- Text tweaks
-- Removed old broken Portuguese localization
+- Resprited Instabridge, Mini Instabridge, Instatrack, Mini Dirt Instabridge, Obsidian Instabridge, and Mini Obsidian Instabridge
+- Added Semistation item sprite
+- All biome evil conversion recipes that used 5 of any evil bar in their recipe now instead use 10 of any evil ore
+- Crimson Tigerfish can no longer be converted into Ebonkoi. Ebonkoi can still be converted into Crimson Tigerfish
+- Fixed Enchanted Tree not dropping contained item in singleplayer
+- Fixed Monster Mash being in hallow chest recipe

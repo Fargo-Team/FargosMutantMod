@@ -34,7 +34,7 @@ public class SemiBridgifier : OmniBridgifier
     {
         CreateRecipe()
             .AddIngredient<GizmoParts>(2)
-            .AddIngredient(ModContent.ItemType<InstaBridge>())
+            .AddIngredient(ModContent.ItemType<MiniInstaBridge>())
             .AddTile(ModContent.TileType<SemistationSheet>())
             .Register();
     }

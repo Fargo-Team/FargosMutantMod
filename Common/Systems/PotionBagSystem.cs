@@ -46,7 +46,7 @@ public class PotionBagSystem : ModSystem
     }
     #endregion
 
-    private static Dictionary<ItemDefinition, int> _potions = [];
+    internal static Dictionary<ItemDefinition, int> _potions = [];
     public static Dictionary<ItemDefinition, int> Potions => _potions.Where(p => !p.Key.IsUnloaded).ToDictionary();
 
     public static int MaxPotions => FargoServerConfig.Instance.UnlimitedPotionBuffsAmount;

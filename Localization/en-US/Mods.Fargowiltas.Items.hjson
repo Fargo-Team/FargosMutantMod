@@ -1484,7 +1484,7 @@ BlackHolePotion: {
 
 BridgeAtomizer: {
 	DisplayName: Bridge Atomizer
-	Tooltip: 
+	Tooltip:
 		'''
 		Can be reused infinitely
 		Destroys all platforms connected horizontally

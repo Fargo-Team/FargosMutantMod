@@ -1485,7 +1485,7 @@ BlackHolePotion: {
 
 BridgeAtomizer: {
 	DisplayName: Разрушитель мостов
-	Tooltip: 
+	Tooltip:
 		'''
 		Не расходуется
 		Уничтожает все платформы, соединённые вместе горизонтально

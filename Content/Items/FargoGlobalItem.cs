@@ -617,22 +617,20 @@ public class FargoGlobalItem : GlobalItem
             }
         }
     }
-    public bool UnlimitedAmmo(Item ammo)
-    {
-        return FargoServerConfig.Instance.UnlimitedAmmo && Main.hardMode && ammo.ammo != 0 && (ammo.stack >= 3996);
-    }
+    public static bool UnlimitedAmmo(Item ammo) => FargoServerConfig.Instance.UnlimitedAmmo && Main.hardMode && ammo.ammo != 0 && (ammo.stack >= 3996);
+    public static bool UnlimitedConsumableWeapon(Item item) => FargoServerConfig.Instance.UnlimitedConsumableWeapons && Main.hardMode && item.damage > 0 && item.ammo == 0 && item.stack >= 3996;
 
     public override bool CanBeConsumedAsAmmo(Item ammo, Item weapon, Player player)
     {
         if (UnlimitedAmmo(ammo))
             return false;
 
-        return true;
+        return base.CanConsumeAmmo(ammo, weapon, player);
     }
 
     public override bool ConsumeItem(Item item, Player player)
     {
-        if (FargoServerConfig.Instance.UnlimitedConsumableWeapons && Main.hardMode && item.damage > 0 && item.ammo == 0 && item.stack >= 3996)
+        if (UnlimitedConsumableWeapon(item))
             return false;
         return base.ConsumeItem(item, player);
     }
@@ -786,7 +784,7 @@ public class FargoGlobalItem : GlobalItem
                 item.stack = stack;
             }
         }
-        if (UnlimitedAmmo(item) && !item.IsACoin)
+        if ((UnlimitedAmmo(item) || UnlimitedConsumableWeapon(item)) && !item.IsACoin)
         {
             //ChatManager.DrawColorCodedStringWithShadow(spriteBatch, FontAssets.ItemStack.Value, "∞", position + new Vector2(8f, -24f) * scale, drawColor, 0f, Vector2.Zero, new Vector2(scale), -1f, scale);
 

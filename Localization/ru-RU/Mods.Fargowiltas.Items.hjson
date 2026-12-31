@@ -1485,7 +1485,7 @@ BlackHolePotion: {
 
 BridgeAtomizer: {
 	DisplayName: Разрушитель мостов
-	Tooltip: 
+	Tooltip:
 		'''
 		Не расходуется
 		Уничтожает все платформы, соединённые вместе горизонтально
@@ -1636,4 +1636,14 @@ PolyphemicLens: {
 StomachMouthVest: {
 	DisplayName: Брюшная пасть
 	Tooltip: «Укусит»
+}
+
+HeavenPiercer: {
+	// DisplayName: Heaven Piercer
+	/* Tooltip:
+		'''
+		Can be reused infinitely
+		Launches at the cursor, destroying an area around its point of impact
+		'The drill that creates the heavens'
+		''' */
 }

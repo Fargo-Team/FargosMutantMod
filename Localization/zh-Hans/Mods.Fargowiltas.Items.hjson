@@ -1635,3 +1635,13 @@ StomachMouthVest: {
 	DisplayName: 胃口背心
 	Tooltip: 会咬人
 }
+
+HeavenPiercer: {
+	// DisplayName: Heaven Piercer
+	/* Tooltip:
+		'''
+		Can be reused infinitely
+		Launches at the cursor, destroying an area around its point of impact
+		'The drill that creates the heavens'
+		''' */
+}

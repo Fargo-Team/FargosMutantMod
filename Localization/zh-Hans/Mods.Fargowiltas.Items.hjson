@@ -1486,7 +1486,11 @@ BlackHolePotion: {
 
 BridgeAtomizer: {
 	DisplayName: 桥梁分解器
-	Tooltip: 摧毁水平方向相连的所有平台
+	Tooltip:
+		'''
+		可以无限使用
+		摧毁水平方向相连的所有平台
+		'''
 }
 
 PotionCooler: {

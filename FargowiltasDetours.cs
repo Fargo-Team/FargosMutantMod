@@ -37,6 +37,7 @@ public class FargowiltasDetours : ModSystem
         On_Main.UpdateTime_StartNight += UpdatePortableSundialCooldown_Night;
 
         On_NPC.CountKillForBannersAndDropThem += PreventBannerDrop;
+        On_NPC.SlimeRainSpawns += StopSlimeRain;
 
         //On_Player.AddBuff += AddBuff;
         On_Player.DoCommonDashHandle += OnVanillaDash;
@@ -556,6 +557,14 @@ public class FargowiltasDetours : ModSystem
             return;
 
         orig(npc);
+    }
+
+    private void StopSlimeRain(On_NPC.orig_SlimeRainSpawns orig, int plr)
+    {
+        if (FargoServerConfig.Instance.BossZen && Main.npc.Any(n => n.active && n.CountsAsBoss() && Main.player[plr].DistanceSQ(n.Center) < 6000 * 6000))
+            return;
+
+        orig(plr);
     }
 
     private void BetsyMedals(On_DD2Event.orig_DropMedals orig, int medals)

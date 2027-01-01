@@ -1,4 +1,5 @@
 ﻿using Fargowiltas.Common.Configs;
+using Fargowiltas.Common.Systems;
 using Fargowiltas.Content.Items;
 using Fargowiltas.Content.Items.Tiles;
 using Microsoft.Xna.Framework;
@@ -127,8 +128,17 @@ public class FargowiltasDetours : ModSystem
 
     private void DownWithPoop(On_Player.orig_TryToPoop orig, Player self)
     {
-        if (self.FargoMutant().ActivePotions.Any(t => t == BuffID.WellFed || t == BuffID.WellFed2 || t == BuffID.WellFed3))
-            return;
+        if (self.wellFed)
+        {
+            foreach (var potToggle in PotionToggleLoader.LoadedToggles.Values)
+            {
+                if (potToggle.ToggleBool == true && (potToggle.BuffID is BuffID.WellFed or BuffID.WellFed2 or BuffID.WellFed3))
+                {
+                    return;
+                }
+            }
+        }
+
         orig(self);
     }
 

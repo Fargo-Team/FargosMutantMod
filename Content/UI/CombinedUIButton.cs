@@ -67,7 +67,7 @@ public class CombinedUIButton : FargoUI
     }
     private void IconHighlight_OnClick(UIMouseEvent evt, UIElement listeningElement)
     {
-        if (!Main.playerInventory)
+        if (!Main.playerInventory || Main.LocalPlayer.chest != -1 || Main.LocalPlayer.talkNPC != -1)
         {
             return;
         }
